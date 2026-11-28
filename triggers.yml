@@ -3350,3 +3350,34 @@ triggers:
   resolved_target: 114.94
   seen_high: 104.36499786376953
   seen_low: 103.56500244140625
+- id: JBL-forensic-2026-11-28
+  source: forensic
+  ticker: JBL
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 214.29
+  exit_plan:
+    stop:
+      price: 184.91
+    target:
+      price: 273.05
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 80: buy at or below $214.29 (pullback to the
+    60-day low (support) ($213.22)), sell at $273.05 (twice the risk taken (no value
+    target above the entry)), stop $184.91; chart-based entry, not a value bargain:
+    keep it small; check whether the Dec 15 earnings date is confirmed, earnings,
+    filings and news before confirming.'
+  report_date: 2026-11-28
+  expires: 2027-02-26
+  data_through: 2026-08-31
+  status: active
+  backtest:
+    wins: 2
+    losses: 1
+    signals: 3
+  earnings_date: '2026-12-16'
+  earnings_time: BMO
+  earnings_checked: '2026-11-28'
+  added_at: 2026-11-28 16:03
