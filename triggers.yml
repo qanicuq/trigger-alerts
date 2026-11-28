@@ -3412,3 +3412,34 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-11-28'
   added_at: 2026-11-28 18:38
+- id: VECO-forensic-2026-11-28
+  source: forensic
+  ticker: VECO
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 31.79
+  exit_plan:
+    stop:
+      price: 27.02
+    target:
+      price: 41.33
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 75: buy at or below $31.79 (pullback to the 60-day
+    low (support) ($31.63)), sell at $41.33 (twice the risk taken (no value target
+    above the entry)), stop $27.02; chart-based entry, not a value bargain: keep it
+    small; check the Axcelis merger status (closing pushed to Q1, needs China approval),
+    earnings, filings and news before confirming.'
+  report_date: 2026-11-28
+  expires: 2027-02-26
+  data_through: 2026-09-30
+  status: active
+  backtest:
+    wins: 1
+    losses: 2
+    signals: 3
+  earnings_date: '2027-02-24'
+  earnings_time: AMC
+  earnings_checked: '2026-11-28'
+  added_at: 2026-11-28 18:42
