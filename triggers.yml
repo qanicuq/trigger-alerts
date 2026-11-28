@@ -3381,3 +3381,34 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-11-28'
   added_at: 2026-11-28 16:03
+- id: JCI-forensic-2026-11-28
+  source: forensic
+  ticker: JCI
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 129.31
+  exit_plan:
+    stop:
+      price: 118.32
+    target:
+      price: 151.3
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 75: buy at or below $129.31 (pullback to the
+    60-day low (support) ($128.67)), sell at $151.30 (twice the risk taken (no value
+    target above the entry)), stop $118.32; chart-based entry, not a value bargain:
+    keep it small; check that the early-November drops were not caused by business
+    news, earnings, filings and news before confirming.'
+  report_date: 2026-11-28
+  expires: 2027-02-26
+  data_through: 2026-09-30
+  status: active
+  backtest:
+    wins: 1
+    losses: 2
+    signals: 3
+  earnings_date: '2027-02-03'
+  earnings_time: BMO
+  earnings_checked: '2026-11-28'
+  added_at: 2026-11-28 18:38
