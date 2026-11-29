@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Nov 29, 2026 at 10:13 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Nov 29, 2026 at 1:25 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**29 watching** · **10 bought (open)** · **38 ended**
+**30 watching** · **10 bought (open)** · **38 ended**
 
 ## Watching now
 
@@ -39,6 +39,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **DLR** | Buy shares | Price at or below $161.45 | $186.50 | $148.92 | Feb 11, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
+| **OLN** | Buy shares | Price at or below $16.22 | $21.18 | $14.68 | Jan 28, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 
 **Notes from each report**
 
@@ -71,6 +72,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **EQIX:** WATCH, confidence 40: buy at or below $931.19 (pullback to the 60-day low (support) ($926.56)), sell at $1,071.27 (twice the risk taken (no value target above the entry)), stop $861.15; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **DLR:** WATCH, confidence 40: buy at or below $161.45 (pullback to the 60-day low (support) ($160.65)), sell at $186.50 (twice the risk taken (no value target above the entry)), stop $148.92; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **BWXT:** WATCH, confidence 70: buy at or below $108.71 (pullback to the 60-day low (support) ($108.17)), sell at $132.41 (twice the risk taken (no value target above the entry)), stop $96.86; chart-based entry, not a value bargain: keep it small; check whether the 10-Q/A filed 2026-08-05 restated any numbers, earnings, filings and news before confirming.
+- **OLN:** WATCH, confidence 70: buy at or below $16.22 (pullback to the 50-day average ($16.14)), sell at $21.18 (sell or trim at estimated value), stop $14.68; chart-based entry, not a value bargain: keep it small; check the Huntsman merger terms and closing date, earnings, filings and news before confirming.
 
 ## Bought (open paper trades)
 
