@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Nov 28, 2026 at 9:06 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Nov 29, 2026 at 9:28 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **28 watching** · **10 bought (open)** · **38 ended**
 
@@ -37,7 +37,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **JCI** | Buy shares | Price at or below $129.31 | $151.30 | $118.32 | Feb 3, 2027 (before open) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **VECO** | Buy shares | Price at or below $31.79 | $41.33 | $27.02 | Feb 24, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
-| **DLR** | Buy shares | Price at or below $161.45 | $186.50 | $148.92 | Feb 11, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
+| **DLR** | Buy shares | Price at or below $161.45 | $186.50 | $148.92 | Feb 11, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 
 **Notes from each report**
 
@@ -68,7 +68,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **JCI:** WATCH, confidence 75: buy at or below $129.31 (pullback to the 60-day low (support) ($128.67)), sell at $151.30 (twice the risk taken (no value target above the entry)), stop $118.32; chart-based entry, not a value bargain: keep it small; check that the early-November drops were not caused by business news, earnings, filings and news before confirming.
 - **VECO:** WATCH, confidence 75: buy at or below $31.79 (pullback to the 60-day low (support) ($31.63)), sell at $41.33 (twice the risk taken (no value target above the entry)), stop $27.02; chart-based entry, not a value bargain: keep it small; check the Axcelis merger status (closing pushed to Q1, needs China approval), earnings, filings and news before confirming.
 - **EQIX:** WATCH, confidence 40: buy at or below $931.19 (pullback to the 60-day low (support) ($926.56)), sell at $1,071.27 (twice the risk taken (no value target above the entry)), stop $861.15; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **DLR:** WATCH, confidence 35: buy at or below $161.45 (pullback to the 60-day low (support) ($160.65)), sell at $186.50 (twice the risk taken (no value target above the entry)), stop $148.92; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
+- **DLR:** WATCH, confidence 40: buy at or below $161.45 (pullback to the 60-day low (support) ($160.65)), sell at $186.50 (twice the risk taken (no value target above the entry)), stop $148.92; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 
 ## Bought (open paper trades)
 
