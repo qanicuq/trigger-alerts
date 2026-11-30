@@ -1,5 +1,5 @@
 # FA Needed
-Updated 2026-11-30 08:30 New York time
+Updated 2026-11-30 09:30 New York time
 
 ## 🔴 Needs a fresh FA now
 
@@ -18,5 +18,4 @@ Updated 2026-11-30 08:30 New York time
 | Ticker | Why | Since |
 | --- | --- | --- |
 | BWXT | trigger sent to the bot | 2026-11-29 10:13 |
-| DLR | trigger sent to the bot | 2026-11-29 09:28 |
 | OLN | trigger sent to the bot | 2026-11-29 13:25 |
