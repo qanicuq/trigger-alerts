@@ -1,19 +1,19 @@
-# Report 2026-11-30 11:55 NY
+# Report 2026-11-30 12:00 NY
 
-Equity: $14,866  Peak: $15,793  Drawdown: 5.9%  Paused: no
+Equity: $14,844  Peak: $15,793  Drawdown: 6.0%  Paused: no
 Cash: $2,434  Option cash: $3,834
-P/L today: -$580
-P/L overall: -$134
+P/L today: -$602
+P/L overall: -$156
 Worst drawdown: 7.4%  Expectancy: $114.74 per trade (3 closed)
 Track record: 3 closed trades. Too few to judge skill: a short record can't tell skill from luck.
 
 ## Open trades
-- SHOE entry 15.01 now 10.90999984741211 P/L -27.3% stop 6.71 target 28.27
-- RES entry 5.33 now 5.53000020980835 P/L 3.7% stop 3.15 target 9.13
-- NAT entry 6.18 now 6.21999979019165 P/L 0.6% stop 5.46 target 7.68
-- WIT entry 2.12 now 2.190000057220459 P/L 3.5% stop 1.05 target 3.15
-- IMXI entry 6.62 now 5.53000020980835 P/L -16.4% stop 2.46 target 16.05
-- KMT entry 23.95 now 23.139999389648438 P/L -3.4% stop 11.83 target 61.02
+- SHOE entry 15.01 now 10.850000381469727 P/L -27.7% stop 6.71 target 28.27
+- RES entry 5.33 now 5.533899784088135 P/L 3.8% stop 3.15 target 9.13
+- NAT entry 6.18 now 6.184999942779541 P/L 0.0% stop 5.46 target 7.68
+- WIT entry 2.12 now 2.194999933242798 P/L 3.7% stop 1.05 target 3.15
+- IMXI entry 6.62 now 5.5 P/L -16.9% stop 2.46 target 16.05
+- KMT entry 23.95 now 23.149999618530273 P/L -3.3% stop 11.83 target 61.02
 - LPG entry 47.75 now 45.40999984741211 P/L -4.9% stop 32.45 target 116.66
 - NBIS buy 95 put, sell 60 put, exp Jan 15, 2027 entry 10.95 exits target premium $26.01, stock $60.00; stop premium $8.51, stock $115.00, by Dec 24, 2026
 - CRWV buy 42.5 put, sell 35 put, exp Jan 15, 2027 entry 2.35 exits target premium $5.61, stock $35.00; stop premium $1.86, stock $52.31, by Dec 24, 2026
