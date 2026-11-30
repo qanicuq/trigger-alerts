@@ -1,5 +1,5 @@
 # FA Needed
-Updated 2026-11-30 13:20 New York time
+Updated 2026-11-30 13:25 New York time
 
 ## 🔴 Needs a fresh FA now
 
@@ -15,6 +15,4 @@ Updated 2026-11-30 13:20 New York time
 
 ## 🟢 Trigger sent (last 24 hours)
 
-| Ticker | Why | Since |
-| --- | --- | --- |
-| OLN | trigger sent to the bot | 2026-11-29 13:25 |
+Nothing here right now.
