@@ -1,4 +1,4 @@
-# Report 2026-11-30 16:20 NY
+# Report 2026-11-30 16:25 NY
 
 Equity: $15,042  Peak: $15,793  Drawdown: 4.8%  Paused: no
 Cash: $2,434  Option cash: $3,834
