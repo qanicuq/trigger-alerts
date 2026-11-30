@@ -124,7 +124,7 @@ positions:
     stop_price: 115
     exit_by: 2026-12-24
   no_quote_count: 0
-  last_value: 10.649999999999999
+  last_value: 10.76
 - id: CRWV-spread-2026-11-21
   ticker: CRWV
   action: SPREAD
@@ -186,7 +186,7 @@ positions:
     stop_price: 18.07
     exit_by: 2026-12-24
   no_quote_count: 0
-  last_value: 1.79
+  last_value: 1.81
 closed_trades:
 - id: NBIS-spread-2026-11-16
   ticker: NBIS
@@ -276,7 +276,7 @@ closed_trades:
   pl: -65.77
   closed: '2026-11-20T15:55:23.963224-05:00'
 realized_pl: 344.2270641600104
-last_checked: '2026-11-30T12:25:26.378291-05:00'
+last_checked: '2026-11-30T12:30:39.469432-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
@@ -324,6 +324,7 @@ sent_slots:
   2026-11-27:midday: true
   2026-11-27:end of day: true
   2026-11-30:morning: true
+  2026-11-30:midday: true
 usage_checked_date: null
 usage_alerted_month: null
 paused: false
