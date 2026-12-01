@@ -1,17 +1,16 @@
 # FA Needed
-Updated 2026-11-30 16:40 New York time
+Updated 2026-12-01 08:30 New York time
 
 ## 🔴 Needs a fresh FA now
 
 | Ticker | Why | Since | Run |
 | --- | --- | --- | --- |
+| NAT | earnings came out 2026-11-30; the report is on old numbers | 2026-11-30 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
 | SHOE | earnings came out 2026-11-24; the report is on old numbers | 2026-11-24 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
 
 ## 🟡 FA needed soon
 
-| Ticker | Why | Since | Run |
-| --- | --- | --- | --- |
-| NAT | earnings on 2026-11-30 | 2026-11-16 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
+Nothing here right now.
 
 ## 🟢 Trigger sent (last 24 hours)
 
