@@ -1,6 +1,15 @@
 {
  "due": [
   {
+   "ticker": "NAT",
+   "source": "forensic",
+   "kind": "holding",
+   "bullish": true,
+   "earnings_date": "2026-11-30",
+   "earnings_time": "AMC",
+   "trigger_id": "NAT-forensic-2026-11-07"
+  },
+  {
    "ticker": "SHOE",
    "source": "forensic",
    "kind": "holding",
