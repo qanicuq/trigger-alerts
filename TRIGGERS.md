@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 2, 2026 at 3:45 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 2, 2026 at 3:50 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**30 watching** · **8 bought (open)** · **38 ended**
+**30 watching** · **7 bought (open)** · **38 ended**
 
 ## Watching now
 
@@ -85,12 +85,12 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **IMXI** | Stock | $6.62 | 123.80 shares | $16.05 | $2.46 | Nov 12, 2026 | Mar 1, 2027 (after close) |  |
 | **KMT** | Stock | $23.95 | 42.27 shares | $61.02 | $11.83 | Nov 13, 2026 | Feb 3, 2027 (before open) |  |
 | **LPG** | Stock | $47.75 | 17.34 shares | $116.66 | $32.45 | Nov 13, 2026 | Feb 4, 2027 (before open) |  |
-| **IREN** | buy 15 put, sell 10 put, exp Jan 15, 2027 — target premium $3.72, stock $10.10; stop premium $1.22, stock $18.07, by Dec 24, 2026 | $2.46 | 1 contract(s) | premium $3.72, stock $10.10 | premium $1.22, stock $18.07, by Dec 24, 2026 | Nov 27, 2026 | Feb 4, 2027 (after close) |  |
 
 ## Closed paper trades
 
 | Ticker | Closed on | Why | Profit/loss |
 |---|---|---|---|
+| **IREN** | Dec 2, 2026 | stop | $-126.00 |
 | **NBIS** | Dec 1, 2026 | stop | $-245.00 |
 | **CRWV** | Dec 1, 2026 | stop | $-56.00 |
 | **MNST** | Nov 20, 2026 | stop | $-65.77 |
