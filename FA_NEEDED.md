@@ -1,5 +1,5 @@
 # FA Needed
-Updated 2026-12-02 16:40 New York time
+Updated 2026-12-03 08:30 New York time
 
 ## 🔴 Needs a fresh FA now
 
@@ -12,7 +12,9 @@ Updated 2026-12-02 16:40 New York time
 
 | Ticker | Why | Since | Run |
 | --- | --- | --- | --- |
+| BB | earnings on 2026-12-17 | 2026-12-03 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
 | JBL | earnings on 2026-12-16 | 2026-12-02 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
+| NKE | earnings on 2026-12-17 | 2026-12-03 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
 
 ## 🟢 Trigger sent (last 24 hours)
 
