@@ -1,6 +1,6 @@
 cash: 2434.226960884791
 peak_equity: 15792.958456699114
-day_start_equity: 14681.086639083154
+day_start_equity: 14750.023048287163
 positions:
 - id: SHOE-forensic-2026-11-06
   ticker: SHOE
@@ -8,7 +8,7 @@ positions:
   entry_price: 15.0075
   quantity: 60.2515
   stop: 6.71
-  target: 28.27
+  target: 28.82
   max_hold_days: 1080
   review_days: 540
   is_option: false
@@ -16,12 +16,6 @@ positions:
   opened: '2026-11-06T09:30:37.308604-05:00'
   source: forensic
   recheck_received: '2026-12-04'
-  recheck:
-    target: 28.82
-    target_is_value: true
-    franchise: false
-    stop_pct: 0.6212
-    stop: 4.1
 - id: RES-forensic-2026-11-07
   ticker: RES
   action: BUY
@@ -40,20 +34,14 @@ positions:
   action: BUY
   entry_price: 6.1831
   quantity: 405.3863
-  stop: 5.46
-  target: 7.68
+  stop: 5.54
+  target: 7.37
   max_hold_days: 180
   review_days: null
   is_option: false
   reserved: 0
   opened: '2026-11-10T09:30:51.228818-05:00'
   source: forensic
-  recheck:
-    target: 7.37
-    target_is_value: false
-    franchise: false
-    stop_pct: 0.3481
-    stop: 5.54
   recheck_received: '2026-12-04'
 - id: WIT-forensic-2026-11-07
   ticker: WIT
@@ -301,7 +289,7 @@ closed_trades:
   pl: -126.0
   closed: '2026-12-02T15:50:28.518144-05:00'
 realized_pl: -82.77293583998951
-last_checked: '2026-12-03T16:40:45.731178-05:00'
+last_checked: '2026-12-04T09:30:46.249870-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
@@ -360,6 +348,7 @@ sent_slots:
   2026-12-03:morning: true
   2026-12-03:midday: true
   2026-12-03:end of day: true
+  2026-12-04:morning: true
 usage_checked_date: null
 usage_alerted_month: null
 paused: false
@@ -370,7 +359,7 @@ stats:
   forensic-stock:
     wins: 0
     losses: 1
-day_start_date: '2026-12-03'
+day_start_date: '2026-12-04'
 max_drawdown_pct: 7.37
 option_cash: 4983.0
 daily_loss_alerted: '2026-11-16'

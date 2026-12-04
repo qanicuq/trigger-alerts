@@ -1,11 +1,9 @@
 # FA Needed
-Updated 2026-12-04 08:30 New York time
+Updated 2026-12-04 09:30 New York time
 
 ## 🔴 Needs a fresh FA now
 
-| Ticker | Why | Since | Run |
-| --- | --- | --- | --- |
-| SHOE | earnings came out 2026-11-24; the report is on old numbers | 2026-11-24 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
+Nothing here right now.
 
 ## 🟡 FA needed soon
 
