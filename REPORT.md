@@ -1,20 +1,20 @@
-# Report 2026-12-04 15:25 NY
+# Report 2026-12-04 15:30 NY
 
-Equity: $14,688  Peak: $15,793  Drawdown: 7.0%  Paused: no
+Equity: $14,699  Peak: $15,793  Drawdown: 6.9%  Paused: no
 Cash: $2,434  Option cash: $4,983
-P/L today: -$62
-P/L overall: -$312
+P/L today: -$51
+P/L overall: -$301
 Worst drawdown: 7.4%  Expectancy: $-13.79 per trade (6 closed)
 Track record: 6 closed trades. Too few to judge skill: a short record can't tell skill from luck.
 
 ## Open trades
-- SHOE entry 15.01 now 10.279999732971191 P/L -31.5% stop 6.71 target 28.82
-- RES entry 5.33 now 5.454999923706055 P/L 2.3% stop 3.15 target 9.13
-- NAT entry 6.18 now 6.784999847412109 P/L 9.7% stop 5.54 target 7.37
-- WIT entry 2.12 now 2.194999933242798 P/L 3.7% stop 1.05 target 3.15
-- IMXI entry 6.62 now 5.514999866485596 P/L -16.7% stop 2.46 target 16.05
-- KMT entry 23.95 now 22.56999969482422 P/L -5.8% stop 11.83 target 61.02
-- LPG entry 47.75 now 46.09000015258789 P/L -3.5% stop 32.45 target 116.66
+- SHOE entry 15.01 now 10.350000381469727 P/L -31.0% stop 6.71 target 28.82
+- RES entry 5.33 now 5.460000038146973 P/L 2.4% stop 3.15 target 9.13
+- NAT entry 6.18 now 6.804999828338623 P/L 10.1% stop 5.54 target 7.37
+- WIT entry 2.12 now 2.184999942779541 P/L 3.3% stop 1.05 target 3.15
+- IMXI entry 6.62 now 5.480000019073486 P/L -17.2% stop 2.46 target 16.05
+- KMT entry 23.95 now 22.604999542236328 P/L -5.6% stop 11.83 target 61.02
+- LPG entry 47.75 now 46.14500045776367 P/L -3.4% stop 32.45 target 116.66
 
 ## Exits today
 None
