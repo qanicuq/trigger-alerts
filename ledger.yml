@@ -15,7 +15,13 @@ positions:
   reserved: 0
   opened: '2026-11-06T09:30:37.308604-05:00'
   source: forensic
-  recheck_received: '2026-11-12'
+  recheck_received: '2026-12-04'
+  recheck:
+    target: 28.82
+    target_is_value: true
+    franchise: false
+    stop_pct: 0.6212
+    stop: 4.1
 - id: RES-forensic-2026-11-07
   ticker: RES
   action: BUY
