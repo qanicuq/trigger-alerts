@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 4, 2026 at 8:15 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 4, 2026 at 8:29 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**30 watching** · **7 bought (open)** · **38 ended**
+**31 watching** · **7 bought (open)** · **38 ended**
 
 ## Watching now
 
@@ -40,6 +40,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **DLR** | Buy shares | Price at or below $161.45 | $186.50 | $148.92 | Feb 11, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 | **OLN** | Buy shares | Price at or below $16.22 | $21.18 | $14.68 | Jan 28, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
+| **BE** | Buy shares | Price at or below $184.35 | $239.66 | $156.70 | Feb 4, 2027 (after close) | Mar 4, 2027 | Forensic Analysis, Dec 4, 2026 |
 
 **Notes from each report**
 
@@ -73,6 +74,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **DLR:** WATCH, confidence 40: buy at or below $161.45 (pullback to the 60-day low (support) ($160.65)), sell at $186.50 (twice the risk taken (no value target above the entry)), stop $148.92; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **BWXT:** WATCH, confidence 70: buy at or below $108.71 (pullback to the 60-day low (support) ($108.17)), sell at $132.41 (twice the risk taken (no value target above the entry)), stop $96.86; chart-based entry, not a value bargain: keep it small; check whether the 10-Q/A filed 2026-08-05 restated any numbers, earnings, filings and news before confirming.
 - **OLN:** WATCH, confidence 70: buy at or below $16.22 (pullback to the 50-day average ($16.14)), sell at $21.18 (sell or trim at estimated value), stop $14.68; chart-based entry, not a value bargain: keep it small; check the Huntsman merger terms and closing date, earnings, filings and news before confirming.
+- **BE:** WATCH, confidence 35: buy at or below $184.35 (pullback to the 20-day average ($183.44)), sell at $239.66 (twice the risk taken (no value target above the entry)), stop $156.70; chart-based entry, not a value bargain: keep it small; check the terms of the SpaceX fuel-cell order, earnings, filings and news before confirming.
 
 ## Bought (open paper trades)
 

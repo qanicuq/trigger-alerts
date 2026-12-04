@@ -3669,3 +3669,34 @@ triggers:
   resolved_target: 21.18
   seen_high: 17.375
   seen_low: 16.735000610351562
+- id: BE-forensic-2026-12-04
+  source: forensic
+  ticker: BE
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 184.35
+  exit_plan:
+    stop:
+      price: 156.7
+    target:
+      price: 239.66
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 35: buy at or below $184.35 (pullback to the
+    20-day average ($183.44)), sell at $239.66 (twice the risk taken (no value target
+    above the entry)), stop $156.70; chart-based entry, not a value bargain: keep
+    it small; check the terms of the SpaceX fuel-cell order, earnings, filings and
+    news before confirming.'
+  report_date: 2026-12-04
+  expires: 2027-03-04
+  data_through: 2026-09-30
+  status: active
+  backtest:
+    wins: 1
+    losses: 2
+    signals: 3
+  earnings_date: '2027-02-04'
+  earnings_time: AMC
+  earnings_checked: '2026-12-04'
+  added_at: 2026-12-04 08:29
