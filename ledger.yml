@@ -289,7 +289,7 @@ closed_trades:
   pl: -126.0
   closed: '2026-12-02T15:50:28.518144-05:00'
 realized_pl: -82.77293583998951
-last_checked: '2026-12-08T12:25:25.481114-05:00'
+last_checked: '2026-12-08T12:30:35.554566-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
@@ -355,6 +355,7 @@ sent_slots:
   2026-12-07:midday: true
   2026-12-07:end of day: true
   2026-12-08:morning: true
+  2026-12-08:midday: true
 usage_checked_date: null
 usage_alerted_month: null
 paused: false
