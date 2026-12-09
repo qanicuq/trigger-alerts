@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 8, 2026 at 4:40 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 9, 2026 at 9:31 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **31 watching** · **7 bought (open)** · **38 ended**
 
@@ -25,7 +25,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **FMAO** | Buy shares | Price at or below $32.96 | $37.08 | $30.90 | Feb 11, 2027 (after close) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
 | **NKE** | Buy shares | Price at or below $32.13 | $38.35 | $29.02 | Dec 17, 2026 (after close) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
 | **HOPE** | Buy shares | Price at or below $11.61 | $13.01 | $10.91 | Jan 26, 2027 (before open) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
-| **FRO** | Buy shares | Price at or below $45.21<br>Price at least 2% above the 20-day low (support) (≈$43.03) | $144.15 | $31.25 | Feb 26, 2027 (before open) | Feb 19, 2027 | Forensic Analysis, Nov 21, 2026 |
+| **FRO** | Buy shares | Price at or below $45.21<br>Price at least 2% above the 20-day low (support) (≈$44.48) | $144.15 | $31.25 | Feb 26, 2027 (before open) | Feb 19, 2027 | Forensic Analysis, Nov 21, 2026 |
 | **SMP** | Buy shares | Price at or below $39.50 | $53.15 | $36.60 | Feb 25, 2027 (before open) | Feb 19, 2027 | Forensic Analysis, Nov 21, 2026 |
 | **VRT** | Buy shares | Price at or below $141.08 | $183.40 | $119.92 | Feb 10, 2027 (before open) | Feb 20, 2027 | Forensic Analysis, Nov 22, 2026 |
 | **ETN** | Buy shares | Price at or below $285.53 | $360.90 | $247.84 | Feb 2, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
