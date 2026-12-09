@@ -42,9 +42,14 @@ positions:
   reserved: 0
   opened: '2026-11-10T09:30:51.228818-05:00'
   source: forensic
-  recheck_received: '2026-12-04'
+  recheck_received: '2026-12-09'
   target_reached: '2026-12-09'
-  fa_needed_since: '2026-12-09'
+  recheck:
+    target: 7.8
+    target_is_value: false
+    franchise: false
+    stop_pct: 0.3481
+    stop: 6.06
 - id: WIT-forensic-2026-11-07
   ticker: WIT
   action: BUY
