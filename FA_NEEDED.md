@@ -1,9 +1,11 @@
 # FA Needed
-Updated 2026-12-09 10:50 New York time
+Updated 2026-12-09 10:55 New York time
 
 ## 🔴 Needs a fresh FA now
 
-Nothing here right now.
+| Ticker | Why | Since | Run |
+| --- | --- | --- | --- |
+| NAT | hit its target of $7.37 | 2026-12-09 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
 
 ## 🟡 FA needed soon
 
