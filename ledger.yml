@@ -1,4 +1,4 @@
-cash: 2434.226960884791
+cash: 5413.816227224141
 peak_equity: 15792.958456699114
 day_start_equity: 14930.018536704813
 positions:
@@ -29,27 +29,6 @@ positions:
   reserved: 0
   opened: '2026-11-09T10:00:46.456470-05:00'
   source: forensic
-- id: NAT-forensic-2026-11-07
-  ticker: NAT
-  action: BUY
-  entry_price: 6.1831
-  quantity: 405.3863
-  stop: 5.54
-  target: 7.37
-  max_hold_days: 180
-  review_days: null
-  is_option: false
-  reserved: 0
-  opened: '2026-11-10T09:30:51.228818-05:00'
-  source: forensic
-  recheck_received: '2026-12-09'
-  target_reached: '2026-12-09'
-  recheck:
-    target: 7.8
-    target_is_value: false
-    franchise: false
-    stop_pct: 0.3481
-    stop: 6.06
 - id: WIT-forensic-2026-11-07
   ticker: WIT
   action: BUY
@@ -295,8 +274,33 @@ closed_trades:
   exit_reason: stop
   pl: -126.0
   closed: '2026-12-02T15:50:28.518144-05:00'
-realized_pl: -82.77293583998951
-last_checked: '2026-12-09T12:45:34.928915-05:00'
+- id: NAT-forensic-2026-11-07
+  ticker: NAT
+  action: BUY
+  entry_price: 6.1831
+  quantity: 405.3863
+  stop: 5.54
+  target: 7.37
+  max_hold_days: 180
+  review_days: null
+  is_option: false
+  reserved: 0
+  opened: '2026-11-10T09:30:51.228818-05:00'
+  source: forensic
+  recheck_received: '2026-12-09'
+  target_reached: '2026-12-09'
+  recheck:
+    target: 7.8
+    target_is_value: false
+    franchise: false
+    stop_pct: 0.3481
+    stop: 6.06
+  exit_price: 7.349999904632568
+  exit_reason: value reached (fresh analysis)
+  pl: 473.05
+  closed: '2026-12-09T12:50:31.834904-05:00'
+realized_pl: 390.27229896936035
+last_checked: '2026-12-09T12:50:31.834904-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
@@ -374,7 +378,7 @@ stats:
     wins: 2
     losses: 3
   forensic-stock:
-    wins: 0
+    wins: 1
     losses: 1
 day_start_date: '2026-12-09'
 max_drawdown_pct: 7.37

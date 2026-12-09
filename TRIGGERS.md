@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 9, 2026 at 12:45 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 9, 2026 at 12:50 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**31 watching** · **7 bought (open)** · **38 ended**
+**31 watching** · **6 bought (open)** · **38 ended**
 
 ## Watching now
 
@@ -82,7 +82,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 |---|---|---|---|---|---|---|---|---|
 | **SHOE** | Stock | $15.01 | 60.25 shares | $28.82 | $6.71 | Nov 6, 2026 | Apr 1, 2027 (before open) |  |
 | **RES** | Stock | $5.33 | 230.03 shares | $9.13 | $3.15 | Nov 9, 2026 | Feb 2, 2027 (before open) |  |
-| **NAT** | Stock | $6.18 | 405.39 shares | $7.37 | $5.54 | Nov 10, 2026 | Feb 25, 2027 (before open) |  |
 | **WIT** | Stock | $2.12 | 95.91 shares | $3.15 | $1.05 | Nov 11, 2026 | Jan 15, 2027 (before open) |  |
 | **IMXI** | Stock | $6.62 | 123.80 shares | $16.05 | $2.46 | Nov 12, 2026 | Mar 1, 2027 (after close) |  |
 | **KMT** | Stock | $23.95 | 42.27 shares | $61.02 | $11.83 | Nov 13, 2026 | Feb 3, 2027 (before open) |  |
@@ -92,6 +91,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 
 | Ticker | Closed on | Why | Profit/loss |
 |---|---|---|---|
+| **NAT** | Dec 9, 2026 | value reached (fresh analysis) | $473.05 |
 | **IREN** | Dec 2, 2026 | stop | $-126.00 |
 | **NBIS** | Dec 1, 2026 | stop | $-245.00 |
 | **CRWV** | Dec 1, 2026 | stop | $-56.00 |
