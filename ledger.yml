@@ -1,4 +1,4 @@
-cash: 5413.816227224141
+cash: 3817.736209703882
 peak_equity: 15792.958456699114
 day_start_equity: 14848.385239555768
 positions:
@@ -80,6 +80,19 @@ positions:
   is_option: false
   reserved: 0
   opened: '2026-11-13T10:00:47.208323-05:00'
+  source: forensic
+- id: FRO-forensic-2026-11-21
+  ticker: FRO
+  action: BUY
+  entry_price: 45.1926
+  quantity: 35.3173
+  stop: 31.25
+  target: 144.15
+  max_hold_days: 1260
+  review_days: 540
+  is_option: false
+  reserved: 0
+  opened: '2026-12-11T09:45:38.862511-05:00'
   source: forensic
 closed_trades:
 - id: NBIS-spread-2026-11-16
@@ -300,7 +313,7 @@ closed_trades:
   pl: 473.05
   closed: '2026-12-09T12:50:31.834904-05:00'
 realized_pl: 390.27229896936035
-last_checked: '2026-12-11T09:40:41.486756-05:00'
+last_checked: '2026-12-11T09:45:29.659665-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
