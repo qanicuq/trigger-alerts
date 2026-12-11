@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 11, 2026 at 10:15 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 11, 2026 at 10:20 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**27 watching** · **9 bought (open)** · **38 ended**
+**26 watching** · **10 bought (open)** · **38 ended**
 
 ## Watching now
 
@@ -27,7 +27,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **VRT** | Buy shares | Price at or below $141.08 | $183.40 | $119.92 | Feb 10, 2027 (before open) | Feb 20, 2027 | Forensic Analysis, Nov 22, 2026 |
 | **ETN** | Buy shares | Price at or below $285.53 | $360.90 | $247.84 | Feb 2, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **TSM** | Buy shares | Price at or below $320.07 | $459.67 | $274.75 | Jan 14, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
-| **WM** | Buy shares | Price at or below $240.90 | $269.81 | $226.45 | Jan 27, 2027 (after close) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **IBM** | Buy shares | Price at or below $236.83 | $267.21 | $221.64 | Jan 27, 2027 (after close) | Feb 24, 2027 | Forensic Analysis, Nov 26, 2026 |
 | **IRM** | Buy shares | Price at or below $96.94 | $114.94 | $87.94 | Feb 11, 2027 (before open) | Feb 25, 2027 | Forensic Analysis, Nov 27, 2026 |
 | **JBL** | Buy shares | Price at or below $214.29 | $273.05 | $184.91 | Dec 16, 2026 (before open) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
@@ -57,7 +56,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **VRT:** WATCH, confidence 35: buy at or below $141.08 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $183.40 (twice the risk taken (no value target above the entry)), stop $119.92; chart-based entry, not a value bargain: keep it small; check whether the AI data-center spending worries behind November's sector selloff have eased, earnings, filings and news before confirming.
 - **ETN:** WATCH, confidence 65: buy at or below $285.53 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $360.90 (twice the risk taken (no value target above the entry)), stop $247.84; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **TSM:** WATCH, confidence 75: buy at or below $320.07 (pullback to the 60-day low (support) ($318.48)), sell at $459.67 (sell or trim at estimated value), stop $274.75; chart-based entry, not a value bargain: keep it small; check whether the new US export rules cut TSMC's China revenue, earnings, filings and news before confirming.
-- **WM:** WATCH, confidence 80: buy at or below $240.90 (pullback to the 20-day average ($239.70)), sell at $269.81 (twice the risk taken (no value target above the entry)), stop $226.45; chart-based entry, not a value bargain: keep it small; check the CEO succession after Jim Fish retires, earnings, filings and news before confirming.
 - **IBM:** WATCH, confidence 60: buy at or below $236.83 (pullback to the 50-day average ($235.65)), sell at $267.21 (twice the risk taken (no value target above the entry)), stop $221.64; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **IRM:** WATCH, confidence 40: buy at or below $96.94 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $114.94 (twice the risk taken (no value target above the entry)), stop $87.94; chart-based entry, not a value bargain: keep it small; check whether AFFO, not GAAP profit, justifies the price, earnings, filings and news before confirming.
 - **JBL:** WATCH, confidence 80: buy at or below $214.29 (pullback to the 60-day low (support) ($213.22)), sell at $273.05 (twice the risk taken (no value target above the entry)), stop $184.91; chart-based entry, not a value bargain: keep it small; check whether the Dec 15 earnings date is confirmed, earnings, filings and news before confirming.
@@ -81,6 +79,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **FRO** | Stock | $45.19 | 35.32 shares | $144.15 | $31.25 | Dec 11, 2026 | Feb 26, 2027 (before open) |  |
 | **BE** | Stock | $175.33 | 7.00 shares | $239.66 | $156.70 | Dec 11, 2026 | Feb 4, 2027 (after close) |  |
 | **NFG** | Stock | $71.62 | 17.06 shares | $82.17 | $68.97 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
+| **WM** | Stock | $240.82 | 5.10 shares | $269.81 | $226.45 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
 
 ## Closed paper trades
 
