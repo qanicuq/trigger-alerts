@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 11, 2026 at 9:50 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 11, 2026 at 9:55 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**30 watching** · **7 bought (open)** · **38 ended**
+**28 watching** · **9 bought (open)** · **38 ended**
 
 ## Watching now
 
@@ -24,7 +24,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **AXP** | Buy shares | Price at or below $297.77 | $333.50 | $279.90 | Jan 29, 2027 (before open) | Feb 11, 2027 | Forensic Analysis, Nov 13, 2026 |
 | **FMAO** | Buy shares | Price at or below $32.96 | $37.08 | $30.90 | Feb 11, 2027 (after close) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
 | **NKE** | Buy shares | Price at or below $32.13 | $38.35 | $29.02 | Dec 17, 2026 (after close) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
-| **HOPE** | Buy shares | Price at or below $11.61 | $13.01 | $10.91 | Jan 26, 2027 (before open) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
 | **SMP** | Buy shares | Price at or below $39.50 | $53.15 | $36.60 | Feb 25, 2027 (before open) | Feb 19, 2027 | Forensic Analysis, Nov 21, 2026 |
 | **VRT** | Buy shares | Price at or below $141.08 | $183.40 | $119.92 | Feb 10, 2027 (before open) | Feb 20, 2027 | Forensic Analysis, Nov 22, 2026 |
 | **ETN** | Buy shares | Price at or below $285.53 | $360.90 | $247.84 | Feb 2, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
@@ -38,8 +37,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **DLR** | Buy shares | Price at or below $161.45 | $186.50 | $148.92 | Feb 11, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
-| **OLN** | Buy shares | Price at or below $16.22 | $21.18 | $14.68 | Jan 28, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
-| **BE** | Buy shares | Price at or below $184.35 | $239.66 | $156.70 | Feb 4, 2027 (after close) | Mar 4, 2027 | Forensic Analysis, Dec 4, 2026 |
+| **OLN** | Buy shares — waiting for your OK | Price at or below $16.22 | $21.18 | $14.68 | Jan 28, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 
 **Notes from each report**
 
@@ -57,7 +55,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **AXP:** WATCH, confidence 75: buy at or below $297.77 (pullback to the 60-day low (support) ($296.28)), sell at $333.50 (twice the risk taken (no value target above the entry)), stop $279.90; chart-based entry, not a value bargain: keep it small; check the AML consent orders and any credit-card rate-cap news, earnings, filings and news before confirming.
 - **FMAO:** WATCH, confidence 55: buy at or below $32.96 (pullback to the 60-day low (support) ($32.80)), sell at $37.08 (twice the risk taken (no value target above the entry)), stop $30.90; chart-based entry, not a value bargain: keep it small; check the July 2026 executive-change 8-K, earnings, filings and news before confirming.
 - **NKE:** WATCH, confidence 65: buy at or below $32.13 (pullback to the 60-day low (support) ($31.97)), sell at $38.35 (twice the risk taken (no value target above the entry)), stop $29.02; chart-based entry, not a value bargain: keep it small; check Nike's Investor Day guidance that sales keep falling through fiscal 2028, earnings, filings and news before confirming.
-- **HOPE:** WATCH, confidence 65: buy at or below $11.61 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $13.01 (twice the risk taken (no value target above the entry)), stop $10.91; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **SMP:** WATCH, confidence 70: buy at or below $39.50 (pullback to the 50-day average ($39.31)), sell at $53.15 (sell or trim at estimated value), stop $36.60; chart-based entry, not a value bargain: keep it small; check whether the October CFO exit was orderly, earnings, filings and news before confirming.
 - **VRT:** WATCH, confidence 35: buy at or below $141.08 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $183.40 (twice the risk taken (no value target above the entry)), stop $119.92; chart-based entry, not a value bargain: keep it small; check whether the AI data-center spending worries behind November's sector selloff have eased, earnings, filings and news before confirming.
 - **ETN:** WATCH, confidence 65: buy at or below $285.53 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $360.90 (twice the risk taken (no value target above the entry)), stop $247.84; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
@@ -72,7 +69,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **DLR:** WATCH, confidence 40: buy at or below $161.45 (pullback to the 60-day low (support) ($160.65)), sell at $186.50 (twice the risk taken (no value target above the entry)), stop $148.92; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **BWXT:** WATCH, confidence 70: buy at or below $108.71 (pullback to the 60-day low (support) ($108.17)), sell at $132.41 (twice the risk taken (no value target above the entry)), stop $96.86; chart-based entry, not a value bargain: keep it small; check whether the 10-Q/A filed 2026-08-05 restated any numbers, earnings, filings and news before confirming.
 - **OLN:** WATCH, confidence 70: buy at or below $16.22 (pullback to the 50-day average ($16.14)), sell at $21.18 (sell or trim at estimated value), stop $14.68; chart-based entry, not a value bargain: keep it small; check the Huntsman merger terms and closing date, earnings, filings and news before confirming.
-- **BE:** WATCH, confidence 35: buy at or below $184.35 (pullback to the 20-day average ($183.44)), sell at $239.66 (twice the risk taken (no value target above the entry)), stop $156.70; chart-based entry, not a value bargain: keep it small; check the terms of the SpaceX fuel-cell order, earnings, filings and news before confirming.
 
 ## Bought (open paper trades)
 
@@ -85,6 +81,8 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **KMT** | Stock | $23.95 | 42.27 shares | $61.02 | $11.83 | Nov 13, 2026 | Feb 3, 2027 (before open) |  |
 | **LPG** | Stock | $47.75 | 17.34 shares | $116.66 | $32.45 | Nov 13, 2026 | Feb 4, 2027 (before open) |  |
 | **FRO** | Stock | $45.19 | 35.32 shares | $144.15 | $31.25 | Dec 11, 2026 | Feb 26, 2027 (before open) |  |
+| **HOPE** | Stock | $10.93 | 112.35 shares | $13.01 | $10.91 | Dec 11, 2026 | Jan 26, 2027 (before open) |  |
+| **BE** | Stock | $175.33 | 7.00 shares | $239.66 | $156.70 | Dec 11, 2026 | Feb 4, 2027 (after close) |  |
 
 ## Closed paper trades
 
