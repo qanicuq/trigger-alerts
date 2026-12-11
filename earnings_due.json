@@ -1,3 +1,14 @@
 {
- "due": []
+ "due": [
+  {
+   "ticker": "DLR",
+   "source": "forensic",
+   "kind": "no_cash",
+   "bullish": true,
+   "earnings_date": null,
+   "earnings_time": null,
+   "requested_at": "2026-12-11T10:00:49.948578-05:00",
+   "trigger_id": "DLR-forensic-2026-11-29"
+  }
+ ]
 }

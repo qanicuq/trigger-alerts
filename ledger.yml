@@ -1,4 +1,4 @@
-cash: 1361.701845111876
+cash: 1362.527396712584
 peak_equity: 15792.958456699114
 day_start_equity: 14848.385239555768
 positions:
@@ -94,19 +94,6 @@ positions:
   reserved: 0
   opened: '2026-12-11T09:45:38.862511-05:00'
   source: forensic
-- id: HOPE-forensic-2026-11-19
-  ticker: HOPE
-  action: BUY
-  entry_price: 10.9305
-  quantity: 112.352
-  stop: 10.91
-  target: 13.01
-  max_hold_days: 180
-  review_days: null
-  is_option: false
-  reserved: 0
-  opened: '2026-12-11T09:55:36.769420-05:00'
-  source: forensic
 - id: BE-forensic-2026-12-04
   ticker: BE
   action: BUY
@@ -119,6 +106,19 @@ positions:
   is_option: false
   reserved: 0
   opened: '2026-12-11T09:55:40.596800-05:00'
+  source: forensic
+- id: NFG-forensic-2026-11-13
+  ticker: NFG
+  action: BUY
+  entry_price: 71.6208
+  quantity: 17.056
+  stop: 68.97
+  target: 82.17
+  max_hold_days: 180
+  review_days: null
+  is_option: false
+  reserved: 0
+  opened: '2026-12-11T10:00:47.315241-05:00'
   source: forensic
 closed_trades:
 - id: NBIS-spread-2026-11-16
@@ -338,8 +338,25 @@ closed_trades:
   exit_reason: value reached (fresh analysis)
   pl: 473.05
   closed: '2026-12-09T12:50:31.834904-05:00'
-realized_pl: 390.27229896936035
-last_checked: '2026-12-11T09:55:25.847612-05:00'
+- id: HOPE-forensic-2026-11-19
+  ticker: HOPE
+  action: BUY
+  entry_price: 10.9305
+  quantity: 112.352
+  stop: 10.91
+  target: 13.01
+  max_hold_days: 180
+  review_days: null
+  is_option: false
+  reserved: 0
+  opened: '2026-12-11T09:55:36.769420-05:00'
+  source: forensic
+  exit_price: 10.880000114440918
+  exit_reason: stop
+  pl: -5.67
+  closed: '2026-12-11T10:00:37.983532-05:00'
+realized_pl: 384.59853582702635
+last_checked: '2026-12-11T10:00:37.983532-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
@@ -423,7 +440,7 @@ stats:
     losses: 3
   forensic-stock:
     wins: 1
-    losses: 1
+    losses: 2
 day_start_date: '2026-12-11'
 max_drawdown_pct: 7.37
 option_cash: 4983.0
