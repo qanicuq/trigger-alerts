@@ -9,6 +9,16 @@
    "earnings_time": null,
    "requested_at": "2026-12-11T10:00:49.948578-05:00",
    "trigger_id": "DLR-forensic-2026-11-29"
+  },
+  {
+   "ticker": "WM",
+   "source": "forensic",
+   "kind": "swap_check",
+   "bullish": true,
+   "earnings_date": null,
+   "earnings_time": null,
+   "requested_at": "2026-12-11T10:50:43.376283-05:00",
+   "trigger_id": "FMAO-forensic-2026-11-19"
   }
  ]
 }

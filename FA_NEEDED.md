@@ -1,11 +1,12 @@
 # FA Needed
-Updated 2026-12-11 10:45 New York time
+Updated 2026-12-11 10:50 New York time
 
 ## 🔴 Needs a fresh FA now
 
 | Ticker | Why | Since | Run |
 | --- | --- | --- | --- |
 | DLR | no cash, and weaker than your weakest holding | 2026-12-11 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
+| WM | no cash; checking whether to sell it to make room for FMAO | 2026-12-11 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
 
 ## 🟡 FA needed soon
 
