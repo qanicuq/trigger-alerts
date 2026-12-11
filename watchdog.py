@@ -7,7 +7,9 @@ phone alert when a check is missing. Weekdays that are not NYSE holidays only.
 
 Modes, by New York time:
   08:30-09:37  before the open:  did yesterday's last check run?        (alert only on a problem)
-  09:38-16:08  market hours:     did every check due 8+ minutes ago run? (alert only on a problem)
+  09:38-16:08  market hours:     were 2+ half-hour checks in a row missed? (alert only on a problem)
+One missed half-hour slot is not pushed (Dec 11 2026): short hiccups fix themselves 5 minutes later,
+so only 2 missed slots in a row (about 40+ minutes with no check) count as a problem.
   16:09-17:59  after the close:  did today's last check run?             (quiet "all good" if yes)
 Anything else exits silently.
 """
@@ -20,6 +22,7 @@ SLOT_FIRST = dtime(9, 30)
 SLOT_LAST = dtime(16, 0)
 GRACE = timedelta(minutes=8)       # a check normally starts within a minute of its slot
 TOLERANCE = timedelta(minutes=1)   # in case a check fires a few seconds early
+MISSES_TO_ALERT = 2                # missed slots in a row before a push (user, Dec 11 2026)
 RUNS_PAGE = "https://github.com/qanicuq/trigger-alerts/actions/workflows/check.yml"
 
 
@@ -70,7 +73,7 @@ def evaluate(now, last):
 
     if dtime(8, 30) <= t < dtime(9, 38):
         final = slots_on(previous_trading_day(today))[-1]
-        if last is None or last < final - TOLERANCE:
+        if last is None or last < slots_on(previous_trading_day(today))[-MISSES_TO_ALERT] - TOLERANCE:
             return ("Trigger check problem before the open",
                     f"The last check of the previous trading day ({final:%a %H:%M}) never ran. "
                     f"Last check: {_when(last, now)}. Look at cron-job.org and the Check triggers runs.",
@@ -80,7 +83,7 @@ def evaluate(now, last):
     if dtime(9, 38) <= t < dtime(16, 9):
         due = [s for s in slots_on(today) if s + GRACE <= now]
         missed = [s for s in due if last is None or last < s - TOLERANCE]
-        if not missed:
+        if len(missed) < MISSES_TO_ALERT:
             return None
         mins = f"{int((now - last).total_seconds() // 60)} min ago" if last else "no record"
         return ("Trigger check is late",
@@ -91,7 +94,7 @@ def evaluate(now, last):
 
     if dtime(16, 9) <= t < dtime(18, 0):
         final = slots_on(today)[-1]
-        if last is None or last < final - TOLERANCE:
+        if last is None or last < slots_on(today)[-MISSES_TO_ALERT] - TOLERANCE:
             return ("Trigger check missed today",
                     f"The last check of the day ({final:%H:%M}) never ran. Last check: {_when(last, now)}.",
                     "high")

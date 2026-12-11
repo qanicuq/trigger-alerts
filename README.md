@@ -8,7 +8,7 @@ You drop a trigger file into the inbox folder. The bot checks every half hour du
 
 ## Watchdog
 
-A separate GitHub schedule (not cron-job.org) checks that the half-hour checks really ran, on weekdays that are not NYSE holidays. It sends a phone alert if a check is late, once before the open (did yesterday's last check run?) and once after the close (a quiet "all good" if the day's last check ran). See `watchdog.py` and `.github/workflows/watchdog.yml`.
+A separate GitHub schedule (not cron-job.org) checks that the half-hour checks really ran, on weekdays that are not NYSE holidays. It sends a phone alert if two half-hour checks in a row are missed (one miss is ignored, Dec 11 2026), once before the open (did yesterday's last check run?) and once after the close (a quiet "all good" if the day's last check ran). See `watchdog.py` and `.github/workflows/watchdog.yml`.
 
 ## No cash, swaps and chart-based triggers (2026-11-20)
 
