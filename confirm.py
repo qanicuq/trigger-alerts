@@ -108,6 +108,8 @@ def _kelly_size(tr, ledger, entry, stop, target, max_profit=None, max_loss=None)
         max_by_pos = (common.MAX_POSITION_STOCK * equity) / entry
         max_by_cash = cash / entry
         full = min(shares, max_by_pos)
+        if common.is_chart_based(tr):
+            full *= common.CHART_BUY_FRACTION  # chart-based entry: half size (user, 2026-12-11)
         min_dollars = full * entry / 3
         if cash < min_dollars:
             return None, risk_fraction, p, b, f"no cash: ${cash:.2f} is less than a third of a normal buy (${min_dollars:.0f})"

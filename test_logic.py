@@ -1884,23 +1884,25 @@ class TestNoCashDelay(unittest.TestCase):
             "requested_at": "2026-11-20T12:47:00-05:00", "trigger_id": "N",
         }])
 
-    def test_chart_based_trigger_is_not_bought(self):
+    def test_chart_based_trigger_is_bought(self):
+        # 2026-12-11: chart-based triggers are paper-bought again, at half size (sizing in confirm._kelly_size)
         tr = TestEarnings._tr(self, recommendation="Wait for a chart-based entry near support",
                               expires="2099-01-01", earnings_date="2099-02-18")
         ntfy, place = TestEarnings._run_main(self, tr)
-        place.assert_not_called()
-        self.assertEqual(tr["status"], "active")
-        titles = [c[0][0] for c in ntfy.call_args_list]
-        self.assertEqual(titles.count("RIG: trigger met, not bought (chart-based)"), 1)
-        body = next(c[0][1] for c in ntfy.call_args_list if c[0][0].endswith("(chart-based)"))
-        self.assertIn("5.00", body)
-        self.assertIn("Wait for a chart-based entry near support", body)
-        self.assertIn("SKILL.md section 6", body)
-        self.assertEqual(tr["chart_alerted"], common.now_ny().date().isoformat())
-        ntfy2, place2 = TestEarnings._run_main(self, tr)
-        place2.assert_not_called()
-        self.assertEqual(tr["status"], "active")
-        self.assertNotIn("RIG: trigger met, not bought (chart-based)", [c[0][0] for c in ntfy2.call_args_list])
+        place.assert_called_once()
+        body = next(c[0][1] for c in ntfy.call_args_list if c[0][0] == "RIG: trigger met")
+        self.assertIn("half the normal size", body)
+
+    def test_chart_based_buy_is_half_size(self):
+        value = {"action": "BUY", "source": "forensic", "recommendation": "Value is above the price"}
+        chart = {"action": "BUY", "source": "forensic", "recommendation": "chart-based entry, not a value bargain"}
+        ledger = {"cash": 10000.0, "positions": [], "stats": {}}
+        with patch("confirm._compute_equity", return_value=10000.0):
+            q_v, _, _, _, r_v = confirm._kelly_size(value, ledger, 100.0, 90.0, 130.0)
+            q_c, _, _, _, r_c = confirm._kelly_size(chart, ledger, 100.0, 90.0, 130.0)
+        self.assertIsNone(r_v)
+        self.assertIsNone(r_c)
+        self.assertAlmostEqual(q_c, math.floor(q_v * 0.5 * 10000) / 10000, places=4)
 
     def test_value_based_trigger_still_buys(self):
         tr = TestEarnings._tr(self, recommendation="Value is above the price; buy under 20",

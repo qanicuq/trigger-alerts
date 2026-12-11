@@ -1150,18 +1150,6 @@ def main():
                     priority="high", click_url=page, action_label="Open the report", action_url=page)
                 tr["hold_alerted"] = last
                 changed = True
-        elif met and common.is_chart_based(tr):
-            if tr.get("chart_alerted") != today:
-                price = common.last_price(ticker) or 0
-                common.ntfy(
-                    f"{ticker}: trigger met, not bought (chart-based)",
-                    f"Price: {price:.2f}\n"
-                    f"{tr.get('recommendation') or ''}\n"
-                    "Its report says chart-based entry, not a value bargain, so there is no margin of safety (SKILL.md section 6). "
-                    "The bot does not buy these automatically. Run a fresh Forensic Analysis if you want a new look.",
-                )
-                tr["chart_alerted"] = today
-                changed = True
         elif met:
             tr["status"] = "awaiting_confirm"
             tr["alerted_at"] = now.isoformat()
@@ -1171,6 +1159,8 @@ def main():
                 f"Rec: {tr.get('recommendation', '')}\n"
                 f"Conditions met. Paper-buying automatically now."
             )
+            if common.is_chart_based(tr):
+                body += "\nChart-based entry, not a value bargain: bought at half the normal size."
             if tr.get("contract"):
                 body += f"\nContract: {tr['contract']}"
             warn = _earnings_warning(tr, now.date())
