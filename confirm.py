@@ -69,8 +69,10 @@ def _kelly_size(tr, ledger, entry, stop, target, max_profit=None, max_loss=None)
     elif is_option:
         b = 1.0  # 0.20 / 0.20
     else:
-        if stop is None or target is None or entry <= stop:
-            return None, 0, p, 0, "bad stop/target"
+        if stop is None or target is None:
+            return None, 0, p, 0, "no stop or target set"
+        if entry <= stop:
+            return None, 0, p, 0, f"price ${entry:.2f} is already at or below the ${stop:.2f} stop"
         b = (target - entry) / (entry - stop)
     k = p - (1 - p) / b if b > 0 else -1
     risk_fraction = common.KELLY_FRACTION * k
@@ -103,7 +105,7 @@ def _kelly_size(tr, ledger, entry, stop, target, max_profit=None, max_loss=None)
         return 1, risk_fraction, p, b, None
     else:
         if entry <= stop:
-            return None, risk_fraction, p, b, "stop not below entry"
+            return None, risk_fraction, p, b, f"price ${entry:.2f} is already at or below the ${stop:.2f} stop"
         shares = dollars_at_risk / (entry - stop)
         max_by_pos = (common.MAX_POSITION_STOCK * equity) / entry
         max_by_cash = cash / entry
@@ -359,7 +361,7 @@ def place(tr, ledger, force=False):
         if refuse:
             if _delay_if_weaker(tr, ledger, fill, target, stop, refuse.startswith("no cash")):
                 return False
-            common.ntfy(f"Skipped {ticker}: {refuse}", f"p={p:.2f} b={b:.2f}")
+            common.ntfy(f"Skipped {ticker}: {refuse}", f"Not bought.\nTrade ID: {tr.get('id')}")
             return False
 
     # Cash check already in sizing

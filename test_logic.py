@@ -202,6 +202,14 @@ class TestKelly(unittest.TestCase):
                 self.assertIsNone(refuse)
                 self.assertEqual(qty, 1)
 
+    def test_price_below_stop_says_so(self):
+        # OLN, 2026-12-11: price fell under the stop before the buy (alert said "bad stop/target")
+        tr = {"action": "BUY", "source": "forensic", "backtest": {"wins": 0, "losses": 1}}
+        ledger = {"cash": 2590, "stats": {}, "positions": []}
+        qty, rf, p, b, refuse = confirm._kelly_size(tr, ledger, 14.4222, 14.68, 21.18)
+        self.assertIsNone(qty)
+        self.assertEqual(refuse, "price $14.42 is already at or below the $14.68 stop")
+
 
 class TestExits(unittest.TestCase):
     def test_option_exits(self):

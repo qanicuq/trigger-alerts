@@ -1157,10 +1157,10 @@ def main():
             body = (
                 f"Price: {price:.2f}\n"
                 f"Rec: {tr.get('recommendation', '')}\n"
-                f"Conditions met. Paper-buying automatically now."
+                f"Conditions met. Trying to paper-buy now."
             )
             if common.is_chart_based(tr):
-                body += "\nChart-based entry, not a value bargain: bought at half the normal size."
+                body += "\nChart-based entry, not a value bargain: half the normal size."
             if tr.get("contract"):
                 body += f"\nContract: {tr['contract']}"
             warn = _earnings_warning(tr, now.date())
