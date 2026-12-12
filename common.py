@@ -3,7 +3,7 @@ import time
 import yaml
 import requests
 import yfinance as yf
-from datetime import datetime, date, time as dtime
+from datetime import datetime, date, timedelta, time as dtime
 from zoneinfo import ZoneInfo
 
 NTFY_URL = "https://ntfy.sh/" + os.environ.get("NTFY_TOPIC", "")
@@ -206,7 +206,45 @@ def _yf_call(func, *args, **kwargs):
     return None
 
 
+# ---------- FMP first, Yahoo only as the backup (Dec 2026) ----------
+_FMP = "https://financialmodelingprep.com/stable/"
+_fmp_quotes = {}  # one FMP quote per ticker per run (each check is its own short run)
+
+
+def _fmp(path, **params):
+    """FMP list reply, or None (no FMP_API_KEY, HTTP error, or empty). The key goes in a header, never the URL."""
+    key = os.environ.get("FMP_API_KEY")
+    if not key:
+        return None
+    try:
+        r = requests.get(_FMP + path, params=params, headers={"apikey": key}, timeout=20)
+        if r.status_code != 200:
+            print(f"FMP {path}: HTTP {r.status_code}, using Yahoo")
+            return None
+        rows = r.json()
+    except Exception as e:
+        print(f"FMP {path} failed ({type(e).__name__}), using Yahoo")
+        return None
+    return rows if isinstance(rows, list) and rows else None
+
+
+def _fmp_quote(ticker):
+    """FMP's real-time quote dict (price, open, dayHigh, dayLow, volume, timestamp), or None."""
+    if ticker not in _fmp_quotes:
+        rows = _fmp("quote", symbol=ticker)
+        q = rows[0] if rows else None
+        try:
+            ok = q is not None and float(q.get("price") or 0) > 0
+        except (TypeError, ValueError):
+            ok = False
+        _fmp_quotes[ticker] = q if ok else None
+    return _fmp_quotes[ticker]
+
+
 def last_price(ticker):
+    q = _fmp_quote(ticker)
+    if q:
+        return float(q["price"])
     t = _yf_call(yf.Ticker, ticker)
     if t is None:
         return None
@@ -219,13 +257,33 @@ def last_price(ticker):
     return None
 
 
+def _fmp_5min_bars(ticker):
+    """[(bar start time in New York, high, low)] for the newest trading day in FMP's 5-minute bars (like Yahoo's
+    history(period="1d", interval="5m")), or None."""
+    today = now_ny().date()
+    rows = _fmp("historical-chart/5min", symbol=ticker,
+                **{"from": (today - timedelta(days=7)).isoformat(), "to": today.isoformat()})
+    if not rows:
+        return None
+    try:
+        newest = max(str(r["date"])[:10] for r in rows)
+        bars = [(datetime.fromisoformat(str(r["date"])).replace(tzinfo=NY), float(r["high"]), float(r["low"]))
+                for r in rows if str(r["date"])[:10] == newest]
+    except (KeyError, TypeError, ValueError):
+        return None
+    return bars or None
+
+
 def high_low_since(ticker, since_iso):
-    t = _yf_call(yf.Ticker, ticker)
-    if t is None:
-        return None, None
-    hist = _yf_call(lambda: t.history(period="1d", interval="5m"))
-    if hist is None or hist.empty:
-        return None, None
+    bars = _fmp_5min_bars(ticker)
+    if bars is None:
+        t = _yf_call(yf.Ticker, ticker)
+        if t is None:
+            return None, None
+        hist = _yf_call(lambda: t.history(period="1d", interval="5m"))
+        if hist is None or hist.empty:
+            return None, None
+        bars = [(idx.to_pydatetime(), float(row["High"]), float(row["Low"])) for idx, row in hist.iterrows()]
     since = None
     if since_iso:
         try:
@@ -236,15 +294,14 @@ def high_low_since(ticker, since_iso):
             since = None
     highs = []
     lows = []
-    for idx, row in hist.iterrows():
-        bar_time = idx.to_pydatetime()
+    for bar_time, high, low in bars:
         if bar_time.tzinfo is None:
             bar_time = bar_time.replace(tzinfo=NY)
         else:
             bar_time = bar_time.astimezone(NY)
         if since is None or bar_time > since:
-            highs.append(float(row["High"]))
-            lows.append(float(row["Low"]))
+            highs.append(high)
+            lows.append(low)
     if not highs:
         return None, None
     return max(highs), min(lows)
@@ -287,8 +344,15 @@ def _release_time(ts):
 def next_earnings_info(ticker, today=None):
     """(date, timing) of the next earnings on or after `today` (New York), or (None, None).
     timing is 'BMO' (before the open), 'AMC' (after the close) or None (not known yet).
+    The date comes from FMP first (Dec 2026). FMP gives no release time, so timing is None (treated like after the
+    close: the reminder comes the next weekday morning, never early). Yahoo is used only when FMP has nothing.
     When Yahoo only gives a window (two dates), the later one is used so a reminder never comes early."""
     today = today or now_ny().date()
+    rows = _fmp("earnings", symbol=ticker, limit=8)
+    if rows:
+        dates = sorted(d for d in (_to_date(r.get("date")) for r in rows) if d and d >= today)
+        if dates:
+            return dates[0], None
     t = _yf_call(yf.Ticker, ticker)
     if t is None:
         return None, None
@@ -313,7 +377,43 @@ def next_earnings(ticker, today=None):
     return next_earnings_info(ticker, today)[0]
 
 
+def _fmp_daily_bars(ticker, period):
+    """Daily bars like Yahoo's history(period, interval="1d"): split- and dividend-adjusted, New York dates,
+    with today's unfinished bar from FMP's real-time quote during a trading day (Yahoo includes it too, and the
+    volume ratio uses it). None when FMP fails or its newest day is over a week old."""
+    import pandas as pd
+    today = now_ny().date()
+    days = {"1y": 366, "2y": 731}.get(period, 731)
+    rows = _fmp("historical-price-eod/dividend-adjusted", symbol=ticker,
+                **{"from": (today - timedelta(days=days)).isoformat()})
+    if not rows:
+        return None
+    try:
+        recs = sorted((str(r["date"])[:10], float(r["adjOpen"]), float(r["adjHigh"]), float(r["adjLow"]),
+                       float(r["adjClose"]), float(r.get("volume") or 0)) for r in rows if r.get("adjClose"))
+    except (KeyError, TypeError, ValueError):
+        return None
+    if not recs or (today - date.fromisoformat(recs[-1][0])).days > 7:
+        return None
+    if recs[-1][0] < today.isoformat():
+        q = _fmp_quote(ticker)
+        try:
+            qd = datetime.fromtimestamp(int(q["timestamp"]), NY).date() if q else None
+            bar = (today.isoformat(), float(q["open"]), float(q["dayHigh"]), float(q["dayLow"]),
+                   float(q["price"]), float(q.get("volume") or 0)) if qd == today else None
+        except (KeyError, TypeError, ValueError):
+            bar = None
+        if bar and min(bar[1:5]) > 0:
+            recs.append(bar)
+    idx = pd.DatetimeIndex([pd.Timestamp(r[0]) for r in recs]).tz_localize(NY)
+    return pd.DataFrame({"Open": [r[1] for r in recs], "High": [r[2] for r in recs], "Low": [r[3] for r in recs],
+                         "Close": [r[4] for r in recs], "Volume": [r[5] for r in recs]}, index=idx)
+
+
 def get_daily_bars(ticker, period="2y"):
+    hist = _fmp_daily_bars(ticker, period)
+    if hist is not None:
+        return hist
     t = _yf_call(yf.Ticker, ticker)
     if t is None:
         return None

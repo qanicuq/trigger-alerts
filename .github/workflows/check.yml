@@ -19,6 +19,8 @@ env:
   TT_CLIENT_ID: ${{ secrets.TT_CLIENT_ID }}
   TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
   TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+  # Stock prices and earnings dates from FMP; Yahoo only as the backup (Dec 2026).
+  FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
 
 jobs:
   check:

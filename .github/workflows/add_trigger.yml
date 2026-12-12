@@ -10,6 +10,8 @@ permissions:
   contents: write
 env:
   NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+  # Stock prices and earnings dates from FMP; Yahoo only as the backup (Dec 2026).
+  FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
 
 jobs:
   add:
