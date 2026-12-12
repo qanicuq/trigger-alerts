@@ -3817,3 +3817,44 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-11'
   added_at: 2026-12-11 20:56
+- id: IBIT-option-2026-12-11
+  source: option
+  ticker: IBIT
+  action: SPREAD
+  conditions:
+  - type: price
+    op: '>='
+    value: 25.75
+  - type: price
+    op: <=
+    value: 29.68
+  contract:
+    expiry: 2027-02-19
+    legs:
+    - side: buy
+      right: put
+      strike: 27
+    - side: sell
+      right: put
+      strike: 20
+  option_exits:
+    target_premium: 4.665
+    stop_premium: 1.165
+    target_price: 20.0
+    stop_price: 29.68
+    exit_by: 2027-01-29
+  recommendation: 'PLAY (small size): Feb 19, 2027 $27/$20 bear put spread for a debit
+    of about $2.33 (buy the $27 put, sell the $20 put, one order), entered while IBIT
+    is between $25.75 and $29.68; take profit near $4.67, cut at $1.17 or if IBIT
+    closes above $29.68, close by Jan 29; check before confirming: Forensic Analysis
+    for IBIT (queued), bid-ask on both legs within 10% of mid in market hours, and
+    weekend bitcoin moves (IBIT gaps at the open).'
+  report_date: 2026-12-11
+  expires: 2027-01-10
+  status: active
+  backtest:
+    wins: 0
+    losses: 0
+    signals: 0
+  earnings_checked: '2026-12-11'
+  added_at: 2026-12-11 22:28

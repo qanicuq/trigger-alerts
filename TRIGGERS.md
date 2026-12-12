@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 11, 2026 at 8:56 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 11, 2026 at 10:28 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**27 watching** · **10 bought (open)** · **39 ended**
+**28 watching** · **10 bought (open)** · **39 ended**
 
 ## Watching now
 
@@ -37,6 +37,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 | **SMP** | Short put ($40, exp Jan 15, 2027) | Price at least 0% above the 50-day average | profit $28.00 per unit | loss $-57.00 per unit, stock $29.09, by Jan 14, 2027 | Feb 25, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
 | **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16, stock $95.26, by Dec 24, 2026 | Price at least 0% above the 20-day average<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16, stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
+| **IBIT** | buy 27 put, sell 20 put, exp Feb 19, 2027 — target premium $4.67, stock $20.00; stop premium $1.17, stock $29.68, by Jan 29, 2027 | Price at or above $25.75<br>Price at or below $29.68 | premium $4.67, stock $20.00 | premium $1.17, stock $29.68, by Jan 29, 2027 | — | Jan 10, 2027 | Option Calc, Dec 11, 2026 |
 
 **Notes from each report**
 
@@ -67,6 +68,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **BWXT:** WATCH, confidence 70: buy at or below $108.71 (pullback to the 60-day low (support) ($108.17)), sell at $132.41 (twice the risk taken (no value target above the entry)), stop $96.86; chart-based entry, not a value bargain: keep it small; check whether the 10-Q/A filed 2026-08-05 restated any numbers, earnings, filings and news before confirming.
 - **SMP:** Watch idea, not a trade yet: sell the Jan 15 2027 $40 put (short put, credit about $0.57 by model) only while SMP is at or above its 50-day average; check before confirming: a real market in this put (open interest 500+ and a bid-ask gap under 15% of the middle; today the whole SMP chain has 107 open contracts), a fresh Forensic Analysis with an intrinsic value, and the exact margin in tastytrade.
 - **IRM:** WATCH (no trade yet): Jan 15, 2027 $100/$110 bull call spread for a debit of about $4.33 (buy the $100 call, sell the $110 call), only once IRM closes back above its 20-day average; the plan closes it by Dec 24, so if this has not triggered by Dec 23, re-run Option Calc; check before confirming: Forensic Analysis for IRM (queued, no intrinsic value yet), bid-ask on both legs within 10% of mid in market hours, and the next earnings date (about Feb 11).
+- **IBIT:** PLAY (small size): Feb 19, 2027 $27/$20 bear put spread for a debit of about $2.33 (buy the $27 put, sell the $20 put, one order), entered while IBIT is between $25.75 and $29.68; take profit near $4.67, cut at $1.17 or if IBIT closes above $29.68, close by Jan 29; check before confirming: Forensic Analysis for IBIT (queued), bid-ask on both legs within 10% of mid in market hours, and weekend bitcoin moves (IBIT gaps at the open).
 
 ## Bought (open paper trades)
 
