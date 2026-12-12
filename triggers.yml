@@ -3773,3 +3773,47 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-11'
   added_at: 2026-12-11 20:34
+- id: IRM-option-2026-12-11
+  source: option
+  ticker: IRM
+  action: SPREAD
+  conditions:
+  - type: price_vs
+    ref: sma20
+    op: '>='
+    pct: 0
+  - type: price
+    op: <=
+    value: 110
+  contract:
+    expiry: 2027-01-15
+    legs:
+    - side: buy
+      right: call
+      strike: 100
+    - side: sell
+      right: call
+      strike: 110
+  option_exits:
+    target_premium: 7.16
+    stop_premium: 2.16
+    target_price: 110
+    stop_price: 95.26
+    exit_by: 2026-12-24
+  recommendation: 'WATCH (no trade yet): Jan 15, 2027 $100/$110 bull call spread for
+    a debit of about $4.33 (buy the $100 call, sell the $110 call), only once IRM
+    closes back above its 20-day average; the plan closes it by Dec 24, so if this
+    has not triggered by Dec 23, re-run Option Calc; check before confirming: Forensic
+    Analysis for IRM (queued, no intrinsic value yet), bid-ask on both legs within
+    10% of mid in market hours, and the next earnings date (about Feb 11).'
+  report_date: 2026-12-11
+  expires: 2027-01-07
+  status: active
+  backtest:
+    wins: 0
+    losses: 0
+    signals: 0
+  earnings_date: '2027-02-11'
+  earnings_time: BMO
+  earnings_checked: '2026-12-11'
+  added_at: 2026-12-11 20:56
