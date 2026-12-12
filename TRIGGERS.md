@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 11, 2026 at 4:40 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 11, 2026 at 8:34 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**25 watching** · **10 bought (open)** · **39 ended**
+**26 watching** · **10 bought (open)** · **39 ended**
 
 ## Watching now
 
@@ -35,6 +35,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **DLR** | Buy shares — no cash, waiting for a fresh Forensic Analysis | Price at or below $161.45 | $186.50 | $148.92 | Feb 11, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
+| **SMP** | Short put ($40, exp Jan 15, 2027) | Price at least 0% above the 50-day average | profit $28.00 per unit | loss $-57.00 per unit, stock $29.09, by Jan 14, 2027 | Feb 25, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
 
 **Notes from each report**
 
@@ -63,6 +64,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **EQIX:** WATCH, confidence 40: buy at or below $931.19 (pullback to the 60-day low (support) ($926.56)), sell at $1,071.27 (twice the risk taken (no value target above the entry)), stop $861.15; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **DLR:** WATCH, confidence 40: buy at or below $161.45 (pullback to the 60-day low (support) ($160.65)), sell at $186.50 (twice the risk taken (no value target above the entry)), stop $148.92; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **BWXT:** WATCH, confidence 70: buy at or below $108.71 (pullback to the 60-day low (support) ($108.17)), sell at $132.41 (twice the risk taken (no value target above the entry)), stop $96.86; chart-based entry, not a value bargain: keep it small; check whether the 10-Q/A filed 2026-08-05 restated any numbers, earnings, filings and news before confirming.
+- **SMP:** Watch idea, not a trade yet: sell the Jan 15 2027 $40 put (short put, credit about $0.57 by model) only while SMP is at or above its 50-day average; check before confirming: a real market in this put (open interest 500+ and a bid-ask gap under 15% of the middle; today the whole SMP chain has 107 open contracts), a fresh Forensic Analysis with an intrinsic value, and the exact margin in tastytrade.
 
 ## Bought (open paper trades)
 

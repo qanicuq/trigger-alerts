@@ -3735,3 +3735,41 @@ triggers:
   chart_alerted: '2026-12-11'
   alerted_at: '2026-12-11T09:55:25.847612-05:00'
   frozen: true
+- id: SMP-option-2026-12-11
+  source: option
+  ticker: SMP
+  action: POSITION
+  strategy: cash_secured_put
+  bullish: true
+  conditions:
+  - type: price_vs
+    ref: sma50
+    op: '>='
+    pct: 0
+  contract:
+    expiry: 2027-01-15
+    legs:
+    - side: sell
+      right: put
+      strike: 40
+  option_exits:
+    target_pl: 28
+    stop_pl: -57
+    stop_price: 29.09
+    exit_by: 2027-01-14
+  recommendation: 'Watch idea, not a trade yet: sell the Jan 15 2027 $40 put (short
+    put, credit about $0.57 by model) only while SMP is at or above its 50-day average;
+    check before confirming: a real market in this put (open interest 500+ and a bid-ask
+    gap under 15% of the middle; today the whole SMP chain has 107 open contracts),
+    a fresh Forensic Analysis with an intrinsic value, and the exact margin in tastytrade.'
+  report_date: 2026-12-11
+  expires: 2027-01-07
+  status: active
+  backtest:
+    wins: 0
+    losses: 0
+    signals: 0
+  earnings_date: '2027-02-25'
+  earnings_time: BMO
+  earnings_checked: '2026-12-11'
+  added_at: 2026-12-11 20:34
