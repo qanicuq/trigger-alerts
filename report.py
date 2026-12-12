@@ -23,7 +23,7 @@ MACRO_NAMES = {
 }
 SOURCE_NAMES = {"forensic": "Forensic Analysis", "option": "Option Calc", "macro": "Macro"}
 OP_WORDS = {">=": "at or above", "<=": "at or below"}
-SPREAD_EXITS = "+50% of max profit / −50% of max loss / 7 days before expiry"
+SPREAD_EXITS = "+50% of max profit / −50% of max loss (sold spreads only) / 7 days before expiry"
 
 
 def _earn(tr):
@@ -114,7 +114,7 @@ def _ox_levels(ox):
     if ox.get("stop_pl") is not None:
         stops.append(f"loss {_money(ox.get('stop_pl'))} per unit")
     if ox.get("stop_premium") is not None:
-        stops.append(f"premium {_money(ox.get('stop_premium'))}")
+        stops.append(f"premium {_money(ox.get('stop_premium'))} (sold spreads only)")
     if ox.get("stop_price") is not None:
         stops.append(f"stock {_money(ox.get('stop_price'))}")
     if ox.get("exit_by"):
@@ -239,10 +239,10 @@ def write_triggers_page():
                 target, stop = shown if shown else ("—", "7 days before expiry")
             elif tr.get("action") == "SPREAD":
                 shown = _ox_levels(tr.get("option_exits"))
-                target, stop = shown if shown else ("+50% of max profit", "−50% of max loss / 7 days before expiry")
+                target, stop = shown if shown else ("+50% of max profit", "−50% of max loss (sold spreads only) / 7 days before expiry")
             elif tr.get("action", "").startswith("BUY_"):
                 shown = _ox_levels(tr.get("option_exits"))
-                target, stop = shown if shown else ("+20% on the option", "−20% on the option")
+                target, stop = shown if shown else ("+20% on the option", "7 days before expiry")
             else:
                 ep = tr.get("exit_plan") or {}
                 target = _exit_level(ep.get("target"), tr.get("resolved_target"))
@@ -288,7 +288,7 @@ def write_triggers_page():
             elif p.get("action") == "SPREAD":
                 what = f"{_spread_desc(p.get('legs'), p.get('expiry'))} — {_spread_exits(p)}"
                 shown = _ox_levels(p.get("option_exits"))
-                target, stop = shown if shown else ("+50% of max profit", "−50% of max loss / 7 days before expiry")
+                target, stop = shown if shown else ("+50% of max profit", "−50% of max loss (sold spreads only) / 7 days before expiry")
                 bought = p.get("entry_price")
             else:
                 what = "Option" if is_opt else "Stock"

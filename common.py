@@ -24,6 +24,7 @@ MAX_RISK_PER_TRADE = 0.05
 MAX_POSITION_STOCK = 0.25
 MAX_POSITION_OPTION = 0.10
 MAX_POSITION_COMBO = 0.25  # POSITION trades (short puts, covered calls, etc.); user chose 25% on 2026-10-31
+MAX_OPTION_BUYING = 0.15  # bought calls/puts + debit spreads together: at most 15% of the whole paper account (McMillan; user, 2026-12-12)
 MAX_OPEN_POSITIONS = None  # None = unlimited (user, 2026-10-30). Original setting was 4.
 DAILY_LOSS_LIMIT = 0.03
 CHART_BUY_FRACTION = 0.5  # chart-based buys are paper-bought at half the normal size (user, 2026-12-11)
@@ -32,7 +33,8 @@ LOSING_STREAK_HALVE = 3  # after this many losing trades in a row, new trades ar
 SKILL_MIN_TRADES = 30  # below this many closed trades the report says the record is too short to judge skill
 MAX_DRAWDOWN = 0.10
 OPTION_TARGET = 0.20
-OPTION_STOP = 0.20
+# No fixed option-price stop on bought options: they exit when the stock reaches stop_price, the reason
+# for the trade is proven wrong (Sinclair; user, 2026-12-12). SPREAD_STOP is kept only for the odds math in confirm.py.
 OPTION_TIME_EXIT_DAYS = 7
 SPREAD_TARGET = 0.50
 SPREAD_STOP = 0.50

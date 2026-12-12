@@ -57,15 +57,17 @@ The bot saves the highest and lowest price it has seen in `seen_high` / `seen_lo
 
 Stop/target forms: {price: 39.00} or {pct: -8} or {ref: support20, pct: -1}.
 
-Options ignore exit_plan. Without option_exits they use fixed +20%/-20% and a 7-day-before-expiry exit. When option_exits is set, those levels replace the +20%/-20% rules. The 7-day exit still applies.
+Options ignore exit_plan. BUY_CALL, BUY_PUT and SPREAD triggers must have option_exits with stop_price: the stock price that proves the reason for the trade wrong (Sinclair; user, 2026-12-12). Without it the trigger is rejected. Bought options have no fixed option-price stop: they exit at stop_price, on a thesis-broken alert, at a target, or 7 days before expiry, so the most they can lose is what was paid.
+
+Option buying limit (McMillan; user, 2026-12-12): bought calls, bought puts and debit spreads together may be worth at most 15% of the whole paper account (stock and option money together), counted at today's values. A buy that would go over is skipped with a "Skipped TICKER: option buying limit" alert. Sold options (credit spreads and POSITION trades) don't count.
 
 ## Option exit levels (option_exits)
 
-Optional on BUY_CALL, BUY_PUT and SPREAD. Each key is optional. Allowed keys only: target_premium, stop_premium, target_price (stock price), stop_price (stock price), exit_by (YYYY-MM-DD, not after the contract expiry). Any other key rejects the trigger.
+Required on BUY_CALL, BUY_PUT and SPREAD, and it must include stop_price. The other keys are optional. Allowed keys only: target_premium, stop_premium, target_price (stock price), stop_price (stock price), exit_by (YYYY-MM-DD, not after the contract expiry). Any other key rejects the trigger.
 
-For a single option, target_premium / stop_premium compare to the bid. For a call, target_price is the stock at or above that price and stop_price is the stock at or below it. A put is the reverse. For a spread, the premium keys compare to the spread's net value, and the price keys follow the spread: bullish spreads target a rising stock, bearish spreads target a falling stock. These replace the +20%/-20% rules (single options) or the +50%/-50% rules (spreads). Thesis-broken, no-quote, and the 7-day-before-expiry exit still apply.
+For a single option, target_premium / stop_premium compare to the bid. For a call, target_price is the stock at or above that price and stop_price is the stock at or below it. A put is the reverse. For a spread, the premium keys compare to the spread's net value, and the price keys follow the spread: bullish spreads target a rising stock, bearish spreads target a falling stock. These replace the +20% target (single options) or the +50% target (spreads). stop_premium is only used on a credit (sold) spread; on a bought option or debit spread it is ignored. Thesis-broken, no-quote, and the 7-day-before-expiry exit still apply.
 
-LEAPS example. A call expiring in 2028 should not be sold on a normal 20% premium swing. target_price is the stock price where the call's intrinsic value is the goal. stop_premium is 40% of a $10 entry premium. exit_by is about 6 months before expiry:
+LEAPS example. A call expiring in 2028 should not be sold on a normal 20% premium swing. target_price is the stock price where the call's intrinsic value is the goal. stop_price is the stock price that proves the trade wrong. exit_by is about 6 months before expiry:
 
 ```yaml
 id: ABCD-leaps-2026-10-31
@@ -80,7 +82,6 @@ contract:
   expiry: 2028-01-21
 option_exits:
   target_price: 70.00
-  stop_premium: 6.00
   stop_price: 35.00
   exit_by: 2027-07-21
 recommendation: "LEAPS call: hold for the stock move, not a 20% premium swing"
@@ -133,7 +134,7 @@ report_date: 2026-10-29
 expires: 2026-11-29
 ```
 
-Spreads exit at +50% of max profit, at -50% of max loss, or 7 days before expiry, unless option_exits is set (those levels replace the +50%/-50% rules; the 7-day exit still applies). Only two-leg spreads with the same expiry are allowed.
+Spreads must have option_exits with stop_price. They exit at the option_exits levels, on a thesis-broken alert, or 7 days before expiry. Without a target in option_exits the target is +50% of max profit. Only a credit (sold) spread also stops at -50% of max loss or at stop_premium; a debit (bought) spread does not. Only two-leg spreads with the same expiry are allowed.
 
 ## Other option positions (POSITION)
 

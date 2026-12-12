@@ -51,6 +51,22 @@ def _compute_equity(ledger, account=None):
     return equity
 
 
+def _bought_option_value(ledger):
+    """Current value of open bought calls/puts and debit spreads (entry price above zero). Sold options don't count."""
+    total = 0.0
+    for p in ledger.get("positions") or []:
+        qty = float(p.get("quantity") or 0)
+        entry = float(p.get("entry_price") or 0)
+        if p.get("action") == "SPREAD":
+            if entry > 0:
+                px = p.get("last_value")
+                total += float(entry if px is None else px) * 100 * qty
+        elif p.get("is_option"):
+            px = p.get("last_bid")
+            total += float(entry if px is None else px) * 100 * qty
+    return total
+
+
 def _kelly_size(tr, ledger, entry, stop, target, max_profit=None, max_loss=None):
     """Return (shares_or_contracts, risk_fraction, p, b, refused_reason) or None if refuse."""
     bucket = _bucket(tr)
@@ -362,6 +378,20 @@ def place(tr, ledger, force=False):
             if _delay_if_weaker(tr, ledger, fill, target, stop, refuse.startswith("no cash")):
                 return False
             common.ntfy(f"Skipped {ticker}: {refuse}", f"Not bought.\nTrade ID: {tr.get('id')}")
+            return False
+
+    if is_single or (is_spread and fill > 0):
+        # Bought options + debit spreads together: at most 15% of the whole paper account (McMillan; user, 2026-12-12).
+        # Uses today's values, so after gains no new option buys until it is back under the limit.
+        new_cost = fill * 100 * qty
+        held = _bought_option_value(ledger)
+        limit = common.MAX_OPTION_BUYING * equity
+        if held + new_cost > limit:
+            common.ntfy(
+                f"Skipped {ticker}: option buying limit",
+                f"Bought options would be ${held + new_cost:.0f}, over {common.MAX_OPTION_BUYING:.0%} "
+                f"of the ${equity:.0f} account (${limit:.0f}).\nNot bought.\nTrade ID: {tr.get('id')}",
+            )
             return False
 
     # Cash check already in sizing

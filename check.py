@@ -313,6 +313,8 @@ def _validate_trigger(tr):
         ok_ex, ex_reason = _check_option_exits(tr.get("option_exits"), _OPTION_EXIT_KEYS, c.get("expiry"))
         if not ok_ex:
             return False, ex_reason
+        if not isinstance(tr.get("option_exits"), dict) or tr["option_exits"].get("stop_price") is None:
+            return False, "needs option_exits stop_price (the stock price that proves the trade wrong)"
     if action == "SPREAD":
         c = tr.get("contract") or {}
         legs = c.get("legs")
@@ -341,6 +343,8 @@ def _validate_trigger(tr):
         ok_ex, ex_reason = _check_option_exits(tr.get("option_exits"), _OPTION_EXIT_KEYS, c.get("expiry"))
         if not ok_ex:
             return False, ex_reason
+        if not isinstance(tr.get("option_exits"), dict) or tr["option_exits"].get("stop_price") is None:
+            return False, "needs option_exits stop_price (the stock price that proves the trade wrong)"
     if action == "POSITION":
         strategy = tr.get("strategy")
         if strategy not in _POSITION_STRATEGIES:
@@ -1297,7 +1301,8 @@ def main():
                     ):
                         exit_reason = "target"
                         exit_price = value
-                    elif ox.get("stop_premium") is not None and value <= float(ox["stop_premium"]):
+                    elif entry < 0 and ox.get("stop_premium") is not None and value <= float(ox["stop_premium"]):
+                        # option-price stop only on a credit (sold) spread; debit spreads exit on stop_price (user, 2026-12-12)
                         exit_reason = "stop"
                         exit_price = value
                     elif stock is not None and ox.get("stop_price") is not None and (
@@ -1328,7 +1333,8 @@ def main():
                     if gain >= common.SPREAD_TARGET * max_profit:
                         exit_reason = "target"
                         exit_price = value
-                    elif gain <= -common.SPREAD_STOP * max_loss:
+                    elif entry < 0 and gain <= -common.SPREAD_STOP * max_loss:
+                        # -50% stop only on a credit (sold) spread (user, 2026-12-12)
                         exit_reason = "stop"
                         exit_price = value
                     elif pos.get("thesis_broken"):
@@ -1367,9 +1373,6 @@ def main():
                     ):
                         exit_reason = "target"
                         exit_price = bid
-                    elif ox.get("stop_premium") is not None and bid <= float(ox["stop_premium"]):
-                        exit_reason = "stop"
-                        exit_price = bid
                     elif stock is not None and ox.get("stop_price") is not None and (
                         (bullish and stock <= float(ox["stop_price"])) or
                         ((not bullish) and stock >= float(ox["stop_price"]))
@@ -1394,9 +1397,6 @@ def main():
                 else:
                     if bid >= entry * (1 + common.OPTION_TARGET):
                         exit_reason = "target"
-                        exit_price = bid
-                    elif bid <= entry * (1 - common.OPTION_STOP):
-                        exit_reason = "stop"
                         exit_price = bid
                     elif pos.get("thesis_broken"):
                         exit_reason = "thesis broken"

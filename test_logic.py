@@ -190,7 +190,7 @@ class TestKelly(unittest.TestCase):
             self.assertIsNotNone(refuse)
             self.assertIn("odds not good", refuse)
             # option too big
-            tr_opt = {"action": "BUY_CALL", "source": "option", "ticker": "AAPL", "contract": {"expiry": "2026-12-18", "strike": 100, "right": "call"}}
+            tr_opt = {"action": "BUY_CALL", "source": "option", "ticker": "AAPL", "contract": {"expiry": "2027-12-17", "strike": 100, "right": "call"}}
             with patch("common.option_quote", return_value={"ask": 50, "bid": 49, "last": 50}):
                 qty, rf, p, b, refuse = confirm._kelly_size(tr_opt, ledger, 50, None, None)
                 self.assertIsNotNone(refuse)
@@ -215,7 +215,7 @@ class TestExits(unittest.TestCase):
     def test_option_exits(self):
         # covered by the exit logic in check; basic path tested via mocks if needed
         self.assertEqual(common.OPTION_TARGET, 0.20)
-        self.assertEqual(common.OPTION_STOP, 0.20)
+        self.assertFalse(hasattr(common, "OPTION_STOP"))  # no fixed -20% stop on bought options (user, 2026-12-12)
         self.assertEqual(common.OPTION_TIME_EXIT_DAYS, 7)
 
 
@@ -405,7 +405,10 @@ class TestMacroTriggers(unittest.TestCase):
         self.assertEqual(check._backtest_trigger(self.a), {"wins": 0, "losses": 0, "signals": 0})
 
     def test_manual_file_has_current_tail(self):
-        self.assertEqual(common.load_yaml("manual.yml")["auction_tail_30y_bp"]["value"], 0.1)
+        # The monthly task rewrites this value, so only check that it is a number with a date.
+        tail = common.load_yaml("manual.yml")["auction_tail_30y_bp"]
+        self.assertIsInstance(tail["value"], (int, float))
+        self.assertTrue(tail.get("as_of"))
 
 
 class TestEarnings(unittest.TestCase):
@@ -494,7 +497,7 @@ class TestEarnings(unittest.TestCase):
     def test_closed_position_no_reminder_open_option_gets_one(self, ntfy, ne):
         closed = self._tr(status="filled", earnings_date="2026-11-02")  # position no longer in ledger
         opt = self._tr(id="RIG-option-x", status="filled", source="option", action="BUY_CALL",
-                       contract={"right": "call", "strike": 5, "expiry": "2026-12-18"}, earnings_date="2026-11-02")
+                       contract={"right": "call", "strike": 5, "expiry": "2027-12-17"}, earnings_date="2026-11-02")
         check._earnings_pass([closed, opt], self._now(2026, 11, 3), open_ids={"RIG-option-x"})
         self.assertEqual(ntfy.call_count, 1)
         self.assertIn("paper option", ntfy.call_args[0][1])
@@ -605,7 +608,7 @@ class TestEarnings(unittest.TestCase):
         self.assertTrue(check._bullish(spread("put", 40, 45)))    # bull put
         self.assertFalse(check._bullish(spread("put", 45, 40)))   # bear put
         trig = {"action": "SPREAD", "contract": spread("put", 40, 45)}
-        trig["contract"]["expiry"] = "2026-12-18"
+        trig["contract"]["expiry"] = "2027-12-17"
         self.assertTrue(check._bullish(trig))
 
     @patch("common.ntfy")
@@ -772,7 +775,7 @@ class TestSpreads(unittest.TestCase):
             "action": "SPREAD",
             "source": "option",
             "conditions": [{"type": "price", "op": ">=", "value": 50}],
-            "contract": {"expiry": "2026-12-18", "legs": legs},
+            "contract": {"expiry": "2027-12-17", "legs": legs},
         }
         ledger = {
             "cash": 0.0, "option_cash": cash, "positions": [], "realized_pl": 0.0, "paused": False,
@@ -839,7 +842,7 @@ class TestSpreads(unittest.TestCase):
         pos["last_value"] = pos["entry_price"]  # closing value equals the opening net
         self.assertAlmostEqual(confirm._compute_equity(ledger), start)
 
-    def _spread_trigger(self, legs, expiry="2026-12-18"):
+    def _spread_trigger(self, legs, expiry="2027-12-17"):
         return {
             "id": "ABCD-spread-2026-10-29",
             "source": "option",
@@ -950,8 +953,8 @@ class TestSpreads(unittest.TestCase):
              patch("report.send_report"), \
              patch("report.write_pages"):
             check.main()
-        self.assertEqual(len(ledger.get("closed_trades") or []), 1)
-        return ledger["closed_trades"][0]
+        closed = ledger.get("closed_trades") or []
+        return closed[0] if closed else None
 
     def test_spread_exit_target(self):
         # gain = 3.50 - 2.00 = 1.50, which is 50% of max profit 3.00
@@ -959,11 +962,10 @@ class TestSpreads(unittest.TestCase):
         self.assertEqual(closed["exit_reason"], "target")
         self.assertEqual(closed["exit_price"], 3.50)
 
-    def test_spread_exit_stop(self):
-        # gain = 1.00 - 2.00 = -1.00, which is -50% of max loss 2.00
+    def test_debit_spread_has_no_fixed_50pct_stop(self):
+        # gain = 1.00 - 2.00 = -1.00, -50% of max loss 2.00: a debit spread is held (user, 2026-12-12)
         closed = self._run_spread_exit(2.00, 1.00, 3.00, 2.00)
-        self.assertEqual(closed["exit_reason"], "stop")
-        self.assertEqual(closed["exit_price"], 1.00)
+        self.assertIsNone(closed)
 
 
 class TestOptionExitsAndPositions(unittest.TestCase):
@@ -1077,7 +1079,7 @@ class TestOptionExitsAndPositions(unittest.TestCase):
             check.main()
         return ledger
 
-    def test_leaps_ignores_25pct_drop_but_stops_on_stop_premium(self):
+    def test_bought_call_ignores_stop_premium_and_stops_on_stop_price(self):
         exp = self._far()
         pos = {
             "id": "L1", "ticker": "ABCD", "action": "BUY_CALL", "is_option": True,
@@ -1088,19 +1090,22 @@ class TestOptionExitsAndPositions(unittest.TestCase):
         held = self._run_exit(dict(pos), bid=7.5, stock=55.0)
         self.assertEqual(len(held["closed_trades"]), 0)
         self.assertEqual(len(held["positions"]), 1)
-        sold = self._run_exit(dict(pos), bid=5.9, stock=55.0)
+        held2 = self._run_exit(dict(pos), bid=5.9, stock=55.0)  # under stop_premium 6.0, stock fine: held
+        self.assertEqual(len(held2["closed_trades"]), 0)
+        self.assertEqual(len(held2["positions"]), 1)
+        sold = self._run_exit(dict(pos), bid=0.5, stock=29.0)  # stock at or below stop_price 30: sold
         self.assertEqual(len(sold["positions"]), 0)
         self.assertEqual(sold["closed_trades"][0]["exit_reason"], "stop")
 
-    def test_call_without_option_exits_still_stops_at_20pct(self):
+    def test_call_without_option_exits_has_no_fixed_20pct_stop(self):
         pos = {
             "id": "C1", "ticker": "ABCD", "action": "BUY_CALL", "is_option": True,
             "entry_price": 10.0, "quantity": 1, "strike": 40, "right": "call",
             "expiry": self._far(), "reserved": 0, "source": "option",
         }
-        sold = self._run_exit(pos, bid=8.0, stock=55.0)
-        self.assertEqual(sold["closed_trades"][0]["exit_reason"], "stop")
-        self.assertEqual(sold["closed_trades"][0]["exit_price"], 8.0)
+        held = self._run_exit(pos, bid=8.0, stock=55.0)
+        self.assertEqual(len(held["closed_trades"]), 0)
+        self.assertEqual(len(held["positions"]), 1)
 
     def test_six_strategies_validate_and_bad_legs_reject(self):
         far = self._far()
@@ -1156,6 +1161,10 @@ class TestOptionExitsAndPositions(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("after the contract expiry", reason)
         tr["option_exits"] = {"stop_premium": 6, "target_price": 70, "exit_by": "2027-07-21"}
+        ok, reason = check._validate_trigger(tr)
+        self.assertFalse(ok)  # no stop_price (user, 2026-12-12)
+        self.assertIn("stop_price", reason)
+        tr["option_exits"] = {"stop_premium": 6, "target_price": 70, "stop_price": 30, "exit_by": "2027-07-21"}
         self.assertEqual(check._validate_trigger(tr), (True, ""))
 
     def test_short_put_open_and_close_cash(self):
@@ -1163,7 +1172,7 @@ class TestOptionExitsAndPositions(unittest.TestCase):
         # margin/share = max(0.20*50 - 10 + 2, 0.10*40 + 2) = max(2, 6) = 6 → reserved 600
         # entry_value = -200. Closing ask 1.00 → value -100, profit +100 per unit.
         # Size: floor(25% × 10,000 / (200 + 600)) = 3 units.
-        tr = self._base(contract={"expiry": "2026-12-18", "legs": [{"side": "sell", "right": "put", "strike": 40}]})
+        tr = self._base(contract={"expiry": "2027-12-17", "legs": [{"side": "sell", "right": "put", "strike": 40}]})
         start = 10000.0
         ledger = {
             "cash": 0.0, "option_cash": start, "positions": [], "realized_pl": 0.0, "paused": False,
@@ -1208,7 +1217,7 @@ class TestOptionExitsAndPositions(unittest.TestCase):
 
     def test_position_skipped_when_one_unit_over_25pct(self):
         # Covered call on a $48 stock: one unit ≈ $4,650, over 25% of $10,000 → skipped.
-        tr = self._base(strategy="covered_call", contract={"expiry": "2026-12-18", "legs": [
+        tr = self._base(strategy="covered_call", contract={"expiry": "2027-12-17", "legs": [
             {"side": "buy", "right": "stock"}, {"side": "sell", "right": "call", "strike": 50}]})
         ledger = {"cash": 10000.0, "positions": [], "realized_pl": 0.0, "paused": False,
                   "stats": {}, "day_start_equity": 10000.0, "peak_equity": 10000.0}
@@ -1229,8 +1238,8 @@ class TestOptionExitsAndPositions(unittest.TestCase):
         quotes = {"bid": 2.0, "ask": 2.5, "last": 2.2}
         with patch("common.last_price", return_value=50.0), \
              patch("common.option_quote", return_value=quotes):
-            opening = common.position_value("ABCD", "2026-12-18", legs, opening=True)
-            closing = common.position_value("ABCD", "2026-12-18", legs, opening=False)
+            opening = common.position_value("ABCD", "2027-12-17", legs, opening=True)
+            closing = common.position_value("ABCD", "2027-12-17", legs, opening=False)
         self.assertAlmostEqual(opening, 50 * 100 - 2.0 * 100)
         self.assertAlmostEqual(closing, 50 * 100 - 2.5 * 100)
 
@@ -1267,7 +1276,7 @@ class TestOptionExitsAndPositions(unittest.TestCase):
     def test_report_plain_words(self):
         import tempfile
         import report
-        exp = "2026-12-18"
+        exp = "2027-12-17"
         short = self._base(
             id="ABCD-option-2026-10-31", status="active",
             contract={"expiry": exp, "legs": [{"side": "sell", "right": "put", "strike": 40}]},
@@ -1303,9 +1312,9 @@ class TestOptionExitsAndPositions(unittest.TestCase):
                     report_txt = f.read()
             finally:
                 os.chdir(old)
-        self.assertIn("Short put ($40, exp Dec 18, 2026)", triggers_txt)
-        self.assertIn("Covered call: buy 100 shares + sell $50 call (exp Dec 18, 2026)", triggers_txt)
-        self.assertIn("Short put ($40, exp Dec 18, 2026)", report_txt)
+        self.assertIn("Short put ($40, exp Dec 17, 2027)", triggers_txt)
+        self.assertIn("Covered call: buy 100 shares + sell $50 call (exp Dec 17, 2027)", triggers_txt)
+        self.assertIn("Short put ($40, exp Dec 17, 2027)", report_txt)
 
 
 class TestOneTickerAtATime(unittest.TestCase):
@@ -2114,3 +2123,124 @@ class TestNoQuoteHold(unittest.TestCase):
         pos = {"no_quote_count": 7, "no_quote_since": "x", "no_quote_alerted": True}
         check._quote_ok(pos)
         self.assertEqual(pos, {"no_quote_count": 0})
+
+
+class TestOptionBuyingLimit(unittest.TestCase):
+    """Bought options + debit spreads at most 15% of the whole account (McMillan); exits only when the
+    stock proves the trade wrong, not on option-price stops (Sinclair). User, 2026-12-12."""
+
+    def _far(self, days=400):
+        return (date.today() + timedelta(days=days)).isoformat()
+
+    def _ledger(self, positions=(), option_cash=5000.0):
+        # $10,000 stock cash + option cash + held option value; 15% of $15,000 = $2,250
+        return {"cash": 10000.0, "option_cash": option_cash, "positions": list(positions), "closed_trades": [],
+                "realized_pl": 0.0, "paused": False, "stats": {},
+                "day_start_equity": 15000.0, "peak_equity": 15000.0}
+
+    def _call(self):
+        return {"id": "ABCD-call", "ticker": "ABCD", "action": "BUY_CALL", "source": "option",
+                "conditions": [{"type": "price", "op": ">=", "value": 50}],
+                "contract": {"right": "call", "strike": 50, "expiry": self._far()},
+                "option_exits": {"stop_price": 45}}
+
+    def _place(self, tr, ledger, ask):
+        with patch("common.option_quote", return_value={"bid": ask - 0.1, "ask": ask, "last": ask}), \
+             patch("common.last_price", return_value=50.0), \
+             patch("common.get_daily_bars", return_value=None), \
+             patch("common.ntfy") as ntfy:
+            ok = confirm.place(tr, ledger, force=True)
+        return ok, ntfy
+
+    def _held_spread(self, entry, value):
+        # positions use a different ticker so the one-position-per-ticker rule doesn't interfere
+        return {"id": "WXYZ-spread", "ticker": "WXYZ", "action": "SPREAD", "is_option": True,
+                "entry_price": entry, "last_value": value, "quantity": 1, "reserved": 0,
+                "expiry": self._far(), "max_profit": 3.0, "max_loss": 2.0}
+
+    def test_buy_allowed_under_15pct(self):
+        # account $15,000 (option cash $3,100 + spread worth $1,900); $1,900 + new call $300 = $2,200, under $2,250
+        ok, _ = self._place(self._call(), self._ledger([self._held_spread(2.0, 19.0)], 3100.0), 3.0)
+        self.assertTrue(ok)
+
+    def test_buy_skipped_over_15pct(self):
+        # account $15,000 (option cash $3,000 + spread worth $2,000); $2,000 + new call $300 = $2,300, over $2,250
+        ledger = self._ledger([self._held_spread(2.0, 20.0)], 3000.0)
+        ok, ntfy = self._place(self._call(), ledger, 3.0)
+        self.assertFalse(ok)
+        self.assertEqual(ntfy.call_args[0][0], "Skipped ABCD: option buying limit")
+        self.assertIn("$2300", ntfy.call_args[0][1])
+        self.assertIn("$2250", ntfy.call_args[0][1])
+        self.assertEqual(ledger["option_cash"], 3000.0)  # no money spent
+
+    def test_gains_count_toward_the_limit(self):
+        # spread bought at $2.00 ($200) has grown to $21.00 ($2,100); account $15,000: $2,100 + $300 = $2,400
+        ok, _ = self._place(self._call(), self._ledger([self._held_spread(2.0, 21.0)], 2900.0), 3.0)
+        self.assertFalse(ok)
+
+    def test_sold_options_do_not_count(self):
+        # a credit spread (negative entry) is a sold option, not option buying
+        sold = self._held_spread(-1.5, -1.5)
+        self.assertEqual(confirm._bought_option_value(self._ledger([sold])), 0.0)
+        ok, _ = self._place(self._call(), self._ledger([sold]), 3.0)
+        self.assertTrue(ok)
+
+    def test_bought_option_and_spread_need_stop_price(self):
+        call = self._call()
+        call["option_exits"] = {"stop_premium": 1.0}
+        ok, reason = check._validate_trigger(call)
+        self.assertFalse(ok)
+        self.assertIn("stop_price", reason)
+        call.pop("option_exits")
+        ok, reason = check._validate_trigger(call)
+        self.assertFalse(ok)
+        self.assertIn("stop_price", reason)
+        spread = {"id": "ABCD-spread", "ticker": "ABCD", "action": "SPREAD", "source": "option",
+                  "conditions": [{"type": "price", "op": ">=", "value": 50}],
+                  "contract": {"expiry": self._far(), "legs": [
+                      {"side": "buy", "right": "put", "strike": 55},
+                      {"side": "sell", "right": "put", "strike": 45}]}}
+        ok, reason = check._validate_trigger(spread)
+        self.assertFalse(ok)
+        self.assertIn("stop_price", reason)
+        spread["option_exits"] = {"stop_price": 60}
+        self.assertEqual(check._validate_trigger(spread), (True, ""))
+
+    def _run_spread(self, entry, value, ox, legs):
+        pos = self._held_spread(entry, value)
+        pos.update({"ticker": "ABCD", "legs": legs,
+                    "option_exits": ox, "source": "option", "stop": None, "target": None})
+        today = common.now_ny().date().isoformat()
+        ledger = {"cash": 800.0, "option_cash": 5000.0, "positions": [pos], "closed_trades": [],
+                  "realized_pl": 0.0, "peak_equity": 6000.0, "day_start_equity": 6000.0,
+                  "day_start_date": today, "paused": False, "stats": {}, "sent_slots": {}}
+        files = {"triggers.yml": {"triggers": []}, "ledger.yml": ledger}
+        with patch("common.is_forced", return_value=True), \
+             patch("common.load_yaml", side_effect=lambda p: files.get(p, {})), \
+             patch("common.save_yaml"), \
+             patch("common.spread_value", return_value=value), \
+             patch("common.last_price", return_value=50.0), \
+             patch("common.ntfy"), \
+             patch("check._ingest_inbox", return_value=False), \
+             patch("check._refresh_triggers_page"), \
+             patch("check._write_due"), \
+             patch("report.send_report"), \
+             patch("report.write_pages"):
+            check.main()
+        return ledger
+
+    def test_credit_spread_keeps_its_stop_premium(self):
+        # bull put spread sold for $1.50 credit (entry -1.50); value -3.00 is at its stop_premium of -3.00;
+        # stock $50 is above its stop_price $40, so only the option-price stop can close it
+        ledger = self._run_spread(-1.5, -3.0, {"stop_premium": -3.0, "stop_price": 40},
+                                  [{"side": "sell", "right": "put", "strike": 45},
+                                   {"side": "buy", "right": "put", "strike": 40}])
+        self.assertEqual(ledger["closed_trades"][0]["exit_reason"], "stop")
+
+    def test_debit_spread_ignores_stop_premium(self):
+        # bear put spread bought for $2.00; value $0.90 is under stop_premium $1.00,
+        # but the stock ($50) is still under its stop_price $60, so it is held
+        ledger = self._run_spread(2.0, 0.9, {"stop_premium": 1.0, "stop_price": 60},
+                                  [{"side": "buy", "right": "put", "strike": 45},
+                                   {"side": "sell", "right": "put", "strike": 40}])
+        self.assertEqual(len(ledger["closed_trades"]), 0)
