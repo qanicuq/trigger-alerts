@@ -3279,52 +3279,6 @@ triggers:
   frozen: true
   seen_high: 13.149999618530273
   seen_low: 13.149999618530273
-- id: IRM-forensic-2026-11-27
-  source: forensic
-  ticker: IRM
-  action: BUY
-  conditions:
-  - type: price
-    op: <=
-    value: 96.94
-  exit_plan:
-    stop:
-      price: 87.94
-    target:
-      price: 114.94
-    max_hold_days: 180
-  recommendation: 'WATCH, confidence 40: buy at or below $96.94 (pullback of 1.5×
-    a normal day''s move (no chart support between one normal day''s move and 20%
-    under the price)), sell at $114.94 (twice the risk taken (no value target above
-    the entry)), stop $87.94; chart-based entry, not a value bargain: keep it small;
-    check whether AFFO, not GAAP profit, justifies the price, earnings, filings and
-    news before confirming.'
-  report_date: 2026-11-27
-  expires: 2027-02-25
-  data_through: 2026-09-30
-  status: active
-  backtest:
-    wins: 0
-    losses: 2
-    signals: 2
-  earnings_date: '2027-02-11'
-  earnings_time: BMO
-  earnings_checked: '2026-12-11'
-  added_at: 2026-11-27 10:55
-  resolved:
-    sma20: 106.78699951171875
-    sma50: 110.74199996948242
-    sma200: 115.66826065063476
-    ema20: 106.59742979187669
-    52w_high: 133.64159179823972
-    52w_low: 76.02653400067558
-    support20: 101.5
-    resistance20: 115.83999633789062
-    rsi14: 38.5
-  resolved_stop: 87.94
-  resolved_target: 114.94
-  seen_high: 108.26000213623047
-  seen_low: 101.7750015258789
 - id: JBL-forensic-2026-11-28
   source: forensic
   ticker: JBL
@@ -3829,3 +3783,34 @@ triggers:
   earnings_time: null
   earnings_checked: '2026-12-13'
   added_at: 2026-12-13 08:09
+- id: IRM-forensic-2026-12-13
+  source: forensic
+  ticker: IRM
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 97.14
+  exit_plan:
+    stop:
+      price: 90.05
+    target:
+      price: 111.32
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 40: buy at or below $97.14 (pullback of 1.5×
+    a normal day''s move (no chart support between one normal day''s move and 20%
+    under the price)), sell at $111.32 (twice the risk taken (no value target above
+    the entry)), stop $90.05; chart-based entry, not a value bargain: keep it small;
+    check earnings, filings and news before confirming.'
+  report_date: 2026-12-13
+  expires: 2027-03-13
+  data_through: 2026-09-30
+  status: active
+  backtest:
+    wins: 0
+    losses: 2
+    signals: 2
+  earnings_date: '2027-02-11'
+  earnings_time: null
+  earnings_checked: '2026-12-13'
+  added_at: 2026-12-13 08:11

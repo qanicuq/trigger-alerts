@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 13, 2026 at 8:09 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 13, 2026 at 8:11 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **28 watching** · **10 bought (open)** · **39 ended**
 
@@ -27,7 +27,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **ETN** | Buy shares | Price at or below $285.53 | $360.90 | $247.84 | Feb 2, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **TSM** | Buy shares | Price at or below $320.07 | $459.67 | $274.75 | Jan 14, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **IBM** | Buy shares | Price at or below $236.83 | $267.21 | $221.64 | Jan 27, 2027 (after close) | Feb 24, 2027 | Forensic Analysis, Nov 26, 2026 |
-| **IRM** | Buy shares | Price at or below $96.94 | $114.94 | $87.94 | Feb 11, 2027 (before open) | Feb 25, 2027 | Forensic Analysis, Nov 27, 2026 |
 | **JBL** | Buy shares | Price at or below $214.29 | $273.05 | $184.91 | Dec 16, 2026 (before open) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **JCI** | Buy shares | Price at or below $129.31 | $151.30 | $118.32 | Feb 3, 2027 (before open) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **VECO** | Buy shares | Price at or below $31.79 | $41.33 | $27.02 | Feb 24, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
@@ -38,6 +37,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **IBIT** | buy 27 put, sell 20 put, exp Feb 19, 2027 — target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | Price at or above $25.75<br>Price at or below $29.68 | premium $4.67, stock $20.00 | premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | — | Jan 10, 2027 | Option Calc, Dec 11, 2026 |
 | **DLR** | Buy shares | Price at or below $154.48 | $176.26 | $143.59 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **SMP** | Buy shares | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
+| **IRM** | Buy shares | Price at or below $97.14 | $111.32 | $90.05 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 
 **Notes from each report**
 
@@ -58,7 +58,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **ETN:** WATCH, confidence 65: buy at or below $285.53 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $360.90 (twice the risk taken (no value target above the entry)), stop $247.84; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **TSM:** WATCH, confidence 75: buy at or below $320.07 (pullback to the 60-day low (support) ($318.48)), sell at $459.67 (sell or trim at estimated value), stop $274.75; chart-based entry, not a value bargain: keep it small; check whether the new US export rules cut TSMC's China revenue, earnings, filings and news before confirming.
 - **IBM:** WATCH, confidence 60: buy at or below $236.83 (pullback to the 50-day average ($235.65)), sell at $267.21 (twice the risk taken (no value target above the entry)), stop $221.64; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **IRM:** WATCH, confidence 40: buy at or below $96.94 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $114.94 (twice the risk taken (no value target above the entry)), stop $87.94; chart-based entry, not a value bargain: keep it small; check whether AFFO, not GAAP profit, justifies the price, earnings, filings and news before confirming.
 - **JBL:** WATCH, confidence 80: buy at or below $214.29 (pullback to the 60-day low (support) ($213.22)), sell at $273.05 (twice the risk taken (no value target above the entry)), stop $184.91; chart-based entry, not a value bargain: keep it small; check whether the Dec 15 earnings date is confirmed, earnings, filings and news before confirming.
 - **JCI:** WATCH, confidence 75: buy at or below $129.31 (pullback to the 60-day low (support) ($128.67)), sell at $151.30 (twice the risk taken (no value target above the entry)), stop $118.32; chart-based entry, not a value bargain: keep it small; check that the early-November drops were not caused by business news, earnings, filings and news before confirming.
 - **VECO:** WATCH, confidence 75: buy at or below $31.79 (pullback to the 60-day low (support) ($31.63)), sell at $41.33 (twice the risk taken (no value target above the entry)), stop $27.02; chart-based entry, not a value bargain: keep it small; check the Axcelis merger status (closing pushed to Q1, needs China approval), earnings, filings and news before confirming.
@@ -69,6 +68,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **IBIT:** PLAY (small size): Feb 19, 2027 $27/$20 bear put spread for a debit of about $2.33 (buy the $27 put, sell the $20 put, one order), entered while IBIT is between $25.75 and $29.68; take profit near $4.67, cut at $1.17 or if IBIT closes above $29.68, close by Jan 29; check before confirming: Forensic Analysis for IBIT (queued), bid-ask on both legs within 10% of mid in market hours, and weekend bitcoin moves (IBIT gaps at the open).
 - **DLR:** WATCH, confidence 40: buy at or below $154.48 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $176.26 (twice the risk taken (no value target above the entry)), stop $143.59; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **SMP:** WATCH, confidence 60: buy at or below $41.48 (pullback to the 50-day average ($41.27)), sell at $54.21 (sell or trim at estimated value), stop $38.99; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
+- **IRM:** WATCH, confidence 40: buy at or below $97.14 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $111.32 (twice the risk taken (no value target above the entry)), stop $90.05; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 
 ## Bought (open paper trades)
 
