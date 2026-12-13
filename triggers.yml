@@ -3549,53 +3549,6 @@ triggers:
   resolved_target: 1071.27
   seen_high: 1025.385009765625
   seen_low: 978.1099853515625
-- id: DLR-forensic-2026-11-29
-  source: forensic
-  ticker: DLR
-  action: BUY
-  conditions:
-  - type: price
-    op: <=
-    value: 161.45
-  exit_plan:
-    stop:
-      price: 148.92
-    target:
-      price: 186.5
-    max_hold_days: 180
-  recommendation: 'WATCH, confidence 40: buy at or below $161.45 (pullback to the
-    60-day low (support) ($160.65)), sell at $186.50 (twice the risk taken (no value
-    target above the entry)), stop $148.92; chart-based entry, not a value bargain:
-    keep it small; check earnings, filings and news before confirming.'
-  report_date: 2026-11-29
-  expires: 2027-02-27
-  data_through: 2026-09-30
-  status: active
-  backtest:
-    wins: 1
-    losses: 2
-    signals: 3
-  earnings_date: '2027-02-11'
-  earnings_time: AMC
-  earnings_checked: '2026-12-11'
-  added_at: 2026-11-29 09:28
-  resolved:
-    sma20: 169.51800003051758
-    sma50: 174.59880004882814
-    sma200: 182.3895539855957
-    ema20: 169.29849774051954
-    52w_high: 206.0570738488392
-    52w_low: 143.2965237356054
-    support20: 160.64999389648438
-    resistance20: 184.3699951171875
-    rsi14: 39.9
-  resolved_stop: 148.92
-  resolved_target: 186.5
-  seen_high: 172.1750030517578
-  seen_low: 161.18499755859375
-  chart_alerted: '2026-12-11'
-  alerted_at: '2026-12-11T10:00:37.983532-05:00'
-  fa_requested: '2026-12-11T10:00:49.948578-05:00'
 - id: BWXT-forensic-2026-11-29
   source: forensic
   ticker: BWXT
@@ -3858,3 +3811,35 @@ triggers:
     signals: 0
   earnings_checked: '2026-12-11'
   added_at: 2026-12-11 22:28
+- id: DLR-forensic-2026-12-13
+  source: forensic
+  ticker: DLR
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 154.48
+  exit_plan:
+    stop:
+      price: 143.59
+    target:
+      price: 176.26
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 40: buy at or below $154.48 (pullback of 1.5×
+    a normal day''s move (no chart support between one normal day''s move and 20%
+    under the price)), sell at $176.26 (twice the risk taken (no value target above
+    the entry)), stop $143.59; chart-based entry, not a value bargain: keep it small;
+    check earnings, filings and news before confirming.'
+  report_date: 2026-12-13
+  expires: 2027-03-13
+  data_through: 2026-09-30
+  status: active
+  fresh_fa: true
+  backtest:
+    wins: 0
+    losses: 2
+    signals: 2
+  earnings_date: '2027-02-11'
+  earnings_time: null
+  earnings_checked: '2026-12-13'
+  added_at: 2026-12-13 08:06
