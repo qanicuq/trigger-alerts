@@ -2840,50 +2840,6 @@ triggers:
   seen_low: 45.16999816894531
   alerted_at: '2026-12-11T09:45:29.659665-05:00'
   frozen: true
-- id: SMP-forensic-2026-11-21
-  source: forensic
-  ticker: SMP
-  action: BUY
-  conditions:
-  - type: price
-    op: <=
-    value: 39.5
-  exit_plan:
-    stop:
-      price: 36.6
-    target:
-      price: 53.15
-    max_hold_days: 180
-  recommendation: 'WATCH, confidence 70: buy at or below $39.50 (pullback to the 50-day
-    average ($39.31)), sell at $53.15 (sell or trim at estimated value), stop $36.60;
-    chart-based entry, not a value bargain: keep it small; check whether the October
-    CFO exit was orderly, earnings, filings and news before confirming.'
-  report_date: 2026-11-21
-  expires: 2027-02-19
-  data_through: 2026-09-30
-  status: active
-  backtest:
-    wins: 0
-    losses: 3
-    signals: 3
-  earnings_date: '2027-02-25'
-  earnings_time: BMO
-  earnings_checked: '2026-12-11'
-  added_at: 2026-11-21 07:48
-  resolved:
-    sma20: 44.113999938964845
-    sma50: 41.27139083862305
-    sma200: 38.36372045516968
-    ema20: 43.71400866085777
-    52w_high: 46.91571949923246
-    52w_low: 33.436280437485124
-    support20: 42.470001220703125
-    resistance20: 45.560001373291016
-    rsi14: 52.3
-  resolved_stop: 36.6
-  resolved_target: 53.15
-  seen_high: 45.33000183105469
-  seen_low: 42.689998626708984
 - id: VRT-forensic-2026-11-22
   source: forensic
   ticker: VRT
@@ -3843,3 +3799,33 @@ triggers:
   earnings_time: null
   earnings_checked: '2026-12-13'
   added_at: 2026-12-13 08:06
+- id: SMP-forensic-2026-12-13
+  source: forensic
+  ticker: SMP
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 41.48
+  exit_plan:
+    stop:
+      price: 38.99
+    target:
+      price: 54.21
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 60: buy at or below $41.48 (pullback to the 50-day
+    average ($41.27)), sell at $54.21 (sell or trim at estimated value), stop $38.99;
+    chart-based entry, not a value bargain: keep it small; check earnings, filings
+    and news before confirming.'
+  report_date: 2026-12-13
+  expires: 2027-03-13
+  data_through: 2026-09-30
+  status: active
+  backtest:
+    wins: 0
+    losses: 3
+    signals: 3
+  earnings_date: '2027-02-25'
+  earnings_time: null
+  earnings_checked: '2026-12-13'
+  added_at: 2026-12-13 08:09

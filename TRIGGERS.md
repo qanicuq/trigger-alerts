@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 13, 2026 at 8:08 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 13, 2026 at 8:09 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **28 watching** · **10 bought (open)** · **39 ended**
 
@@ -23,7 +23,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **AXP** | Buy shares | Price at or below $297.77 | $333.50 | $279.90 | Jan 29, 2027 (before open) | Feb 11, 2027 | Forensic Analysis, Nov 13, 2026 |
 | **FMAO** | Buy shares | Price at or below $32.96 | $37.08 | $30.90 | Feb 11, 2027 (after close) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
 | **NKE** | Buy shares | Price at or below $32.13 | $38.35 | $29.02 | Dec 17, 2026 (after close) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
-| **SMP** | Buy shares | Price at or below $39.50 | $53.15 | $36.60 | Feb 25, 2027 (before open) | Feb 19, 2027 | Forensic Analysis, Nov 21, 2026 |
 | **VRT** | Buy shares | Price at or below $141.08 | $183.40 | $119.92 | Feb 10, 2027 (before open) | Feb 20, 2027 | Forensic Analysis, Nov 22, 2026 |
 | **ETN** | Buy shares | Price at or below $285.53 | $360.90 | $247.84 | Feb 2, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **TSM** | Buy shares | Price at or below $320.07 | $459.67 | $274.75 | Jan 14, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
@@ -38,6 +37,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Price at least 0% above the 20-day average<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
 | **IBIT** | buy 27 put, sell 20 put, exp Feb 19, 2027 — target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | Price at or above $25.75<br>Price at or below $29.68 | premium $4.67, stock $20.00 | premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | — | Jan 10, 2027 | Option Calc, Dec 11, 2026 |
 | **DLR** | Buy shares | Price at or below $154.48 | $176.26 | $143.59 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
+| **SMP** | Buy shares | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 
 **Notes from each report**
 
@@ -54,7 +54,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **AXP:** WATCH, confidence 75: buy at or below $297.77 (pullback to the 60-day low (support) ($296.28)), sell at $333.50 (twice the risk taken (no value target above the entry)), stop $279.90; chart-based entry, not a value bargain: keep it small; check the AML consent orders and any credit-card rate-cap news, earnings, filings and news before confirming.
 - **FMAO:** WATCH, confidence 55: buy at or below $32.96 (pullback to the 60-day low (support) ($32.80)), sell at $37.08 (twice the risk taken (no value target above the entry)), stop $30.90; chart-based entry, not a value bargain: keep it small; check the July 2026 executive-change 8-K, earnings, filings and news before confirming.
 - **NKE:** WATCH, confidence 65: buy at or below $32.13 (pullback to the 60-day low (support) ($31.97)), sell at $38.35 (twice the risk taken (no value target above the entry)), stop $29.02; chart-based entry, not a value bargain: keep it small; check Nike's Investor Day guidance that sales keep falling through fiscal 2028, earnings, filings and news before confirming.
-- **SMP:** WATCH, confidence 70: buy at or below $39.50 (pullback to the 50-day average ($39.31)), sell at $53.15 (sell or trim at estimated value), stop $36.60; chart-based entry, not a value bargain: keep it small; check whether the October CFO exit was orderly, earnings, filings and news before confirming.
 - **VRT:** WATCH, confidence 35: buy at or below $141.08 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $183.40 (twice the risk taken (no value target above the entry)), stop $119.92; chart-based entry, not a value bargain: keep it small; check whether the AI data-center spending worries behind November's sector selloff have eased, earnings, filings and news before confirming.
 - **ETN:** WATCH, confidence 65: buy at or below $285.53 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $360.90 (twice the risk taken (no value target above the entry)), stop $247.84; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **TSM:** WATCH, confidence 75: buy at or below $320.07 (pullback to the 60-day low (support) ($318.48)), sell at $459.67 (sell or trim at estimated value), stop $274.75; chart-based entry, not a value bargain: keep it small; check whether the new US export rules cut TSMC's China revenue, earnings, filings and news before confirming.
@@ -69,6 +68,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **IRM:** WATCH (no trade yet): Jan 15, 2027 $100/$110 bull call spread for a debit of about $4.33 (buy the $100 call, sell the $110 call), only once IRM closes back above its 20-day average; the plan closes it by Dec 24, so if this has not triggered by Dec 23, re-run Option Calc; check before confirming: Forensic Analysis for IRM (queued, no intrinsic value yet), bid-ask on both legs within 10% of mid in market hours, and the next earnings date (about Feb 11).
 - **IBIT:** PLAY (small size): Feb 19, 2027 $27/$20 bear put spread for a debit of about $2.33 (buy the $27 put, sell the $20 put, one order), entered while IBIT is between $25.75 and $29.68; take profit near $4.67, cut at $1.17 or if IBIT closes above $29.68, close by Jan 29; check before confirming: Forensic Analysis for IBIT (queued), bid-ask on both legs within 10% of mid in market hours, and weekend bitcoin moves (IBIT gaps at the open).
 - **DLR:** WATCH, confidence 40: buy at or below $154.48 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $176.26 (twice the risk taken (no value target above the entry)), stop $143.59; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
+- **SMP:** WATCH, confidence 60: buy at or below $41.48 (pullback to the 50-day average ($41.27)), sell at $54.21 (sell or trim at estimated value), stop $38.99; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 
 ## Bought (open paper trades)
 
