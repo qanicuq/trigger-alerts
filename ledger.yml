@@ -133,6 +133,13 @@ positions:
   reserved: 0
   opened: '2026-12-11T10:20:34.961214-05:00'
   source: forensic
+  recheck:
+    target: 262.01
+    target_is_value: false
+    franchise: true
+    stop_pct: 0.25
+    stop: 219.9
+  recheck_received: '2026-12-13'
 closed_trades:
 - id: NBIS-spread-2026-11-16
   ticker: NBIS
