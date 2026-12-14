@@ -1,9 +1,9 @@
-# Report 2026-12-14 16:15 NY
+# Report 2026-12-14 16:21 NY
 
-Equity: $14,572  Peak: $15,793  Drawdown: 7.7%  Paused: yes
+Equity: $14,574  Peak: $15,793  Drawdown: 7.7%  Paused: yes
 Cash: $135  Option cash: $4,753
-P/L today: -$239
-P/L overall: -$428
+P/L today: -$237
+P/L overall: -$426
 Worst drawdown: 25.9%  Expectancy: $48.08 per trade (8 closed)
 Track record: 8 closed trades. Too few to judge skill: a short record can't tell skill from luck.
 
