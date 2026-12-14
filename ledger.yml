@@ -1,6 +1,6 @@
 cash: 135.1864984986446
 peak_equity: 15792.958456699114
-day_start_equity: 14848.385239555768
+day_start_equity: 14811.413456128645
 positions:
 - id: SHOE-forensic-2026-11-06
   ticker: SHOE
@@ -126,19 +126,13 @@ positions:
   entry_price: 240.8203
   quantity: 5.0965
   stop: 226.45
-  target: 269.81
+  target: 262.01
   max_hold_days: 180
   review_days: null
   is_option: false
   reserved: 0
   opened: '2026-12-11T10:20:34.961214-05:00'
   source: forensic
-  recheck:
-    target: 262.01
-    target_is_value: false
-    franchise: true
-    stop_pct: 0.25
-    stop: 219.9
   recheck_received: '2026-12-13'
 closed_trades:
 - id: NBIS-spread-2026-11-16
@@ -376,7 +370,7 @@ closed_trades:
   pl: -5.67
   closed: '2026-12-11T10:00:37.983532-05:00'
 realized_pl: 384.59853582702635
-last_checked: '2026-12-11T16:40:28.115616-05:00'
+last_checked: '2026-12-14T09:30:39.745851-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
@@ -453,6 +447,7 @@ sent_slots:
   2026-12-11:morning: true
   2026-12-11:midday: true
   2026-12-11:end of day: true
+  2026-12-14:morning: true
 usage_checked_date: null
 usage_alerted_month: null
 paused: false
@@ -463,7 +458,7 @@ stats:
   forensic-stock:
     wins: 1
     losses: 2
-day_start_date: '2026-12-11'
+day_start_date: '2026-12-14'
 max_drawdown_pct: 7.37
 option_cash: 4983.0
 daily_loss_alerted: '2026-11-16'

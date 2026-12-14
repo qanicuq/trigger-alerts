@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 13, 2026 at 8:11 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 14, 2026 at 9:31 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **28 watching** · **10 bought (open)** · **39 ended**
 
@@ -25,15 +25,15 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **NKE** | Buy shares | Price at or below $32.13 | $38.35 | $29.02 | Dec 17, 2026 (after close) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
 | **VRT** | Buy shares | Price at or below $141.08 | $183.40 | $119.92 | Feb 10, 2027 (before open) | Feb 20, 2027 | Forensic Analysis, Nov 22, 2026 |
 | **ETN** | Buy shares | Price at or below $285.53 | $360.90 | $247.84 | Feb 2, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
-| **TSM** | Buy shares | Price at or below $320.07 | $459.67 | $274.75 | Jan 14, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
+| **TSM** | Buy shares | Price at or below $320.07 | $459.67 | $274.75 | Jan 21, 2027 | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **IBM** | Buy shares | Price at or below $236.83 | $267.21 | $221.64 | Jan 27, 2027 (after close) | Feb 24, 2027 | Forensic Analysis, Nov 26, 2026 |
 | **JBL** | Buy shares | Price at or below $214.29 | $273.05 | $184.91 | Dec 16, 2026 (before open) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **JCI** | Buy shares | Price at or below $129.31 | $151.30 | $118.32 | Feb 3, 2027 (before open) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **VECO** | Buy shares | Price at or below $31.79 | $41.33 | $27.02 | Feb 24, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
-| **SMP** | Short put ($40, exp Jan 15, 2027) | Price at least 0% above the 50-day average | profit $28.00 per unit | loss $-57.00 per unit, stock $29.09, by Jan 14, 2027 | Feb 25, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
-| **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Price at least 0% above the 20-day average<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
+| **SMP** | Short put ($40, exp Jan 15, 2027) | Price at least 0% above the 50-day average (≈$41.41) | profit $28.00 per unit | loss $-57.00 per unit, stock $29.09, by Jan 14, 2027 | Feb 25, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
+| **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Price at least 0% above the 20-day average (≈$106.27)<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
 | **IBIT** | buy 27 put, sell 20 put, exp Feb 19, 2027 — target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | Price at or above $25.75<br>Price at or below $29.68 | premium $4.67, stock $20.00 | premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | — | Jan 10, 2027 | Option Calc, Dec 11, 2026 |
 | **DLR** | Buy shares | Price at or below $154.48 | $176.26 | $143.59 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **SMP** | Buy shares | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
@@ -83,7 +83,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **FRO** | Stock | $45.19 | 35.32 shares | $144.15 | $31.25 | Dec 11, 2026 | Feb 26, 2027 (before open) |  |
 | **BE** | Stock | $175.33 | 7.00 shares | $239.66 | $156.70 | Dec 11, 2026 | Feb 4, 2027 (after close) |  |
 | **NFG** | Stock | $71.62 | 17.06 shares | $82.17 | $68.97 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
-| **WM** | Stock | $240.82 | 5.10 shares | $269.81 | $226.45 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
+| **WM** | Stock | $240.82 | 5.10 shares | $262.01 | $226.45 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
 
 ## Closed paper trades
 
