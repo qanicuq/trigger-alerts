@@ -164,7 +164,7 @@ positions:
     stop_price: 29.68
     exit_by: 2027-01-29
   no_quote_count: 0
-  last_value: 2.09
+  last_value: 2.17
 closed_trades:
 - id: NBIS-spread-2026-11-16
   ticker: NBIS
@@ -401,7 +401,7 @@ closed_trades:
   pl: -5.67
   closed: '2026-12-11T10:00:37.983532-05:00'
 realized_pl: 384.5985358270259
-last_checked: '2026-12-14T16:00:35.274371-05:00'
+last_checked: '2026-12-14T16:05:27.899267-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
