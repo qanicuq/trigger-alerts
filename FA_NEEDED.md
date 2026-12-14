@@ -1,11 +1,9 @@
 # FA Needed
-Updated 2026-12-14 09:30 New York time
+Updated 2026-12-14 09:35 New York time
 
 ## 🔴 Needs a fresh FA now
 
-| Ticker | Why | Since | Run |
-| --- | --- | --- | --- |
-| WM | no cash; checking whether to sell it to make room for FMAO | 2026-12-11 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
+Nothing here right now.
 
 ## 🟡 FA needed soon
 
