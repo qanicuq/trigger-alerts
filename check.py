@@ -624,6 +624,20 @@ def _earnings_soon_body(tr, ed):
             f"{_rerun_words(tr)} runs automatically on the new numbers. Its trigger replaces this one.")
 
 
+def _contract_words(c):
+    """Contract in plain words, e.g. 'sell Jan 15, 2027 $40 put'."""
+    exp = common._to_date(c.get("expiry"))
+    when = f"{exp:%b} {exp.day}, {exp.year}" if exp else str(c.get("expiry"))
+    words = []
+    for leg in c.get("legs") or [c]:
+        side = leg.get("side") or "buy"
+        if str(leg.get("right") or "").lower() == "stock":
+            words.append(f"{side} 100 shares")
+        else:
+            words.append(f"{side} {when} ${float(leg.get('strike')):g} {leg.get('right')}")
+    return ", ".join(words)
+
+
 def _earnings_warning(tr, today):
     """Extra line for a 'confirm trade?' alert when earnings matter, else ''."""
     ed = common._to_date(tr.get("earnings_date"))
@@ -631,6 +645,9 @@ def _earnings_warning(tr, today):
     last = common._to_date(tr.get("earnings_last"))
     if last and _needs_refresh(tr):
         return f"Earnings came out {last.isoformat()}, after this report. Update the data before confirming."
+    exp = common._to_date((tr.get("contract") or {}).get("expiry"))
+    if ed and ed >= today and exp and ed > exp:
+        return f"Earnings on {ed.isoformat()} come after this option expires ({exp.isoformat()}), so the trade won't be held through them."
     if ed and ed >= today:
         return f"Earnings on {ed.isoformat()} haven't happened yet; this trade would be held through them."
     return ""
@@ -1161,12 +1178,12 @@ def main():
             body = (
                 f"Price: {price:.2f}\n"
                 f"Rec: {tr.get('recommendation', '')}\n"
-                f"Conditions met. Trying to paper-buy now."
+                f"Conditions met. Trying to paper-trade now."
             )
             if common.is_chart_based(tr):
                 body += "\nChart-based entry, not a value bargain: half the normal size."
             if tr.get("contract"):
-                body += f"\nContract: {tr['contract']}"
+                body += f"\nContract: {_contract_words(tr['contract'])}"
             warn = _earnings_warning(tr, now.date())
             if warn:
                 body += f"\n{warn}"

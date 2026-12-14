@@ -800,7 +800,7 @@ class TestSpreads(unittest.TestCase):
         ]
         quotes = {
             45.0: {"bid": 2.80, "ask": 3.00, "last": 2.90},
-            40.0: {"bid": 1.00, "ask": 1.20, "last": 1.10},
+            40.0: {"bid": 1.10, "ask": 1.20, "last": 1.15},  # gap under 15% (2026-12-14 rule)
         }
         start = 50000.0
         ledger = self._open_spread(legs, quotes, start)

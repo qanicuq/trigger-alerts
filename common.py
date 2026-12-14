@@ -25,6 +25,7 @@ MAX_POSITION_STOCK = 0.25
 MAX_POSITION_OPTION = 0.10
 MAX_POSITION_COMBO = 0.25  # POSITION trades (short puts, covered calls, etc.); user chose 25% on 2026-10-31
 MAX_OPTION_BUYING = 0.15  # bought calls/puts + debit spreads together: at most 15% of the whole paper account (McMillan; user, 2026-12-12)
+MAX_OPEN_GAP = 0.15  # widest bid-ask gap (share of the middle price) an option leg may have to open a trade (2026-12-14: SMP put was bid 0 / ask 4.90)
 MAX_OPEN_POSITIONS = None  # None = unlimited (user, 2026-10-30). Original setting was 4.
 DAILY_LOSS_LIMIT = 0.03
 CHART_BUY_FRACTION = 0.5  # chart-based buys are paper-bought at half the normal size (user, 2026-12-11)
@@ -627,6 +628,19 @@ def position_value(ticker, expiry, legs, opening):
         signed = float(px) * 100.0
         total += signed if side == "buy" else -signed
     return total
+
+
+def no_market_reason(q):
+    """Why an option quote is too thin to open a trade on (bid or ask is 0, or the gap is
+    over MAX_OPEN_GAP of the middle price), or None if it is fine."""
+    bid = float(q["bid"])
+    ask = float(q["ask"])
+    if bid <= 0 or ask <= 0:
+        return f"bid {bid:.2f} / ask {ask:.2f}"
+    gap = (ask - bid) / ((ask + bid) / 2)
+    if gap > MAX_OPEN_GAP:
+        return f"bid {bid:.2f} / ask {ask:.2f}, gap {gap:.0%} of the middle price"
+    return None
 
 
 def naked_margin(right, stock_price, strike, premium):

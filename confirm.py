@@ -293,6 +293,21 @@ def place(tr, ledger, force=False):
     is_option = is_single or is_spread
     contract = tr.get("contract")
 
+    # No real market in an option leg: don't open (2026-12-14: SMP put was sold at a $0 bid)
+    if is_option or is_position:
+        c = contract or {}
+        for leg in c.get("legs") or [c]:
+            if str(leg.get("right") or "").lower() == "stock":
+                continue
+            q = common.option_quote(ticker, c.get("expiry"), leg.get("strike"), leg.get("right"))
+            why = common.no_market_reason(q) if q else None
+            if why:
+                common.ntfy(
+                    f"Skipped {ticker}: no real market in the ${float(leg.get('strike')):g} {leg.get('right')}",
+                    f"{why}. Not traded.\nTrade ID: {tr.get('id')}",
+                )
+                return False
+
     # Fill price
     max_profit = None
     max_loss = None
