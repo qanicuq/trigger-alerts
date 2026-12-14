@@ -433,7 +433,7 @@ closed_trades:
   pl: -2940.0
   closed: '2026-12-14T14:30:37.591647-05:00'
 realized_pl: -2555.401464172974
-last_checked: '2026-12-14T14:30:37.591647-05:00'
+last_checked: '2026-12-14T14:35:30.391163-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
@@ -514,7 +514,7 @@ sent_slots:
   2026-12-14:midday: true
 usage_checked_date: null
 usage_alerted_month: null
-paused: false
+paused: true
 stats:
   option-spread:
     wins: 2
@@ -526,6 +526,6 @@ stats:
     wins: 0
     losses: 1
 day_start_date: '2026-12-14'
-max_drawdown_pct: 7.49
+max_drawdown_pct: 25.8
 option_cash: 1812.9999999999995
 daily_loss_alerted: '2026-11-16'
