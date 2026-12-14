@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 14, 2026 at 2:46 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 14, 2026 at 2:50 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **26 watching** · **11 bought (open)** · **39 ended**
 
@@ -86,7 +86,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 
 | Ticker | Closed on | Why | Profit/loss |
 |---|---|---|---|
-| **SMP** | Dec 14, 2026 | stop | $-2,940.00 |
 | **HOPE** | Dec 11, 2026 | stop | $-5.67 |
 | **NAT** | Dec 9, 2026 | value reached (fresh analysis) | $473.05 |
 | **IREN** | Dec 2, 2026 | stop | $-126.00 |
