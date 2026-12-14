@@ -400,39 +400,7 @@ closed_trades:
   exit_reason: stop
   pl: -5.67
   closed: '2026-12-11T10:00:37.983532-05:00'
-- id: SMP-option-2026-12-11
-  ticker: SMP
-  action: POSITION
-  entry_price: 0.0
-  quantity: 6
-  stop: null
-  target: null
-  max_hold_days: 30
-  review_days: null
-  is_option: false
-  reserved: 538.0000000000001
-  opened: '2026-12-14T14:25:56.743109-05:00'
-  source: option
-  entry_value: 0.0
-  strategy: cash_secured_put
-  bullish: true
-  legs:
-  - side: sell
-    right: put
-    strike: 40
-  expiry: 2027-01-15
-  option_exits:
-    target_pl: 28
-    stop_pl: -57
-    stop_price: 29.09
-    exit_by: 2027-01-14
-  no_quote_count: 0
-  last_value: -490.00000000000006
-  exit_price: -490.00000000000006
-  exit_reason: stop
-  pl: -2940.0
-  closed: '2026-12-14T14:30:37.591647-05:00'
-realized_pl: -2555.401464172974
+realized_pl: 384.5985358270259
 last_checked: '2026-12-14T14:45:36.410815-05:00'
 sent_slots:
   2026-11-06:morning: true
@@ -524,8 +492,8 @@ stats:
     losses: 2
   option-position:
     wins: 0
-    losses: 1
+    losses: 0
 day_start_date: '2026-12-14'
 max_drawdown_pct: 25.88
-option_cash: 1812.9999999999995
+option_cash: 4753.0
 daily_loss_alerted: '2026-11-16'
