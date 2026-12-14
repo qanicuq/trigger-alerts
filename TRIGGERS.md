@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 14, 2026 at 10:05 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 14, 2026 at 10:11 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **28 watching** · **10 bought (open)** · **39 ended**
 
@@ -33,7 +33,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 | **SMP** | Short put ($40, exp Jan 15, 2027) | Price at least 0% above the 50-day average (≈$41.40) | profit $28.00 per unit | loss $-57.00 per unit, stock $29.09, by Jan 14, 2027 | Feb 25, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
-| **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Price at least 0% above the 20-day average (≈$106.31)<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
+| **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Price at least 0% above the 20-day average (≈$106.32)<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
 | **IBIT** | buy 27 put, sell 20 put, exp Feb 19, 2027 — target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | Price at or above $25.75<br>Price at or below $29.68 | premium $4.67, stock $20.00 | premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | — | Jan 10, 2027 | Option Calc, Dec 11, 2026 |
 | **DLR** | Buy shares | Price at or below $154.48 | $176.26 | $143.59 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **SMP** | Buy shares | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
