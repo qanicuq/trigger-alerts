@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 14, 2026 at 2:26 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 14, 2026 at 2:31 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**26 watching** · **12 bought (open)** · **39 ended**
+**26 watching** · **11 bought (open)** · **39 ended**
 
 ## Watching now
 
@@ -32,7 +32,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **VECO** | Buy shares | Price at or below $31.79 | $41.33 | $27.02 | Feb 24, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
-| **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Price at least 0% above the 20-day average (≈$106.26)<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
+| **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Price at least 0% above the 20-day average (≈$106.25)<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
 | **DLR** | Buy shares | Price at or below $154.48 | $176.26 | $143.59 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **SMP** | Buy shares | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **IRM** | Buy shares | Price at or below $97.14 | $111.32 | $90.05 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
@@ -80,13 +80,13 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **BE** | Stock | $175.33 | 7.00 shares | $239.66 | $156.70 | Dec 11, 2026 | Feb 4, 2027 (after close) |  |
 | **NFG** | Stock | $71.62 | 17.06 shares | $82.17 | $68.97 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
 | **WM** | Stock | $240.82 | 5.10 shares | $262.01 | $226.45 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
-| **SMP** | Short put ($40, exp Jan 15, 2027) | $0.00 | 6 unit(s) | profit $28.00 per unit | loss $-57.00 per unit, stock $29.09, by Jan 14, 2027 | Dec 14, 2026 | Feb 25, 2027 (before open) |  |
 | **IBIT** | buy 27 put, sell 20 put, exp Feb 19, 2027 — target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | $2.30 | 1 contract(s) | premium $4.67, stock $20.00 | premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | Dec 14, 2026 | — |  |
 
 ## Closed paper trades
 
 | Ticker | Closed on | Why | Profit/loss |
 |---|---|---|---|
+| **SMP** | Dec 14, 2026 | stop | $-2,940.00 |
 | **HOPE** | Dec 11, 2026 | stop | $-5.67 |
 | **NAT** | Dec 9, 2026 | value reached (fresh analysis) | $473.05 |
 | **IREN** | Dec 2, 2026 | stop | $-126.00 |
