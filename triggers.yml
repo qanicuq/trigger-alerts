@@ -1388,15 +1388,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-14'
   resolved:
-    sma20: 1392.4154999999998
-    sma50: 1336.6476000000005
-    sma200: 1142.4296499999994
-    ema20: 1387.4315929838497
+    sma20: 1392.3645
+    sma50: 1336.6272000000004
+    sma200: 1142.4245499999993
+    ema20: 1387.3344501267068
     52w_high: 1475.25
     52w_low: 846.81
     support20: 1341.46
     resistance20: 1475.25
-    rsi14: 46.3
+    rsi14: 46.1
   resolved_stop: 1213.76
   resolved_target: 1497.86
   seen_high: 1475.25
@@ -1620,15 +1620,15 @@ triggers:
   earnings_time: AMC
   earnings_checked: '2026-12-14'
   resolved:
-    sma20: 9.5755
-    sma50: 9.119000000000003
-    sma200: 7.726
-    ema20: 9.920209060411318
+    sma20: 9.577000000000002
+    sma50: 9.119600000000002
+    sma200: 7.726150000000001
+    ema20: 9.923066203268462
     52w_high: 13.59
     52w_low: 3.12
     support20: 7.71
     resistance20: 11.47
-    rsi14: 60.4
+    rsi14: 60.7
   resolved_stop: 6.38
   resolved_target: 9.75
   seen_high: 10.734999656677246
@@ -1716,15 +1716,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-14'
   resolved:
-    sma20: 51.24249999999999
-    sma50: 49.63560000000001
-    sma200: 47.471099999999986
-    ema20: 50.931115347577595
+    sma20: 51.2445
+    sma50: 49.63640000000001
+    sma200: 47.47129999999999
+    ema20: 50.934924871387125
     52w_high: 52.6
     52w_low: 40.59
     support20: 49.38
     resistance20: 52.6
-    rsi14: 43.0
+    rsi14: 43.4
   resolved_stop: 45.92
   resolved_target: 54.71
   seen_high: 52.599998474121094
@@ -1811,15 +1811,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-14'
   resolved:
-    sma20: 199.92849999999999
-    sma50: 195.26160000000004
-    sma200: 194.0300000000001
-    ema20: 201.3317403326298
+    sma20: 199.93749999999997
+    sma50: 195.26520000000005
+    sma200: 194.0309000000001
+    ema20: 201.34888318977266
     52w_high: 225.56
     52w_low: 168.86
     support20: 189.58
     resistance20: 209.77
-    rsi14: 58.9
+    rsi14: 59.3
   resolved_stop: 169.12
   resolved_target: 201.51
   seen_high: 209.64500427246094
@@ -1855,15 +1855,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-14'
   resolved:
-    sma20: 238.89499999999998
-    sma50: 217.00959999999998
-    sma200: 159.00869999999995
-    ema20: 239.94482577606436
+    sma20: 238.93399999999997
+    sma50: 217.0252
+    sma200: 159.01259999999994
+    ema20: 240.01911149035007
     52w_high: 269.33
     52w_low: 96.86
     support20: 211.74
     resistance20: 269.33
-    rsi14: 55.6
+    rsi14: 56.1
   resolved_stop: 186.3
   resolved_target: 233.52
   seen_high: 269.0
@@ -1985,15 +1985,15 @@ triggers:
   earnings_time: AMC
   earnings_checked: '2026-12-14'
   resolved:
-    sma20: 75.14050000000002
-    sma50: 70.9898
-    sma200: 74.88655
-    ema20: 73.94150708893841
+    sma20: 75.12050000000002
+    sma50: 70.98179999999999
+    sma200: 74.88455
+    ema20: 73.90341185084317
     52w_high: 91.14
     52w_low: 59.37
-    support20: 70.28
+    support20: 70.17
     resistance20: 78.97
-    rsi14: 40.9
+    rsi14: 40.0
   resolved_stop: 63.95
   resolved_target: 80.42
   seen_high: 79.08000183105469
@@ -2126,15 +2126,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-14'
   resolved:
-    sma20: 34.597500000000004
-    sma50: 36.01639999999998
-    sma200: 34.618100000000005
-    ema20: 34.970316083969294
+    sma20: 34.596000000000004
+    sma50: 36.015799999999984
+    sma200: 34.61795
+    ema20: 34.967458941112156
     52w_high: 43.49
     52w_low: 25.9
     support20: 32.46
     resistance20: 36.87
-    rsi14: 48.0
+    rsi14: 47.8
   resolved_stop: 28.1
   resolved_target: 37.87
   seen_high: 36.70000076293945
@@ -2367,15 +2367,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-13 16:39
   resolved:
-    sma20: 21.490000000000002
-    sma50: 21.774799999999995
-    sma200: 17.732799999999997
-    ema20: 21.723347530493307
+    sma20: 21.488999999999997
+    sma50: 21.774399999999996
+    sma200: 17.732699999999998
+    ema20: 21.721442768588542
     52w_high: 25.1
     52w_low: 9.58
     support20: 19.3
     resistance20: 23.52
-    rsi14: 42.0
+    rsi14: 41.9
   resolved_stop: 16.12
   resolved_target: 22.78
   seen_high: 23.375
@@ -2461,15 +2461,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-13 18:56
   resolved:
-    sma20: 310.68700000000007
-    sma50: 314.4376
-    sma200: 319.7386000000001
-    ema20: 310.3651458538429
+    sma20: 310.68450000000007
+    sma50: 314.43659999999994
+    sma200: 319.7383500000001
+    ema20: 310.360383949081
     52w_high: 382.81
     52w_low: 288.37
     support20: 300.18
     resistance20: 321.99
-    rsi14: 37.7
+    rsi14: 37.6
   resolved_stop: 279.9
   resolved_target: 333.5
   seen_high: 321.7900085449219
@@ -2673,15 +2673,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-19 19:09
   resolved:
-    sma20: 34.558499999999995
-    sma50: 35.40619999999999
-    sma200: 30.99019999999999
-    ema20: 34.2304559495541
+    sma20: 34.55499999999999
+    sma50: 35.404799999999994
+    sma200: 30.989849999999993
+    ema20: 34.22378928288743
     52w_high: 38.33
     52w_low: 23.0
     support20: 31.65
     resistance20: 37.05
-    rsi14: 22.7
+    rsi14: 22.4
   resolved_stop: 30.9
   resolved_target: 37.08
   seen_high: 35.68000030517578
@@ -2721,15 +2721,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-19 21:46
   resolved:
-    sma20: 35.095
-    sma50: 36.174
-    sma200: 41.10374999999999
-    ema20: 35.29186734867239
+    sma20: 35.097
+    sma50: 36.1748
+    sma200: 41.10395
+    ema20: 35.29567687248191
     52w_high: 65.98
     52w_low: 31.61
     support20: 32.52
     resistance20: 40.21
-    rsi14: 46.2
+    rsi14: 46.4
   resolved_stop: 29.02
   resolved_target: 38.35
   seen_high: 37.404998779296875
@@ -2871,15 +2871,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-22 11:58
   resolved:
-    sma20: 184.0405
-    sma50: 204.34760000000003
-    sma200: 267.31505
-    ema20: 186.0825621423005
+    sma20: 184.09300000000002
+    sma50: 204.36860000000004
+    sma200: 267.3203
+    ema20: 186.1825621423005
     52w_high: 379.57
     52w_low: 147.64
     support20: 160.03
     resistance20: 211.98
-    rsi14: 42.0
+    rsi14: 42.5
   resolved_stop: 119.92
   resolved_target: 183.4
   seen_high: 211.63999938964844
@@ -3026,10 +3026,10 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-25 12:53
   resolved:
-    sma20: 332.05600000000004
-    sma50: 364.23340000000013
-    sma200: 391.7025999999998
-    ema20: 336.221707201394
+    sma20: 332.04800000000006
+    sma50: 364.23020000000014
+    sma200: 391.70179999999976
+    ema20: 336.2064691061559
     52w_high: 476.53
     52w_low: 301.43
     support20: 301.43
@@ -3118,10 +3118,10 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-25 14:14
   resolved:
-    sma20: 350.29200000000003
-    sma50: 392.99
-    sma200: 399.89985000000013
-    ema20: 353.55890047863426
+    sma20: 350.29699999999997
+    sma50: 392.992
+    sma200: 399.9003500000002
+    ema20: 353.5684242881581
     52w_high: 485.95
     52w_low: 272.12
     support20: 317.49
@@ -3209,15 +3209,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-26 13:53
   resolved:
-    sma20: 253.23700000000002
-    sma50: 245.57640000000004
-    sma200: 242.23915
-    ema20: 260.81282629276143
+    sma20: 253.26150000000007
+    sma50: 245.58620000000002
+    sma200: 242.2416
+    ema20: 260.8594929594281
     52w_high: 327.82
     52w_low: 196.41
     support20: 222.74
     resistance20: 290.34
-    rsi14: 61.7
+    rsi14: 62.1
   resolved_stop: 221.64
   resolved_target: 267.21
   seen_high: 289.989990234375
@@ -3309,15 +3309,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-28 16:03
   resolved:
-    sma20: 240.99499999999998
-    sma50: 263.2204000000001
-    sma200: 306.40424999999993
-    ema20: 243.57602797162963
+    sma20: 240.9565
+    sma50: 263.2050000000001
+    sma200: 306.40039999999993
+    ema20: 243.50269463829628
     52w_high: 428.7
     52w_low: 206.54
     support20: 213.22
     resistance20: 263.12
-    rsi14: 43.7
+    rsi14: 43.3
   resolved_stop: 184.91
   resolved_target: 273.05
   seen_high: 258.57000732421875
@@ -3355,15 +3355,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-28 18:38
   resolved:
-    sma20: 138.029
-    sma50: 144.31340000000003
-    sma200: 142.0122
-    ema20: 138.7916349525043
+    sma20: 138.0255
+    sma50: 144.312
+    sma200: 142.01184999999998
+    ema20: 138.78496828583764
     52w_high: 160.41
     52w_low: 107.48
     support20: 128.67
     resistance20: 150.34
-    rsi14: 42.0
+    rsi14: 41.9
   resolved_stop: 118.32
   resolved_target: 151.3
   seen_high: 150.33999633789062
@@ -3400,15 +3400,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-28 18:42
   resolved:
-    sma20: 38.086
-    sma50: 41.46639999999999
-    sma200: 48.0054
-    ema20: 38.72223504758907
+    sma20: 38.081500000000005
+    sma50: 41.46459999999999
+    sma200: 48.00495
+    ema20: 38.713663619017645
     52w_high: 86.63
     52w_low: 27.3
     support20: 33.44
     resistance20: 41.9
-    rsi14: 47.7
+    rsi14: 47.5
   resolved_stop: 27.02
   resolved_target: 41.33
   seen_high: 41.900001525878906
@@ -3444,15 +3444,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-28 21:03
   resolved:
-    sma20: 1001.8545
-    sma50: 1006.3499999999999
-    sma200: 1024.2386
-    ema20: 1001.5247575315072
+    sma20: 1001.8315
+    sma50: 1006.3407999999998
+    sma200: 1024.2362999999998
+    ema20: 1001.4809480076976
     52w_high: 1113.07
     52w_low: 725.06
     support20: 950.81
     resistance20: 1054.72
-    rsi14: 45.2
+    rsi14: 45.1
   resolved_stop: 861.15
   resolved_target: 1071.27
   seen_high: 1025.385009765625
@@ -3489,15 +3489,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-11-29 10:13
   resolved:
-    sma20: 122.28199999999997
-    sma50: 128.13400000000001
-    sma200: 171.95794999999998
-    ema20: 125.69549504988775
+    sma20: 122.27649999999997
+    sma50: 128.1318
+    sma200: 171.95739999999998
+    ema20: 125.68501885941157
     52w_high: 240.56
     52w_low: 108.17
     support20: 108.17
     resistance20: 135.56
-    rsi14: 51.4
+    rsi14: 51.3
   resolved_stop: 96.86
   resolved_target: 132.41
   seen_high: 134.99000549316406
@@ -3635,15 +3635,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-12-11 20:34
   resolved:
-    sma20: 44.09
-    sma50: 41.3912
-    sma200: 38.38605
-    ema20: 43.66702207838542
+    sma20: 44.092
+    sma50: 41.391999999999996
+    sma200: 38.38625
+    ema20: 43.670831602194944
     52w_high: 46.92
     52w_low: 33.44
     support20: 42.47
     resistance20: 45.56
-    rsi14: 49.2
+    rsi14: 49.5
   resolved_stop: null
   resolved_target: null
 - id: IRM-option-2026-12-11
@@ -3691,10 +3691,10 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-12-11 20:56
   resolved:
-    sma20: 106.22049999999999
-    sma50: 110.52260000000003
-    sma200: 115.65480000000001
-    ema20: 106.1995812054688
+    sma20: 106.221
+    sma50: 110.52280000000002
+    sma200: 115.65485000000002
+    ema20: 106.20053358642119
     52w_high: 133.65
     52w_low: 76.03
     support20: 101.5
@@ -3744,15 +3744,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-12-11 22:28
   resolved:
-    sma20: 31.613999999999997
-    sma50: 39.709999999999994
-    sma200: 40.2877
-    ema20: 31.574518091798332
+    sma20: 31.616000000000003
+    sma50: 39.71079999999999
+    sma200: 40.28790000000001
+    ema20: 31.578327615607854
     52w_high: 55.6
     52w_low: 25.81
     support20: 25.81
     resistance20: 37.14
-    rsi14: 23.6
+    rsi14: 23.8
   resolved_stop: null
   resolved_target: null
 - id: DLR-forensic-2026-12-13
@@ -3830,15 +3830,15 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-12-13 08:09
   resolved:
-    sma20: 44.09
-    sma50: 41.3912
-    sma200: 38.38605
-    ema20: 43.66702207838542
+    sma20: 44.092
+    sma50: 41.391999999999996
+    sma200: 38.38625
+    ema20: 43.670831602194944
     52w_high: 46.92
     52w_low: 33.44
     support20: 42.47
     resistance20: 45.56
-    rsi14: 49.2
+    rsi14: 49.5
   resolved_stop: 38.99
   resolved_target: 54.21
 - id: IRM-forensic-2026-12-13
@@ -3873,10 +3873,10 @@ triggers:
   earnings_checked: '2026-12-14'
   added_at: 2026-12-13 08:11
   resolved:
-    sma20: 106.22049999999999
-    sma50: 110.52260000000003
-    sma200: 115.65480000000001
-    ema20: 106.1995812054688
+    sma20: 106.221
+    sma50: 110.52280000000002
+    sma200: 115.65485000000002
+    ema20: 106.20053358642119
     52w_high: 133.65
     52w_low: 76.03
     support20: 101.5
