@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 15, 2026 at 9:31 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 15, 2026 at 9:36 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**26 watching** · **11 bought (open)** · **39 ended**
+**26 watching** · **10 bought (open)** · **39 ended**
 
 ## Watching now
 
@@ -14,7 +14,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **NOK** | Buy shares | Price at or below $6.89 | $8.94 | $5.87 | Jan 28, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
 | **RPM** | Buy shares | Price at or below $94.97 | $107.59 | $88.66 | Jan 5, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
 | **BB** | Buy shares | Price at or below $7.50 | $9.75 | $6.38 | Dec 17, 2026 (after close) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
-| **OGE** | Buy shares | Price at or below $48.85 | $54.71 | $45.92 | Feb 17, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
+| **OGE** | Buy shares — waiting for your OK | Price at or below $48.85 | $54.71 | $45.92 | Feb 17, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
 | **RTX** | Buy shares | Price at or below $179.92 | $201.51 | $169.12 | Jan 26, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
 | **SN** | Buy shares | Price at or below $202.04 | $233.52 | $186.30 | Feb 10, 2027 (before open) | Feb 6, 2027 | Forensic Analysis, Nov 8, 2026 |
 | **TNC** | Buy shares | Price at or below $69.44 | $80.42 | $63.95 | Feb 22, 2027 (after close) | Feb 10, 2027 | Forensic Analysis, Nov 12, 2026 |
@@ -78,7 +78,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **LPG** | Stock | $47.75 | 17.34 shares | $116.66 | $32.45 | Nov 13, 2026 | Feb 4, 2027 (before open) |  |
 | **FRO** | Stock | $45.19 | 35.32 shares | $144.15 | $31.25 | Dec 11, 2026 | Feb 26, 2027 (before open) |  |
 | **BE** | Stock | $175.33 | 7.00 shares | $239.66 | $156.70 | Dec 11, 2026 | Feb 4, 2027 (after close) |  |
-| **NFG** | Stock | $71.62 | 17.06 shares | $82.17 | $68.97 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
 | **WM** | Stock | $240.82 | 5.10 shares | $262.01 | $226.45 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
 | **IBIT** | buy 27 put, sell 20 put, exp Feb 19, 2027 — target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | $2.30 | 1 contract(s) | premium $4.67, stock $20.00 | premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | Dec 14, 2026 | — |  |
 
@@ -86,6 +85,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 
 | Ticker | Closed on | Why | Profit/loss |
 |---|---|---|---|
+| **NFG** | Dec 15, 2026 | stop | $-45.21 |
 | **HOPE** | Dec 11, 2026 | stop | $-5.67 |
 | **NAT** | Dec 9, 2026 | value reached (fresh analysis) | $473.05 |
 | **IREN** | Dec 2, 2026 | stop | $-126.00 |
