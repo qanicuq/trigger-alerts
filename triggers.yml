@@ -3865,7 +3865,7 @@ triggers:
   resolved_stop: 38.99
   resolved_target: 54.21
   seen_high: 43.275
-  seen_low: 40.6986
+  seen_low: 40.66
   alerted_at: '2026-12-15T10:55:28.810463-05:00'
   swap_requested: '2026-12-15T10:55:50.676301-05:00'
   swap_holding_id: WM-forensic-2026-11-25
@@ -3913,5 +3913,5 @@ triggers:
     rsi14: 48.6
   resolved_stop: 90.05
   resolved_target: 111.32
-  seen_high: 105.3699
+  seen_high: 105.46
   seen_low: 102.07
