@@ -1526,15 +1526,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-15'
   resolved:
-    sma20: 105.52399999999997
-    sma50: 103.04440000000004
-    sma200: 103.27560000000003
-    ema20: 105.16976960944974
+    sma20: 105.51549999999997
+    sma50: 103.04100000000004
+    sma200: 103.27475000000004
+    ema20: 105.15357913325927
     52w_high: 119.82
     52w_low: 91.43
     support20: 101.32
     resistance20: 110.15
-    rsi14: 46.9
+    rsi14: 46.5
   resolved_stop: 88.66
   resolved_target: 107.59
   seen_high: 109.97000122070312
@@ -1716,15 +1716,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-15'
   resolved:
-    sma20: 51.144920000000006
-    sma50: 49.73196800000001
-    sma200: 47.48034199999998
-    ema20: 50.82364585869266
+    sma20: 51.15050000000001
+    sma50: 49.73420000000001
+    sma200: 47.480899999999984
+    ema20: 50.834274430121226
     52w_high: 52.6
     52w_low: 40.59
     support20: 48.72
     resistance20: 52.6
-    rsi14: 42.6
+    rsi14: 43.8
   resolved_stop: 45.92
   resolved_target: 54.71
   seen_high: 52.599998474121094
@@ -3309,15 +3309,15 @@ triggers:
   earnings_checked: '2026-12-15'
   added_at: 2026-11-28 16:03
   resolved:
-    sma20: 240.23150000000004
-    sma50: 261.83320000000003
-    sma200: 306.25679999999994
-    ema20: 242.45128154349254
+    sma20: 240.44400000000005
+    sma50: 261.9182
+    sma200: 306.27804999999995
+    ema20: 242.85604344825444
     52w_high: 428.7
     52w_low: 206.54
     support20: 213.22
     resistance20: 263.12
-    rsi14: 42.6
+    rsi14: 45.3
   resolved_stop: 184.91
   resolved_target: 273.05
   seen_high: 258.57000732421875
