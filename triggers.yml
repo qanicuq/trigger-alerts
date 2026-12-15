@@ -1538,7 +1538,7 @@ triggers:
   resolved_stop: 88.66
   resolved_target: 107.59
   seen_high: 109.97000122070312
-  seen_low: 101.04
+  seen_low: 101.0227
 - id: WIT-forensic-2026-11-07
   source: forensic
   ticker: WIT
