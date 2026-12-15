@@ -1728,7 +1728,7 @@ triggers:
   resolved_stop: 45.92
   resolved_target: 54.71
   seen_high: 52.599998474121094
-  seen_low: 49.325
+  seen_low: 49.287
 - id: RES-forensic-2026-11-07
   source: forensic
   ticker: RES
@@ -2691,7 +2691,7 @@ triggers:
   resolved_stop: 30.9
   resolved_target: 37.08
   seen_high: 35.68000030517578
-  seen_low: 30.6
+  seen_low: 30.56
   chart_alerted: '2026-12-10'
   alerted_at: '2026-12-14T14:25:31.347800-05:00'
   retry_after: '2026-12-28'
@@ -3865,7 +3865,7 @@ triggers:
   resolved_stop: 38.99
   resolved_target: 54.21
   seen_high: 43.275
-  seen_low: 40.1
+  seen_low: 40.03
   alerted_at: '2026-12-15T10:55:28.810463-05:00'
   swap_requested: '2026-12-15T10:55:50.676301-05:00'
   swap_holding_id: WM-forensic-2026-11-25
@@ -3913,5 +3913,5 @@ triggers:
     rsi14: 49.5
   resolved_stop: 90.05
   resolved_target: 111.32
-  seen_high: 105.76
+  seen_high: 106.1799
   seen_low: 102.07
