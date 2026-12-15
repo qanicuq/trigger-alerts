@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 15, 2026 at 3:55 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 15, 2026 at 4:00 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**25 watching** · **11 bought (open)** · **39 ended**
+**24 watching** · **11 bought (open)** · **40 ended**
 
 ## Watching now
 
@@ -31,7 +31,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **VECO** | Buy shares | Price at or below $31.79 | $41.33 | $27.02 | Feb 24, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
-| **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 — waiting for your OK | Price at least 0% above the 20-day average (≈$104.86)<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
 | **DLR** | Buy shares | Price at or below $154.48 | $176.26 | $143.59 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **SMP** | Buy shares | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **IRM** | Buy shares | Price at or below $97.14 | $111.32 | $90.05 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
@@ -59,7 +58,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **VECO:** WATCH, confidence 75: buy at or below $31.79 (pullback to the 60-day low (support) ($31.63)), sell at $41.33 (twice the risk taken (no value target above the entry)), stop $27.02; chart-based entry, not a value bargain: keep it small; check the Axcelis merger status (closing pushed to Q1, needs China approval), earnings, filings and news before confirming.
 - **EQIX:** WATCH, confidence 40: buy at or below $931.19 (pullback to the 60-day low (support) ($926.56)), sell at $1,071.27 (twice the risk taken (no value target above the entry)), stop $861.15; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **BWXT:** WATCH, confidence 70: buy at or below $108.71 (pullback to the 60-day low (support) ($108.17)), sell at $132.41 (twice the risk taken (no value target above the entry)), stop $96.86; chart-based entry, not a value bargain: keep it small; check whether the 10-Q/A filed 2026-08-05 restated any numbers, earnings, filings and news before confirming.
-- **IRM:** WATCH (no trade yet): Jan 15, 2027 $100/$110 bull call spread for a debit of about $4.33 (buy the $100 call, sell the $110 call), only once IRM closes back above its 20-day average; the plan closes it by Dec 24, so if this has not triggered by Dec 23, re-run Option Calc; check before confirming: Forensic Analysis for IRM (queued, no intrinsic value yet), bid-ask on both legs within 10% of mid in market hours, and the next earnings date (about Feb 11).
 - **DLR:** WATCH, confidence 40: buy at or below $154.48 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $176.26 (twice the risk taken (no value target above the entry)), stop $143.59; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **SMP:** WATCH, confidence 60: buy at or below $41.48 (pullback to the 50-day average ($41.27)), sell at $54.21 (sell or trim at estimated value), stop $38.99; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **IRM:** WATCH, confidence 40: buy at or below $97.14 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $111.32 (twice the risk taken (no value target above the entry)), stop $90.05; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
@@ -98,6 +96,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 
 | Ticker | What | Added | Status | Why it ended |
 |---|---|---|---|---|
+| **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Dec 11, 2026 | Expired | Conditions were met, but it wasn't confirmed by 4 PM that day |
 | **OLN** | Buy shares | Nov 29, 2026 | Expired | Conditions were met, but it wasn't confirmed by 4 PM that day |
 | **RLX** | Buy shares | Nov 25, 2026 | Cancelled | Thesis broken: Verdict AVOID: 2 serious red flags |
 | **NVDA** | Buy shares | Nov 14, 2026 | Cancelled | Thesis broken: SEC investigation into disclosures: verdict AVOID |
