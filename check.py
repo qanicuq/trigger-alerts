@@ -24,6 +24,7 @@ def _bucket(tr):
 
 
 MACRO_TYPES = {"macro", "manual"}
+PRICE_CHECK_SLACK = 0.005  # Yahoo may be up to 0.5% off FMP and still confirm a trigger price
 
 
 def _compare(x, op, val):
@@ -1154,6 +1155,21 @@ def main():
         rsi = common.wilder_rsi(closes) if closes else None
         vol_ratio = common.volume_ratio(hist) if hist is not None else None
         met = _evaluate_conditions(tr, hist, high, low, refs, rsi, vol_ratio)
+        price_note = ""
+        if met:
+            # Double-check with a second source (Dec 15 2026: one bad FMP low of 48.72 fired OGE's 48.85 buy line;
+            # every other source had 49.825 as the day's low). Yahoo gets a little slack for small feed differences.
+            y_high, y_low = common.high_low_since(ticker, last_checked, yahoo_only=True)
+            if y_high is None or y_low is None:
+                price_note = "Price not double-checked (Yahoo had no data)."
+            elif not _evaluate_conditions(tr, hist, y_high * (1 + PRICE_CHECK_SLACK), y_low * (1 - PRICE_CHECK_SLACK),
+                                          refs, rsi, vol_ratio):
+                met = False
+                common.ntfy(f"{ticker}: trigger skipped, price not confirmed",
+                            f"FMP: high {high}, low {low}. Yahoo: high {y_high}, low {y_low}.\n"
+                            f"Only FMP shows the trigger price, so it was probably a bad price. Trigger stays active.")
+                high, low = y_high, y_low  # don't remember the bad price in seen_high/seen_low
+                changed = True
         retry_after = common._to_date(tr.get("retry_after"))
         if (retry_after and now.date() < retry_after) or tr.get("fa_requested") or tr.get("swap_requested"):
             met = False  # no cash: waiting on a fresh analysis, a swap check, or out the two weeks
@@ -1184,6 +1200,8 @@ def main():
                 body += "\nChart-based entry, not a value bargain: half the normal size."
             if tr.get("contract"):
                 body += f"\nContract: {_contract_words(tr['contract'])}"
+            if price_note:
+                body += f"\n{price_note}"
             warn = _earnings_warning(tr, now.date())
             if warn:
                 body += f"\n{warn}"

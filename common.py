@@ -275,8 +275,10 @@ def _fmp_5min_bars(ticker):
     return bars or None
 
 
-def high_low_since(ticker, since_iso):
-    bars = _fmp_5min_bars(ticker)
+def high_low_since(ticker, since_iso, yahoo_only=False):
+    """Highest high and lowest low in the 5-minute bars since the last check. FMP first, Yahoo as backup.
+    yahoo_only=True skips FMP: used to double-check a met trigger against a second source."""
+    bars = None if yahoo_only else _fmp_5min_bars(ticker)
     if bars is None:
         t = _yf_call(yf.Ticker, ticker)
         if t is None:
