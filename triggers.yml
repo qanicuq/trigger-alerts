@@ -1997,7 +1997,7 @@ triggers:
   resolved_stop: 63.95
   resolved_target: 80.42
   seen_high: 79.08000183105469
-  seen_low: 69.85
+  seen_low: 69.565
 - id: TSLA-forensic-2026-11-12
   source: forensic
   ticker: TSLA
@@ -2473,7 +2473,7 @@ triggers:
   resolved_stop: 279.9
   resolved_target: 333.5
   seen_high: 321.7900085449219
-  seen_low: 298.73
+  seen_low: 298.72
 - id: NVDA-forensic-2026-11-14
   source: forensic
   ticker: NVDA
