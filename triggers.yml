@@ -1707,7 +1707,7 @@ triggers:
   report_date: 2026-11-07
   expires: 2027-02-05
   data_through: 2026-09-30
-  status: awaiting_confirm
+  status: filled
   backtest:
     wins: 0
     losses: 3
@@ -1730,6 +1730,7 @@ triggers:
   seen_high: 52.599998474121094
   seen_low: 48.72
   alerted_at: '2026-12-15T09:35:31.233187-05:00'
+  frozen: true
 - id: RES-forensic-2026-11-07
   source: forensic
   ticker: RES

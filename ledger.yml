@@ -1,4 +1,4 @@
-cash: 1311.5388184986446
+cash: 738.5021543541445
 peak_equity: 15792.958456699114
 day_start_equity: 14584.373059108646
 positions:
@@ -152,6 +152,19 @@ positions:
     exit_by: 2027-01-29
   no_quote_count: 0
   last_value: 2.19
+- id: OGE-forensic-2026-11-07
+  ticker: OGE
+  action: BUY
+  entry_price: 50.1551
+  quantity: 11.4253
+  stop: 45.92
+  target: 54.71
+  max_hold_days: 180
+  review_days: null
+  is_option: false
+  reserved: 0
+  opened: '2026-12-15T09:38:59.105026-05:00'
+  source: forensic
 closed_trades:
 - id: NBIS-spread-2026-11-16
   ticker: NBIS
