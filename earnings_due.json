@@ -1,3 +1,14 @@
 {
- "due": []
+ "due": [
+  {
+   "ticker": "WM",
+   "source": "forensic",
+   "kind": "swap_check",
+   "bullish": true,
+   "earnings_date": null,
+   "earnings_time": null,
+   "requested_at": "2026-12-15T10:05:29.420916-05:00",
+   "trigger_id": "AXP-forensic-2026-11-13"
+  }
+ ]
 }

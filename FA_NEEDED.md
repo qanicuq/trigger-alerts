@@ -1,9 +1,11 @@
 # FA Needed
-Updated 2026-12-15 10:00 New York time
+Updated 2026-12-15 10:05 New York time
 
 ## 🔴 Needs a fresh FA now
 
-Nothing here right now.
+| Ticker | Why | Since | Run |
+| --- | --- | --- | --- |
+| WM | no cash; checking whether to sell it to make room for AXP | 2026-12-15 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
 
 ## 🟡 FA needed soon
 
