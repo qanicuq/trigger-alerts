@@ -1728,7 +1728,7 @@ triggers:
   resolved_stop: 45.92
   resolved_target: 54.71
   seen_high: 52.599998474121094
-  seen_low: 49.5
+  seen_low: 49.49
 - id: RES-forensic-2026-11-07
   source: forensic
   ticker: RES
