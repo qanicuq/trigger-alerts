@@ -2381,7 +2381,7 @@ triggers:
   resolved_stop: 16.12
   resolved_target: 22.78
   seen_high: 23.375
-  seen_low: 19.615
+  seen_low: 19.61
 - id: NFG-forensic-2026-11-13
   source: forensic
   ticker: NFG
@@ -3820,7 +3820,7 @@ triggers:
     rsi14: 47.8
   resolved_stop: 143.59
   resolved_target: 176.26
-  seen_high: 166.8953
+  seen_high: 166.96
   seen_low: 162.875
 - id: SMP-forensic-2026-12-13
   source: forensic
