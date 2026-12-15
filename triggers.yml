@@ -2381,7 +2381,7 @@ triggers:
   resolved_stop: 16.12
   resolved_target: 22.78
   seen_high: 23.375
-  seen_low: 19.61
+  seen_low: 19.5894
 - id: NFG-forensic-2026-11-13
   source: forensic
   ticker: NFG
@@ -3865,7 +3865,7 @@ triggers:
   resolved_stop: 38.99
   resolved_target: 54.21
   seen_high: 43.275
-  seen_low: 40.55
+  seen_low: 40.54
   alerted_at: '2026-12-15T10:55:28.810463-05:00'
   swap_requested: '2026-12-15T10:55:50.676301-05:00'
   swap_holding_id: WM-forensic-2026-11-25
