@@ -3044,7 +3044,7 @@ triggers:
   resolved_stop: 247.84
   resolved_target: 360.9
   seen_high: 362.70001220703125
-  seen_low: 309.08
+  seen_low: 308.5
 - id: RLX-forensic-2026-11-25
   source: forensic
   ticker: RLX
