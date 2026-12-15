@@ -3820,7 +3820,7 @@ triggers:
     rsi14: 48.2
   resolved_stop: 143.59
   resolved_target: 176.26
-  seen_high: 166.99
+  seen_high: 167.2999
   seen_low: 162.875
 - id: SMP-forensic-2026-12-13
   source: forensic
@@ -3913,5 +3913,5 @@ triggers:
     rsi14: 48.7
   resolved_stop: 90.05
   resolved_target: 111.32
-  seen_high: 105.46
+  seen_high: 105.505
   seen_low: 102.07
