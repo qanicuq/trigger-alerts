@@ -1,8 +1,8 @@
 # Triggers
 
-Updated Dec 15, 2026 at 9:55 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 15, 2026 at 10:01 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**26 watching** · **10 bought (open)** · **39 ended**
+**25 watching** · **11 bought (open)** · **39 ended**
 
 ## Watching now
 
@@ -17,7 +17,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **OGE** | Buy shares | Price at or below $48.85 | $54.71 | $45.92 | Feb 17, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
 | **RTX** | Buy shares | Price at or below $179.92 | $201.51 | $169.12 | Jan 26, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
 | **SN** | Buy shares | Price at or below $202.04 | $233.52 | $186.30 | Feb 10, 2027 (before open) | Feb 6, 2027 | Forensic Analysis, Nov 8, 2026 |
-| **TNC** | Buy shares | Price at or below $69.44 | $80.42 | $63.95 | Feb 22, 2027 (after close) | Feb 10, 2027 | Forensic Analysis, Nov 12, 2026 |
 | **HRMY** | Buy shares | Price at or below $31.36 | $37.87 | $28.10 | Feb 23, 2027 (before open) | Feb 10, 2027 | Forensic Analysis, Nov 12, 2026 |
 | **DHT** | Buy shares | Price at or below $18.34 | $22.78 | $16.12 | Feb 3, 2027 (after close) | Feb 11, 2027 | Forensic Analysis, Nov 13, 2026 |
 | **AXP** | Buy shares | Price at or below $297.77 | $333.50 | $279.90 | Jan 29, 2027 (before open) | Feb 11, 2027 | Forensic Analysis, Nov 13, 2026 |
@@ -32,7 +31,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **VECO** | Buy shares | Price at or below $31.79 | $41.33 | $27.02 | Feb 24, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
-| **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Price at least 0% above the 20-day average (≈$104.80)<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
+| **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Price at least 0% above the 20-day average (≈$104.79)<br>Price at or below $110.00 | premium $7.16, stock $110.00 | premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Feb 11, 2027 (before open) | Jan 7, 2027 | Option Calc, Dec 11, 2026 |
 | **DLR** | Buy shares | Price at or below $154.48 | $176.26 | $143.59 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **SMP** | Buy shares | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **IRM** | Buy shares | Price at or below $97.14 | $111.32 | $90.05 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
@@ -46,7 +45,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **OGE:** WATCH, confidence 35: buy at or below $48.85 (pullback to the 20-day average ($48.61)), sell at $54.71 (twice the risk taken (no value target above the entry)), stop $45.92; chart-based entry, not a value bargain: keep it small; check the officer change in the 2026-10-08 8-K, earnings, filings and news before confirming.
 - **RTX:** WATCH, confidence 70: buy at or below $179.92 (pullback to the 60-day low (support) ($179.02)), sell at $201.51 (twice the risk taken (no value target above the entry)), stop $169.12; chart-based entry, not a value bargain: keep it small; check the U.S. defense budget outlook after the midterms, earnings, filings and news before confirming.
 - **SN:** WATCH, confidence 65: buy at or below $202.04 (pullback to the 20-day average ($201.03)), sell at $233.52 (twice the risk taken (no value target above the entry)), stop $186.30; chart-based entry, not a value bargain: keep it small; check whether margins hold up once the one-off tariff refunds stop, earnings, filings and news before confirming.
-- **TNC:** WATCH, confidence 60: buy at or below $69.44 (pullback to the 20-day average ($69.09)), sell at $80.42 (twice the risk taken (no value target above the entry)), stop $63.95; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **HRMY:** WATCH, confidence 40: buy at or below $31.36 (pullback of 1.5× a normal day's move (no chart support within 20%)), sell at $37.87 (twice the risk taken (no value target above the entry)), stop $28.10; chart-based entry, not a value bargain: keep it small; check the WAKIX patent ruling due around Feb 14, 2027, earnings, filings and news before confirming.
 - **DHT:** WATCH, confidence 65: buy at or below $18.34 (pullback to the 60-day low (support) ($18.25)), sell at $22.78 (twice the risk taken (no value target above the entry)), stop $16.12; chart-based entry, not a value bargain: keep it small; check that VLCC spot rates are holding up, earnings, filings and news before confirming.
 - **AXP:** WATCH, confidence 75: buy at or below $297.77 (pullback to the 60-day low (support) ($296.28)), sell at $333.50 (twice the risk taken (no value target above the entry)), stop $279.90; chart-based entry, not a value bargain: keep it small; check the AML consent orders and any credit-card rate-cap news, earnings, filings and news before confirming.
@@ -80,6 +78,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **BE** | Stock | $175.33 | 7.00 shares | $239.66 | $156.70 | Dec 11, 2026 | Feb 4, 2027 (after close) |  |
 | **WM** | Stock | $240.82 | 5.10 shares | $262.01 | $226.45 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
 | **IBIT** | buy 27 put, sell 20 put, exp Feb 19, 2027 — target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | $2.30 | 1 contract(s) | premium $4.67, stock $20.00 | premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | Dec 14, 2026 | — |  |
+| **TNC** | Stock | $69.90 | 17.29 shares | $80.42 | $63.95 | Dec 15, 2026 | Feb 22, 2027 (after close) |  |
 
 ## Closed paper trades
 
