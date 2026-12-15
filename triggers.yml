@@ -1538,7 +1538,7 @@ triggers:
   resolved_stop: 88.66
   resolved_target: 107.59
   seen_high: 109.97000122070312
-  seen_low: 100.81043
+  seen_low: 100.65
 - id: WIT-forensic-2026-11-07
   source: forensic
   ticker: WIT
@@ -3044,7 +3044,7 @@ triggers:
   resolved_stop: 247.84
   resolved_target: 360.9
   seen_high: 362.70001220703125
-  seen_low: 306.85
+  seen_low: 306.72
 - id: RLX-forensic-2026-11-25
   source: forensic
   ticker: RLX
@@ -3865,7 +3865,7 @@ triggers:
   resolved_stop: 38.99
   resolved_target: 54.21
   seen_high: 43.275
-  seen_low: 40.03
+  seen_low: 39.96
   alerted_at: '2026-12-15T10:55:28.810463-05:00'
   swap_requested: '2026-12-15T10:55:50.676301-05:00'
   swap_holding_id: WM-forensic-2026-11-25
