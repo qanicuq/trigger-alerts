@@ -1526,19 +1526,19 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-15'
   resolved:
-    sma20: 105.41549999999998
-    sma50: 103.00100000000003
-    sma200: 103.26475000000003
-    ema20: 104.96310294278308
+    sma20: 105.40849999999998
+    sma50: 102.99820000000005
+    sma200: 103.26405000000003
+    ema20: 104.94976960944975
     52w_high: 119.82
     52w_low: 91.43
-    support20: 101.32
+    support20: 101.3
     resistance20: 110.15
-    rsi14: 42.5
+    rsi14: 42.2
   resolved_stop: 88.66
   resolved_target: 107.59
   seen_high: 109.97000122070312
-  seen_low: 101.37
+  seen_low: 101.33
 - id: WIT-forensic-2026-11-07
   source: forensic
   ticker: WIT
@@ -3319,15 +3319,15 @@ triggers:
   earnings_checked: '2026-12-15'
   added_at: 2026-11-28 16:03
   resolved:
-    sma20: 240.42600000000002
-    sma50: 261.91100000000006
-    sma200: 306.27624999999995
-    ema20: 242.82175773396872
+    sma20: 240.4215
+    sma50: 261.90920000000006
+    sma200: 306.27579999999995
+    ema20: 242.8131863053973
     52w_high: 428.7
     52w_low: 206.54
     support20: 213.22
     resistance20: 263.12
-    rsi14: 45.1
+    rsi14: 45.0
   resolved_stop: 184.91
   resolved_target: 273.05
   seen_high: 258.57000732421875
@@ -3865,7 +3865,7 @@ triggers:
   resolved_stop: 38.99
   resolved_target: 54.21
   seen_high: 43.275
-  seen_low: 41.08
+  seen_low: 41.07
   alerted_at: '2026-12-15T10:55:28.810463-05:00'
   swap_requested: '2026-12-15T10:55:50.676301-05:00'
   swap_holding_id: WM-forensic-2026-11-25
