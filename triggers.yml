@@ -3695,7 +3695,7 @@ triggers:
     10% of mid in market hours, and the next earnings date (about Feb 11).'
   report_date: 2026-12-11
   expires: 2027-01-07
-  status: active
+  status: awaiting_confirm
   backtest:
     wins: 0
     losses: 0
@@ -3716,8 +3716,9 @@ triggers:
     rsi14: 46.5
   resolved_stop: null
   resolved_target: null
-  seen_high: 104.64
+  seen_high: 104.94
   seen_low: 102.07
+  alerted_at: '2026-12-15T10:45:32.019046-05:00'
 - id: IBIT-option-2026-12-11
   source: option
   ticker: IBIT
@@ -3864,7 +3865,7 @@ triggers:
   resolved_stop: 38.99
   resolved_target: 54.21
   seen_high: 43.275
-  seen_low: 41.66
+  seen_low: 41.58
 - id: IRM-forensic-2026-12-13
   source: forensic
   ticker: IRM
@@ -3908,5 +3909,5 @@ triggers:
     rsi14: 46.5
   resolved_stop: 90.05
   resolved_target: 111.32
-  seen_high: 104.64
+  seen_high: 104.94
   seen_low: 102.07
