@@ -98,3 +98,18 @@ def test_next_earnings_from_fmp_without_time(monkeypatch):
     with patch.object(common.requests, "get", fake_get({"earnings": [{"date": "2026-10-30"}]})), \
             patch.object(common.yf, "Ticker", side_effect=RuntimeError("yahoo used")):
         assert common.next_earnings_info("SMP", TODAY) == (None, None)  # no future FMP date -> Yahoo (failed here)
+
+
+def test_high_low_since_keeps_the_bar_running_at_the_last_check(monkeypatch):
+    """Dec 14 2026 NFG: stop 68.97; the 3:50 PM bar went to 68.9525 and the 3:55 PM bar to 68.85. Checks ran at
+    3:50:27, 3:55:36 and 4:00:34. Before the fix, each check only used bars starting after the last check, so the
+    rest of each bar was never looked at and the stop never fired."""
+    setup(monkeypatch)
+    day = str(TODAY)
+    done_by_355 = [{"date": f"{day} 15:45:00", "high": 69.4, "low": 69.07},
+                   {"date": f"{day} 15:50:00", "high": 69.14, "low": 68.9525}]
+    with patch.object(common.requests, "get", fake_get({"5min": done_by_355})):
+        assert common.high_low_since("NFG", f"{day}T15:50:27-05:00") == (69.14, 68.9525)  # under the 68.97 stop
+    done_by_400 = done_by_355 + [{"date": f"{day} 15:55:00", "high": 69.07, "low": 68.85}]
+    with patch.object(common.requests, "get", fake_get({"5min": done_by_400})):
+        assert common.high_low_since("NFG", f"{day}T15:55:36-05:00") == (69.07, 68.85)

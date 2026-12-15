@@ -300,7 +300,10 @@ def high_low_since(ticker, since_iso):
             bar_time = bar_time.replace(tzinfo=NY)
         else:
             bar_time = bar_time.astimezone(NY)
-        if since is None or bar_time > since:
+        # A 5-minute bar is labeled by its start time. Use every bar still running after the last check, so the
+        # rest of the bar that was in progress then is not skipped (Dec 14 2026: NFG went under its stop between
+        # checks and was missed, because only bars STARTING after the last check were used).
+        if since is None or bar_time + timedelta(minutes=5) > since:
             highs.append(high)
             lows.append(low)
     if not highs:
