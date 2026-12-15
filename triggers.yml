@@ -3865,7 +3865,11 @@ triggers:
   resolved_stop: 38.99
   resolved_target: 54.21
   seen_high: 43.275
-  seen_low: 41.58
+  seen_low: 41.45
+  alerted_at: '2026-12-15T10:55:28.810463-05:00'
+  swap_requested: '2026-12-15T10:55:50.676301-05:00'
+  swap_holding_id: WM-forensic-2026-11-25
+  swap_holding_ticker: WM
 - id: IRM-forensic-2026-12-13
   source: forensic
   ticker: IRM
