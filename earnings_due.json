@@ -1,6 +1,15 @@
 {
  "due": [
   {
+   "ticker": "JBL",
+   "source": "forensic",
+   "kind": "waiting",
+   "bullish": true,
+   "earnings_date": "2026-12-16",
+   "earnings_time": "BMO",
+   "trigger_id": "JBL-forensic-2026-11-28"
+  },
+  {
    "ticker": "WM",
    "source": "forensic",
    "kind": "swap_check",
