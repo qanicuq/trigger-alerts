@@ -1728,7 +1728,7 @@ triggers:
   resolved_stop: 45.92
   resolved_target: 54.71
   seen_high: 52.599998474121094
-  seen_low: 48.935
+  seen_low: 48.875
 - id: RES-forensic-2026-11-07
   source: forensic
   ticker: RES
@@ -2475,7 +2475,7 @@ triggers:
   resolved_stop: 279.9
   resolved_target: 333.5
   seen_high: 321.7900085449219
-  seen_low: 287.0
+  seen_low: 286.6
   alerted_at: '2026-12-15T10:05:26.292852-05:00'
   swap_requested: '2026-12-15T10:05:29.420916-05:00'
   swap_holding_id: WM-forensic-2026-11-25
@@ -2691,7 +2691,7 @@ triggers:
   resolved_stop: 30.9
   resolved_target: 37.08
   seen_high: 35.68000030517578
-  seen_low: 30.31
+  seen_low: 30.23
   chart_alerted: '2026-12-10'
   alerted_at: '2026-12-14T14:25:31.347800-05:00'
   retry_after: '2026-12-28'
@@ -3044,7 +3044,7 @@ triggers:
   resolved_stop: 247.84
   resolved_target: 360.9
   seen_high: 362.70001220703125
-  seen_low: 306.41
+  seen_low: 306.31
 - id: RLX-forensic-2026-11-25
   source: forensic
   ticker: RLX
@@ -3823,7 +3823,7 @@ triggers:
     rsi14: 48.8
   resolved_stop: 143.59
   resolved_target: 176.26
-  seen_high: 167.2999
+  seen_high: 167.7366
   seen_low: 162.875
 - id: SMP-forensic-2026-12-13
   source: forensic
@@ -3916,5 +3916,5 @@ triggers:
     rsi14: 54.4
   resolved_stop: 90.05
   resolved_target: 111.32
-  seen_high: 108.17
+  seen_high: 108.445
   seen_low: 102.07
