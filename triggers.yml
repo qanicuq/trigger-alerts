@@ -2691,7 +2691,7 @@ triggers:
   resolved_stop: 30.9
   resolved_target: 37.08
   seen_high: 35.68000030517578
-  seen_low: 30.5
+  seen_low: 30.42
   chart_alerted: '2026-12-10'
   alerted_at: '2026-12-14T14:25:31.347800-05:00'
   retry_after: '2026-12-28'
@@ -3468,7 +3468,7 @@ triggers:
     rsi14: 55.5
   resolved_stop: 861.15
   resolved_target: 1071.27
-  seen_high: 1028.0
+  seen_high: 1031.4488
   seen_low: 978.1099853515625
 - id: BWXT-forensic-2026-11-29
   source: forensic
@@ -3916,5 +3916,5 @@ triggers:
     rsi14: 53.8
   resolved_stop: 90.05
   resolved_target: 111.32
-  seen_high: 108.0
+  seen_high: 108.17
   seen_low: 102.07
