@@ -10,6 +10,16 @@
    "trigger_id": "JBL-forensic-2026-11-28"
   },
   {
+   "ticker": "OGE",
+   "source": "forensic",
+   "kind": "no_cash",
+   "bullish": true,
+   "earnings_date": null,
+   "earnings_time": null,
+   "requested_at": "2026-12-16T10:01:03.067458-05:00",
+   "trigger_id": "OGE-forensic-2026-11-07"
+  },
+  {
    "ticker": "WM",
    "source": "forensic",
    "kind": "swap_check",
