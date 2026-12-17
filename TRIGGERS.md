@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 16, 2026 at 4:40 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 17, 2026 at 9:30 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **24 watching** · **11 bought (open)** · **40 ended**
 
@@ -26,7 +26,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **ETN** | Buy shares | Price at or below $285.53 | $360.90 | $247.84 | Feb 2, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **TSM** | Buy shares | Price at or below $320.07 | $459.67 | $274.75 | Jan 21, 2027 | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **IBM** | Buy shares | Price at or below $236.83 | $267.21 | $221.64 | Jan 27, 2027 (after close) | Feb 24, 2027 | Forensic Analysis, Nov 26, 2026 |
-| **JBL** | Buy shares | Price at or below $214.29 | $273.05 | $184.91 | Dec 16, 2026 (before open) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
+| **JBL** | Buy shares | Price at or below $214.29 | $273.05 | $184.91 | Mar 17, 2027 | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **JCI** | Buy shares | Price at or below $129.31 | $151.30 | $118.32 | Feb 3, 2027 (before open) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **VECO** | Buy shares | Price at or below $31.79 | $41.33 | $27.02 | Feb 24, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
