@@ -3332,7 +3332,7 @@ triggers:
     rsi14: 68.4
   resolved_stop: 184.91
   resolved_target: 273.05
-  seen_high: 299.27786
+  seen_high: 300.6
   seen_low: 240.7050018310547
   earnings_soon_noted: '2026-12-16'
   earnings_last: '2026-12-16'
@@ -3825,7 +3825,7 @@ triggers:
     rsi14: 54.1
   resolved_stop: 143.59
   resolved_target: 176.26
-  seen_high: 171.66
+  seen_high: 172.23
   seen_low: 162.875
 - id: SMP-forensic-2026-12-13
   source: forensic
