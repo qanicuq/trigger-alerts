@@ -3470,7 +3470,7 @@ triggers:
     rsi14: 60.9
   resolved_stop: 861.15
   resolved_target: 1071.27
-  seen_high: 1054.9112
+  seen_high: 1059.58
   seen_low: 978.1099853515625
 - id: BWXT-forensic-2026-11-29
   source: forensic
@@ -3825,7 +3825,7 @@ triggers:
     rsi14: 53.5
   resolved_stop: 143.59
   resolved_target: 176.26
-  seen_high: 171.0539
+  seen_high: 171.56
   seen_low: 162.875
 - id: SMP-forensic-2026-12-13
   source: forensic
@@ -3918,5 +3918,5 @@ triggers:
     rsi14: 60.8
   resolved_stop: 90.05
   resolved_target: 111.32
-  seen_high: 112.49
+  seen_high: 112.79
   seen_low: 102.07
