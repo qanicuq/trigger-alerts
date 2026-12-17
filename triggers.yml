@@ -1400,7 +1400,7 @@ triggers:
   resolved_stop: 1213.76
   resolved_target: 1497.86
   seen_high: 1475.25
-  seen_low: 1321.56
+  seen_low: 1318.05
 - id: NAT-forensic-2026-11-07
   source: forensic
   ticker: NAT
@@ -1538,7 +1538,7 @@ triggers:
   resolved_stop: 88.66
   resolved_target: 107.59
   seen_high: 109.97000122070312
-  seen_low: 99.0101
+  seen_low: 97.99
 - id: WIT-forensic-2026-11-07
   source: forensic
   ticker: WIT
@@ -1857,15 +1857,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-17'
   resolved:
-    sma20: 241.57474999999994
-    sma50: 220.4995
-    sma200: 160.88822499999995
-    ema20: 240.62442331104344
+    sma20: 241.59899999999993
+    sma50: 220.5092
+    sma200: 160.89064999999994
+    ema20: 240.67061378723392
     52w_high: 269.33
     52w_low: 96.86
     support20: 211.74
     resistance20: 269.33
-    rsi14: 56.6
+    rsi14: 56.9
   resolved_stop: 186.3
   resolved_target: 233.52
   seen_high: 269.0
@@ -2371,15 +2371,15 @@ triggers:
   earnings_checked: '2026-12-17'
   added_at: 2026-11-13 16:39
   resolved:
-    sma20: 21.546499999999998
-    sma50: 21.6614
-    sma200: 17.793149999999997
-    ema20: 21.35427663856136
+    sma20: 21.523999999999997
+    sma50: 21.652399999999997
+    sma200: 17.7909
+    ema20: 21.311419495704218
     52w_high: 25.1
     52w_low: 9.58
     support20: 19.38
     resistance20: 23.52
-    rsi14: 49.2
+    rsi14: 46.1
   resolved_stop: 16.12
   resolved_target: 22.78
   seen_high: 23.375
@@ -2681,15 +2681,15 @@ triggers:
   earnings_checked: '2026-12-17'
   added_at: 2026-11-19 19:09
   resolved:
-    sma20: 33.729499999999994
-    sma50: 35.14319999999999
-    sma200: 31.061099999999993
-    ema20: 33.28861155854186
+    sma20: 33.7205
+    sma50: 35.139599999999994
+    sma200: 31.06019999999999
+    ema20: 33.271468701399
     52w_high: 38.33
     52w_low: 23.0
     support20: 29.28
     resistance20: 35.99
-    rsi14: 21.6
+    rsi14: 19.3
   resolved_stop: 30.9
   resolved_target: 37.08
   seen_high: 35.68000030517578
@@ -3332,7 +3332,7 @@ triggers:
     rsi14: 66.0
   resolved_stop: 184.91
   resolved_target: 273.05
-  seen_high: 258.57000732421875
+  seen_high: 291.52
   seen_low: 240.7050018310547
   earnings_soon_noted: '2026-12-16'
   earnings_last: '2026-12-16'
@@ -3470,7 +3470,7 @@ triggers:
     rsi14: 59.2
   resolved_stop: 861.15
   resolved_target: 1071.27
-  seen_high: 1037.12
+  seen_high: 1049.21
   seen_low: 978.1099853515625
 - id: BWXT-forensic-2026-11-29
   source: forensic
@@ -3814,18 +3814,18 @@ triggers:
   earnings_checked: '2026-12-17'
   added_at: 2026-12-13 08:06
   resolved:
-    sma20: 165.9015
-    sma50: 172.14500000000004
-    sma200: 180.8298499999999
-    ema20: 167.277324995165
+    sma20: 165.95874999999998
+    sma50: 172.16790000000003
+    sma200: 180.83557499999992
+    ema20: 167.38637261421263
     52w_high: 204.49
     52w_low: 142.21
     support20: 159.43
     resistance20: 179.64
-    rsi14: 51.2
+    rsi14: 52.5
   resolved_stop: 143.59
   resolved_target: 176.26
-  seen_high: 168.4512
+  seen_high: 169.86
   seen_low: 162.875
 - id: SMP-forensic-2026-12-13
   source: forensic
@@ -3918,5 +3918,5 @@ triggers:
     rsi14: 59.7
   resolved_stop: 90.05
   resolved_target: 111.32
-  seen_high: 109.96
+  seen_high: 111.71
   seen_low: 102.07
