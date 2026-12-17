@@ -1526,15 +1526,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-17'
   resolved:
-    sma20: 104.88699999999999
-    sma50: 103.02900000000001
-    sma200: 103.17780000000002
-    ema20: 103.79675665793123
+    sma20: 104.88549999999998
+    sma50: 103.02840000000002
+    sma200: 103.17765000000003
+    ema20: 103.79389951507409
     52w_high: 119.82
     52w_low: 91.43
-    support20: 97.97
+    support20: 97.9
     resistance20: 110.15
-    rsi14: 38.1
+    rsi14: 38.0
   resolved_stop: 88.66
   resolved_target: 107.59
   seen_high: 109.97000122070312
