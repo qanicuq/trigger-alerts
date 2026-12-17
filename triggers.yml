@@ -1400,7 +1400,7 @@ triggers:
   resolved_stop: 1213.76
   resolved_target: 1497.86
   seen_high: 1475.25
-  seen_low: 1316.27
+  seen_low: 1315.455
 - id: NAT-forensic-2026-11-07
   source: forensic
   ticker: NAT
