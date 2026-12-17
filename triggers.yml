@@ -3332,7 +3332,7 @@ triggers:
     rsi14: 70.4
   resolved_stop: 184.91
   resolved_target: 273.05
-  seen_high: 307.8732
+  seen_high: 309.57001
   seen_low: 240.7050018310547
   earnings_soon_noted: '2026-12-16'
   earnings_last: '2026-12-16'
@@ -3504,15 +3504,15 @@ triggers:
   earnings_checked: '2026-12-17'
   added_at: 2026-11-29 10:13
   resolved:
-    sma20: 124.0595
-    sma50: 127.47300000000003
-    sma200: 170.78209999999996
-    ema20: 126.73186075495084
+    sma20: 124.064
+    sma50: 127.47480000000003
+    sma200: 170.78255
+    ema20: 126.74043218352227
     52w_high: 240.56
     52w_low: 108.17
     support20: 108.17
     resistance20: 135.56
-    rsi14: 57.6
+    rsi14: 57.7
   resolved_stop: 96.86
   resolved_target: 132.41
   seen_high: 134.99000549316406
