@@ -2146,7 +2146,7 @@ triggers:
     rsi14: 66.1
   resolved_stop: 28.1
   resolved_target: 37.87
-  seen_high: 38.47
+  seen_high: 38.49
   seen_low: 32.459999084472656
 - id: LPG-forensic-2026-11-12
   source: forensic
