@@ -2007,7 +2007,7 @@ triggers:
     rsi14: 70.7
   resolved_stop: 28.1
   resolved_target: 37.87
-  seen_high: 39.63
+  seen_high: 40.02
   seen_low: 32.459999084472656
 - id: LPG-forensic-2026-11-12
   source: forensic
@@ -2944,14 +2944,14 @@ triggers:
   earnings_checked: '2026-12-18'
   added_at: 2026-11-25 14:14
   resolved:
-    sma20: 346.1655
-    sma50: 382.3585999999999
-    sma200: 399.6134000000001
-    ema20: 349.74579506594716
-    52w_high: 485.95
-    52w_low: 272.12
+    sma20: 346.33149999999995
+    sma50: 382.5852
+    sma200: 400.08539999999994
+    ema20: 349.8975062348251
+    52w_high: 486.28
+    52w_low: 272.74
     support20: 317.3
-    resistance20: 385.7
+    resistance20: 385.95
     rsi14: 49.6
   resolved_stop: 274.75
   resolved_target: 459.67
@@ -3282,7 +3282,7 @@ triggers:
     rsi14: 60.7
   resolved_stop: 96.86
   resolved_target: 132.41
-  seen_high: 136.27
+  seen_high: 136.285
   seen_low: 117.97000122070312
 - id: OLN-forensic-2026-11-29
   source: forensic
@@ -3731,7 +3731,7 @@ triggers:
   resolved_stop: 232.11
   resolved_target: 324.6
   seen_high: 314.64
-  seen_low: 312.69
+  seen_low: 312.3901
 - id: OGE-forensic-2026-12-18
   source: forensic
   ticker: OGE
@@ -3917,4 +3917,4 @@ triggers:
   resolved_stop: 28.16
   resolved_target: 35.27
   seen_high: 32.31
-  seen_low: 31.975
+  seen_low: 31.97
