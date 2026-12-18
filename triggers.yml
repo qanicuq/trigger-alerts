@@ -1388,15 +1388,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-18'
   resolved:
-    sma20: 1379.1819999999998
-    sma50: 1349.9100000000003
-    sma200: 1149.0364499999996
-    ema20: 1367.67435421776
+    sma20: 1379.2199999999998
+    sma50: 1349.9252000000001
+    sma200: 1149.0402499999996
+    ema20: 1367.746735170141
     52w_high: 1475.25
     52w_low: 846.81
     support20: 1285.35
     resistance20: 1451.26
-    rsi14: 37.4
+    rsi14: 37.5
   resolved_stop: 1213.76
   resolved_target: 1497.86
   seen_high: 1475.25
@@ -1622,15 +1622,15 @@ triggers:
   earnings_time: null
   earnings_checked: '2026-12-18'
   resolved:
-    sma20: 10.276
-    sma50: 9.354200000000002
-    sma200: 7.895900000000001
-    ema20: 10.620680689383173
+    sma20: 10.273
+    sma50: 9.353000000000003
+    sma200: 7.895600000000002
+    ema20: 10.614966403668888
     52w_high: 13.62
     52w_low: 3.12
     support20: 7.71
     resistance20: 13.62
-    rsi14: 77.7
+    rsi14: 77.4
   resolved_stop: 6.38
   resolved_target: 9.75
   seen_high: 13.5794
@@ -2146,7 +2146,7 @@ triggers:
     rsi14: 66.5
   resolved_stop: 28.1
   resolved_target: 37.87
-  seen_high: 38.5485
+  seen_high: 38.5492
   seen_low: 32.459999084472656
 - id: LPG-forensic-2026-11-12
   source: forensic
@@ -3043,10 +3043,10 @@ triggers:
   earnings_checked: '2026-12-18'
   added_at: 2026-11-25 12:53
   resolved:
-    sma20: 329.2565
-    sma50: 355.40700000000004
-    sma200: 391.0078499999997
-    ema20: 331.9452918837219
+    sma20: 329.266
+    sma50: 355.4108000000001
+    sma200: 391.00879999999967
+    ema20: 331.9633871218171
     52w_high: 476.53
     52w_low: 301.43
     support20: 301.43
@@ -3916,15 +3916,15 @@ triggers:
   earnings_checked: '2026-12-18'
   added_at: 2026-12-13 08:11
   resolved:
-    sma20: 105.11300000000001
-    sma50: 109.1658
-    sma200: 114.62255
-    ema20: 106.79650438365127
+    sma20: 105.09550000000002
+    sma50: 109.15879999999999
+    sma200: 114.62080000000002
+    ema20: 106.76317105031794
     52w_high: 132.34
     52w_low: 75.28
     support20: 100.51
     resistance20: 113.55
-    rsi14: 61.8
+    rsi14: 61.3
   resolved_stop: 90.05
   resolved_target: 111.32
   seen_high: 113.6
