@@ -1506,7 +1506,7 @@ def main():
                             _trim_position(ledger, pos, sell_qty, cur, now)
                         else:
                             common.ntfy(f"{ticker}: nothing to trim",
-                                        f"The fresh Forensic Analysis puts value at or below the price, but the stock is a franchise and there is no profit at ${cur:.2f}, so nothing was sold. Still holding.")
+                                        f"The fresh Forensic Analysis no longer puts estimated value clearly above the price, but the stock is a franchise and there is no profit at ${cur:.2f}, so nothing was sold. Still holding.")
                         pos.pop("recheck", None)
                     else:
                         exit_reason = "value reached (fresh analysis)"

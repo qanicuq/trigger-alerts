@@ -1647,21 +1647,6 @@ class TestForensicTargetRecheck(unittest.TestCase):
         self.assertIn("target_reached", p)
         self.assertNotIn("recheck", p)
 
-    # a chart target above the price is not value above the price (SKILL.md exit trigger 1, user 2026-12-18)
-    def test_fresh_chart_target_above_price_sells(self):
-        pos = self._stock(target=50.0, recheck={"target": 48, "stop": 35, "target_is_value": False, "franchise": False})
-        ledger, _ = self._run([pos], high=46.0, low=44.0, price=45.0)
-        self.assertEqual(ledger["positions"], [])
-        self.assertEqual(ledger["closed_trades"][0]["exit_reason"], "value reached (fresh analysis)")
-
-    def test_fresh_chart_target_above_price_franchise_trims(self):
-        pos = self._stock(quantity=100, entry_price=40.0, target=50.0,
-                          recheck={"target": 48, "stop": 35, "target_is_value": False, "franchise": True})
-        ledger, _ = self._run([pos], high=44.0, low=42.0, price=43.0)
-        p = ledger["positions"][0]
-        self.assertEqual(p["quantity"], 99.3024)
-        self.assertEqual(ledger["closed_trades"], [])
-
     def test_recheck_reaches_held_position_and_clears_earnings_due(self):
         pos = self._stock(id="XYZ-forensic-2026-11-06")
         trig = {"id": "XYZ-forensic-2026-11-06", "ticker": "XYZ", "source": "forensic", "action": "BUY", "status": "filled",
@@ -1916,15 +1901,6 @@ class TestNoCashDelay(unittest.TestCase):
             "requested_at": "2026-11-20T12:47:00-05:00", "trigger_id": "N",
         }])
 
-    def test_chart_based_trigger_is_cancelled(self):
-        # 2026-12-18: SKILL.md buys only at about two-thirds of value or less, so chart-based triggers are cancelled, not bought
-        tr = TestEarnings._tr(self, recommendation="chart-based entry, not a value bargain: keep it small",
-                              expires="2099-01-01", earnings_date="2099-02-18")
-        ntfy, place = TestEarnings._run_main(self, tr)
-        place.assert_not_called()
-        self.assertEqual(tr["status"], "cancelled")
-        self.assertIn("SKILL.md", tr["cancel_reason"])
-
     def test_chart_based_buy_is_half_size(self):
         value = {"action": "BUY", "source": "forensic", "recommendation": "Value is above the price"}
         chart = {"action": "BUY", "source": "forensic", "recommendation": "chart-based entry, not a value bargain"}
@@ -2059,6 +2035,62 @@ class TestReportPL(unittest.TestCase):
         self.assertIn("P/L overall: $0", text)
         for t in tickers:
             self.assertIn(t, text)
+
+
+# ---------------------------------------------------------------------------------------------------
+# SKILL.md PLAYBOOK TESTS (user, 2026-12-18). Each test is one buy or sell rule from the owner's playbook,
+# skill/value-investing-library/SKILL.md in qanicuq/ticker-forensics-data. Never change a test here just to
+# make code pass: change it only together with SKILL.md and with the owner's OK. A failure here means the
+# bot no longer follows the playbook.
+# ---------------------------------------------------------------------------------------------------
+class TestSkillPlaybook(unittest.TestCase):
+    # SKILL.md section 6: "buy at about two-thirds of value or less". A chart entry is not a value bargain.
+    def test_s6_chart_based_buy_is_cancelled_not_bought(self):
+        tr = TestEarnings._tr(self, recommendation="chart-based entry, not a value bargain: keep it small",
+                              expires="2099-01-01", earnings_date="2099-02-18")
+        ntfy, place = TestEarnings._run_main(self, tr)
+        place.assert_not_called()
+        self.assertEqual(tr["status"], "cancelled")
+        self.assertIn("SKILL.md", tr["cancel_reason"])
+
+    # SKILL.md section 6: a value buy (at or below the value buy-below) is still bought.
+    def test_s6_value_buy_is_bought(self):
+        tr = TestEarnings._tr(self, recommendation="BUY, confidence 70: buy at or below $20.00 (value buy-below)",
+                              expires="2099-01-01", earnings_date="2099-02-18")
+        ntfy, place = TestEarnings._run_main(self, tr)
+        place.assert_called_once()
+
+    # SKILL.md section 7, exit trigger 1: hold only while estimated value is above the price.
+    # A chart target above the price does not count as value.
+    def test_s7_held_stock_with_only_a_chart_target_is_sold(self):
+        pos = TestForensicTargetRecheck._stock(self, target=50.0,
+                                               recheck={"target": 48, "stop": 35, "target_is_value": False, "franchise": False})
+        ledger, _ = TestForensicTargetRecheck._run(self, [pos], high=46.0, low=44.0, price=45.0)
+        self.assertEqual(ledger["positions"], [])
+        self.assertEqual(ledger["closed_trades"][0]["exit_reason"], "value reached (fresh analysis)")
+
+    # SKILL.md section 7, exit trigger 1: estimated value above the price keeps the stock.
+    def test_s7_held_stock_with_value_above_price_is_kept(self):
+        pos = TestForensicTargetRecheck._stock(self, target=50.0, stop=30.0,
+                                               recheck={"target": 55, "stop": 35, "target_is_value": True, "franchise": False})
+        ledger, _ = TestForensicTargetRecheck._run(self, [pos], high=46.0, low=44.0, price=45.0)
+        self.assertEqual(len(ledger["positions"]), 1)
+        self.assertEqual(ledger["positions"][0]["target"], 55.0)
+
+    # SKILL.md section 7, exit trigger 1: "trim rather than sell if value is compounding (a real franchise)".
+    def test_s7_franchise_past_value_is_trimmed_not_sold(self):
+        pos = TestForensicTargetRecheck._stock(self, quantity=100, entry_price=40.0, target=50.0,
+                                               recheck={"target": 48, "stop": 35, "target_is_value": False, "franchise": True})
+        ledger, _ = TestForensicTargetRecheck._run(self, [pos], high=44.0, low=42.0, price=43.0)
+        self.assertEqual(ledger["positions"][0]["quantity"], 99.3024)
+        self.assertEqual(ledger["closed_trades"], [])
+
+    # SKILL.md section 7, exit trigger 2: "Thesis broken ... Sell regardless of price" (an AVOID verdict).
+    def test_s7_broken_thesis_sells(self):
+        pos = TestForensicTargetRecheck._stock(self, thesis_broken="Verdict AVOID: auditor resigned")
+        ledger, _ = TestForensicTargetRecheck._run(self, [pos], high=41.0, low=39.0, price=40.0)
+        self.assertEqual(ledger["positions"], [])
+        self.assertEqual(ledger["closed_trades"][0]["exit_reason"], "thesis broken")
 
 
 if __name__ == "__main__":
