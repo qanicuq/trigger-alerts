@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 18, 2026 at 3:19 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 18, 2026 at 3:20 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **24 watching** · **11 bought (open)** · **40 ended**
 
@@ -10,7 +10,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 
 | Ticker | What | Buy when (all true) | Sell target | Stop | Next earnings | Watch ends | From |
 |---|---|---|---|---|---|---|---|
-| **LLY** | Buy shares — no cash, waiting for a fresh Forensic Analysis | Price at or below $1,308.46 | $1,497.86 | $1,213.76 | Feb 3, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
 | **NOK** | Buy shares | Price at or below $6.89 | $8.94 | $5.87 | Jan 28, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
 | **RPM** | Buy shares | Price at or below $94.97 | $107.59 | $88.66 | Jan 5, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
 | **RTX** | Buy shares | Price at or below $179.92 | $201.51 | $169.12 | Jan 26, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
@@ -34,10 +33,10 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **JBL** | Buy shares | Price at or below $262.94 | $324.60 | $232.11 | Mar 17, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
 | **OGE** | Buy shares | Price at or below $47.73 | $53.46 | $44.87 | Feb 17, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
 | **BB** | Buy shares | Price at or below $11.94 | $14.36 | $10.73 | Apr 8, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
+| **LLY** | Buy shares | Price at or below $1,153.11 | $1,293.09 | $1,083.12 | Feb 3, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
 
 **Notes from each report**
 
-- **LLY:** WATCH, confidence 65: buy at or below $1,308.46 (pullback to the 20-day average ($1,301.95)), sell at $1,497.86 (twice the risk taken (no value target above the entry)), stop $1,213.76; chart-based entry, not a value bargain: keep it small; check whether Q3's ~$900M of one-off revenue benefits flatter the growth, earnings, filings and news before confirming.
 - **NOK:** WATCH, confidence 60: buy at or below $6.89 (pullback of 1.5× a normal day's move (no chart support within 20%)), sell at $8.94 (twice the risk taken (no value target above the entry)), stop $5.87; chart-based entry, not a value bargain: keep it small; check the gap between Nokia's adjusted and reported profit, earnings, filings and news before confirming.
 - **RPM:** WATCH, confidence 60: buy at or below $94.97 (pullback to the 60-day low (support) ($94.50)), sell at $107.59 (twice the risk taken (no value target above the entry)), stop $88.66; chart-based entry, not a value bargain: keep it small; check who succeeds the retiring CEO and what the November 9 Investor Day says about growth, earnings, filings and news before confirming.
 - **RTX:** WATCH, confidence 70: buy at or below $179.92 (pullback to the 60-day low (support) ($179.02)), sell at $201.51 (twice the risk taken (no value target above the entry)), stop $169.12; chart-based entry, not a value bargain: keep it small; check the U.S. defense budget outlook after the midterms, earnings, filings and news before confirming.
@@ -61,6 +60,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **JBL:** WATCH, confidence 70: buy at or below $262.94 (pullback to the 50-day average ($261.64)), sell at $324.60 (twice the risk taken (no value target above the entry)), stop $232.11; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **OGE:** WATCH, confidence 40: buy at or below $47.73 (pullback to the 200-day average ($47.50)), sell at $53.46 (twice the risk taken (no value target above the entry)), stop $44.87; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **BB:** WATCH, confidence 40: buy at or below $11.94 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $14.36 (twice the risk taken (no value target above the entry)), stop $10.73; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
+- **LLY:** WATCH, confidence 65: buy at or below $1,153.11 (pullback to the 200-day average ($1,147.37)), sell at $1,293.09 (twice the risk taken (no value target above the entry)), stop $1,083.12; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 
 ## Bought (open paper trades)
 

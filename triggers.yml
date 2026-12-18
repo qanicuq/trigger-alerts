@@ -1357,52 +1357,6 @@ triggers:
   cancel_reason: 'Paused Nov 6: this report ran on an out-of-date copy of the checks
     (the helper missed the 6 PM SEC "can not verify" rules). A fresh report sets a
     new trigger.'
-- id: LLY-forensic-2026-11-07
-  source: forensic
-  ticker: LLY
-  action: BUY
-  conditions:
-  - type: price
-    op: <=
-    value: 1308.46
-  exit_plan:
-    stop:
-      price: 1213.76
-    target:
-      price: 1497.86
-    max_hold_days: 180
-  recommendation: 'WATCH, confidence 65: buy at or below $1,308.46 (pullback to the
-    20-day average ($1,301.95)), sell at $1,497.86 (twice the risk taken (no value
-    target above the entry)), stop $1,213.76; chart-based entry, not a value bargain:
-    keep it small; check whether Q3''s ~$900M of one-off revenue benefits flatter
-    the growth, earnings, filings and news before confirming.'
-  report_date: 2026-11-07
-  expires: 2027-02-05
-  data_through: 2026-09-30
-  status: active
-  backtest:
-    wins: 0
-    losses: 3
-    signals: 3
-  earnings_date: '2027-02-03'
-  earnings_time: BMO
-  earnings_checked: '2026-12-18'
-  resolved:
-    sma20: 1379.4519999999998
-    sma50: 1350.0180000000003
-    sma200: 1149.0634499999996
-    ema20: 1368.1886399320458
-    52w_high: 1475.25
-    52w_low: 846.81
-    support20: 1285.35
-    resistance20: 1451.26
-    rsi14: 38.3
-  resolved_stop: 1213.76
-  resolved_target: 1497.86
-  seen_high: 1475.25
-  seen_low: 1288.18
-  alerted_at: '2026-12-18T09:35:55.752868-05:00'
-  fa_requested: '2026-12-18T09:36:10.388538-05:00'
 - id: NAT-forensic-2026-11-07
   source: forensic
   ticker: NAT
@@ -3907,3 +3861,34 @@ triggers:
   earnings_time: null
   earnings_checked: '2026-12-18'
   added_at: 2026-12-18 15:18
+- id: LLY-forensic-2026-12-18
+  source: forensic
+  ticker: LLY
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 1153.11
+  exit_plan:
+    stop:
+      price: 1083.12
+    target:
+      price: 1293.09
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 65: buy at or below $1,153.11 (pullback to the
+    200-day average ($1,147.37)), sell at $1,293.09 (twice the risk taken (no value
+    target above the entry)), stop $1,083.12; chart-based entry, not a value bargain:
+    keep it small; check earnings, filings and news before confirming.'
+  report_date: 2026-12-18
+  expires: 2027-03-18
+  data_through: 2026-09-30
+  status: active
+  fresh_fa: true
+  backtest:
+    wins: 1
+    losses: 2
+    signals: 3
+  earnings_date: '2027-02-03'
+  earnings_time: null
+  earnings_checked: '2026-12-18'
+  added_at: 2026-12-18 15:20
