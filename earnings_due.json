@@ -19,6 +19,16 @@
    "trigger_id": "JBL-forensic-2026-11-28"
   },
   {
+   "ticker": "LLY",
+   "source": "forensic",
+   "kind": "no_cash",
+   "bullish": true,
+   "earnings_date": null,
+   "earnings_time": null,
+   "requested_at": "2026-12-18T09:36:10.388538-05:00",
+   "trigger_id": "LLY-forensic-2026-11-07"
+  },
+  {
    "ticker": "NKE",
    "source": "forensic",
    "kind": "waiting",
