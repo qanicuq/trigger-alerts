@@ -1388,15 +1388,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-18'
   resolved:
-    sma20: 1378.7764999999997
-    sma50: 1349.7478000000003
-    sma200: 1148.9958999999997
-    ema20: 1366.901973265379
+    sma20: 1378.6164999999999
+    sma50: 1349.6838000000002
+    sma200: 1148.9798999999996
+    ema20: 1366.5972113606172
     52w_high: 1475.25
     52w_low: 846.81
     support20: 1285.42
     resistance20: 1451.26
-    rsi14: 36.1
+    rsi14: 35.7
   resolved_stop: 1213.76
   resolved_target: 1497.86
   seen_high: 1475.25
@@ -1528,15 +1528,15 @@ triggers:
   earnings_time: BMO
   earnings_checked: '2026-12-18'
   resolved:
-    sma20: 104.66699999999999
-    sma50: 103.03700000000002
-    sma200: 103.15795000000004
-    ema20: 103.36495670409654
+    sma20: 104.66899999999998
+    sma50: 103.03780000000002
+    sma200: 103.15815000000003
+    ema20: 103.36876622790606
     52w_high: 119.82
     52w_low: 91.43
     support20: 97.9
     resistance20: 110.15
-    rsi14: 39.2
+    rsi14: 39.3
   resolved_stop: 88.66
   resolved_target: 107.59
   seen_high: 109.97000122070312
@@ -1622,15 +1622,15 @@ triggers:
   earnings_time: null
   earnings_checked: '2026-12-18'
   resolved:
-    sma20: 10.268
-    sma50: 9.351000000000004
-    sma200: 7.895100000000001
-    ema20: 10.605442594145078
+    sma20: 10.274
+    sma50: 9.353400000000004
+    sma200: 7.8957000000000015
+    ema20: 10.616871165573649
     52w_high: 13.62
     52w_low: 3.12
     support20: 7.71
     resistance20: 13.62
-    rsi14: 77.1
+    rsi14: 77.5
   resolved_stop: 6.38
   resolved_target: 9.75
   seen_high: 13.5794
@@ -2146,7 +2146,7 @@ triggers:
     rsi14: 66.5
   resolved_stop: 28.1
   resolved_target: 37.87
-  seen_high: 38.49
+  seen_high: 38.5485
   seen_low: 32.459999084472656
 - id: LPG-forensic-2026-11-12
   source: forensic
@@ -3043,15 +3043,15 @@ triggers:
   earnings_checked: '2026-12-18'
   added_at: 2026-11-25 12:53
   resolved:
-    sma20: 329.09150000000005
-    sma50: 355.34100000000007
-    sma200: 390.99134999999967
-    ema20: 331.63100616943615
+    sma20: 329.1085
+    sma50: 355.34780000000006
+    sma200: 390.99304999999964
+    ema20: 331.6633871218171
     52w_high: 476.53
     52w_low: 301.43
     support20: 301.43
     resistance20: 362.95
-    rsi14: 48.8
+    rsi14: 48.9
   resolved_stop: 247.84
   resolved_target: 360.9
   seen_high: 362.70001220703125
@@ -3479,7 +3479,7 @@ triggers:
     rsi14: 62.3
   resolved_stop: 861.15
   resolved_target: 1071.27
-  seen_high: 1067.78
+  seen_high: 1067.99
   seen_low: 978.1099853515625
 - id: BWXT-forensic-2026-11-29
   source: forensic
@@ -3834,7 +3834,7 @@ triggers:
     rsi14: 56.3
   resolved_stop: 143.59
   resolved_target: 176.26
-  seen_high: 174.5662
+  seen_high: 174.61
   seen_low: 162.875
 - id: SMP-forensic-2026-12-13
   source: forensic
