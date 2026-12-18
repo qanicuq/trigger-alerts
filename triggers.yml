@@ -1633,7 +1633,7 @@ triggers:
     rsi14: 78.0
   resolved_stop: 6.38
   resolved_target: 9.75
-  seen_high: 13.5551
+  seen_high: 13.5794
   seen_low: 7.710100173950195
   earnings_soon_noted: '2026-12-17'
   earnings_last: '2026-12-17'
@@ -2146,7 +2146,7 @@ triggers:
     rsi14: 65.1
   resolved_stop: 28.1
   resolved_target: 37.87
-  seen_high: 37.99
+  seen_high: 38.11
   seen_low: 32.459999084472656
 - id: LPG-forensic-2026-11-12
   source: forensic
@@ -3524,7 +3524,7 @@ triggers:
     rsi14: 60.3
   resolved_stop: 96.86
   resolved_target: 132.41
-  seen_high: 135.492
+  seen_high: 135.656
   seen_low: 117.97000122070312
 - id: OLN-forensic-2026-11-29
   source: forensic
@@ -3834,7 +3834,7 @@ triggers:
     rsi14: 56.8
   resolved_stop: 143.59
   resolved_target: 176.26
-  seen_high: 174.53
+  seen_high: 174.5394
   seen_low: 162.875
 - id: SMP-forensic-2026-12-13
   source: forensic
@@ -3927,5 +3927,5 @@ triggers:
     rsi14: 62.3
   resolved_stop: 90.05
   resolved_target: 111.32
-  seen_high: 112.95
+  seen_high: 113.6
   seen_low: 102.07
