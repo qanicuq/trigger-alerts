@@ -1,66 +1,14 @@
 # Triggers
 
-Updated Dec 18, 2026 at 4:06 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 18, 2026 at 4:10 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**24 watching** · **11 bought (open)** · **40 ended**
+**0 watching** · **11 bought (open)** · **64 ended**
 
 ## Watching now
 
 The bot paper-buys automatically when **every** condition on a line is true.
 
-| Ticker | What | Buy when (all true) | Sell target | Stop | Next earnings | Watch ends | From |
-|---|---|---|---|---|---|---|---|
-| **NOK** | Buy shares | Price at or below $6.89 | $8.94 | $5.87 | Jan 28, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
-| **RPM** | Buy shares | Price at or below $94.97 | $107.59 | $88.66 | Jan 5, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
-| **RTX** | Buy shares | Price at or below $179.92 | $201.51 | $169.12 | Jan 26, 2027 (before open) | Feb 5, 2027 | Forensic Analysis, Nov 7, 2026 |
-| **SN** | Buy shares | Price at or below $202.04 | $233.52 | $186.30 | Feb 10, 2027 (before open) | Feb 6, 2027 | Forensic Analysis, Nov 8, 2026 |
-| **HRMY** | Buy shares | Price at or below $31.36 | $37.87 | $28.10 | Feb 23, 2027 (before open) | Feb 10, 2027 | Forensic Analysis, Nov 12, 2026 |
-| **DHT** | Buy shares | Price at or below $18.34 | $22.78 | $16.12 | Feb 3, 2027 (after close) | Feb 11, 2027 | Forensic Analysis, Nov 13, 2026 |
-| **AXP** | Buy shares | Price at or below $297.77 | $333.50 | $279.90 | Jan 29, 2027 (before open) | Feb 11, 2027 | Forensic Analysis, Nov 13, 2026 |
-| **FMAO** | Buy shares — no cash, on hold until Dec 28, 2026 | Price at or below $32.96 | $37.08 | $30.90 | Feb 11, 2027 (after close) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
-| **VRT** | Buy shares | Price at or below $141.08 | $183.40 | $119.92 | Feb 10, 2027 (before open) | Feb 20, 2027 | Forensic Analysis, Nov 22, 2026 |
-| **ETN** | Buy shares | Price at or below $285.53 | $360.90 | $247.84 | Feb 2, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
-| **TSM** | Buy shares | Price at or below $320.07 | $459.67 | $274.75 | Jan 21, 2027 | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
-| **IBM** | Buy shares | Price at or below $236.83 | $267.21 | $221.64 | Jan 27, 2027 (after close) | Feb 24, 2027 | Forensic Analysis, Nov 26, 2026 |
-| **JCI** | Buy shares | Price at or below $129.31 | $151.30 | $118.32 | Feb 3, 2027 (before open) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
-| **VECO** | Buy shares | Price at or below $31.79 | $41.33 | $27.02 | Feb 24, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
-| **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
-| **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
-| **DLR** | Buy shares | Price at or below $154.48 | $176.26 | $143.59 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
-| **SMP** | Buy shares — no cash, on hold until Jan 1, 2027 | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
-| **IRM** | Buy shares | Price at or below $97.14 | $111.32 | $90.05 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
-| **JBL** | Buy shares | Price at or below $262.94 | $324.60 | $232.11 | Mar 17, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
-| **OGE** | Buy shares | Price at or below $47.73 | $53.46 | $44.87 | Feb 17, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
-| **BB** | Buy shares | Price at or below $11.94 | $14.36 | $10.73 | Apr 8, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
-| **LLY** | Buy shares | Price at or below $1,153.11 | $1,293.09 | $1,083.12 | Feb 3, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
-| **NKE** | Buy shares | Price at or below $30.53 | $35.27 | $28.16 | Mar 30, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
-
-**Notes from each report**
-
-- **NOK:** WATCH, confidence 60: buy at or below $6.89 (pullback of 1.5× a normal day's move (no chart support within 20%)), sell at $8.94 (twice the risk taken (no value target above the entry)), stop $5.87; chart-based entry, not a value bargain: keep it small; check the gap between Nokia's adjusted and reported profit, earnings, filings and news before confirming.
-- **RPM:** WATCH, confidence 60: buy at or below $94.97 (pullback to the 60-day low (support) ($94.50)), sell at $107.59 (twice the risk taken (no value target above the entry)), stop $88.66; chart-based entry, not a value bargain: keep it small; check who succeeds the retiring CEO and what the November 9 Investor Day says about growth, earnings, filings and news before confirming.
-- **RTX:** WATCH, confidence 70: buy at or below $179.92 (pullback to the 60-day low (support) ($179.02)), sell at $201.51 (twice the risk taken (no value target above the entry)), stop $169.12; chart-based entry, not a value bargain: keep it small; check the U.S. defense budget outlook after the midterms, earnings, filings and news before confirming.
-- **SN:** WATCH, confidence 65: buy at or below $202.04 (pullback to the 20-day average ($201.03)), sell at $233.52 (twice the risk taken (no value target above the entry)), stop $186.30; chart-based entry, not a value bargain: keep it small; check whether margins hold up once the one-off tariff refunds stop, earnings, filings and news before confirming.
-- **HRMY:** WATCH, confidence 40: buy at or below $31.36 (pullback of 1.5× a normal day's move (no chart support within 20%)), sell at $37.87 (twice the risk taken (no value target above the entry)), stop $28.10; chart-based entry, not a value bargain: keep it small; check the WAKIX patent ruling due around Feb 14, 2027, earnings, filings and news before confirming.
-- **DHT:** WATCH, confidence 65: buy at or below $18.34 (pullback to the 60-day low (support) ($18.25)), sell at $22.78 (twice the risk taken (no value target above the entry)), stop $16.12; chart-based entry, not a value bargain: keep it small; check that VLCC spot rates are holding up, earnings, filings and news before confirming.
-- **AXP:** WATCH, confidence 75: buy at or below $297.77 (pullback to the 60-day low (support) ($296.28)), sell at $333.50 (twice the risk taken (no value target above the entry)), stop $279.90; chart-based entry, not a value bargain: keep it small; check the AML consent orders and any credit-card rate-cap news, earnings, filings and news before confirming.
-- **FMAO:** WATCH, confidence 55: buy at or below $32.96 (pullback to the 60-day low (support) ($32.80)), sell at $37.08 (twice the risk taken (no value target above the entry)), stop $30.90; chart-based entry, not a value bargain: keep it small; check the July 2026 executive-change 8-K, earnings, filings and news before confirming.
-- **VRT:** WATCH, confidence 35: buy at or below $141.08 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $183.40 (twice the risk taken (no value target above the entry)), stop $119.92; chart-based entry, not a value bargain: keep it small; check whether the AI data-center spending worries behind November's sector selloff have eased, earnings, filings and news before confirming.
-- **ETN:** WATCH, confidence 65: buy at or below $285.53 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $360.90 (twice the risk taken (no value target above the entry)), stop $247.84; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **TSM:** WATCH, confidence 75: buy at or below $320.07 (pullback to the 60-day low (support) ($318.48)), sell at $459.67 (sell or trim at estimated value), stop $274.75; chart-based entry, not a value bargain: keep it small; check whether the new US export rules cut TSMC's China revenue, earnings, filings and news before confirming.
-- **IBM:** WATCH, confidence 60: buy at or below $236.83 (pullback to the 50-day average ($235.65)), sell at $267.21 (twice the risk taken (no value target above the entry)), stop $221.64; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **JCI:** WATCH, confidence 75: buy at or below $129.31 (pullback to the 60-day low (support) ($128.67)), sell at $151.30 (twice the risk taken (no value target above the entry)), stop $118.32; chart-based entry, not a value bargain: keep it small; check that the early-November drops were not caused by business news, earnings, filings and news before confirming.
-- **VECO:** WATCH, confidence 75: buy at or below $31.79 (pullback to the 60-day low (support) ($31.63)), sell at $41.33 (twice the risk taken (no value target above the entry)), stop $27.02; chart-based entry, not a value bargain: keep it small; check the Axcelis merger status (closing pushed to Q1, needs China approval), earnings, filings and news before confirming.
-- **EQIX:** WATCH, confidence 40: buy at or below $931.19 (pullback to the 60-day low (support) ($926.56)), sell at $1,071.27 (twice the risk taken (no value target above the entry)), stop $861.15; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **BWXT:** WATCH, confidence 70: buy at or below $108.71 (pullback to the 60-day low (support) ($108.17)), sell at $132.41 (twice the risk taken (no value target above the entry)), stop $96.86; chart-based entry, not a value bargain: keep it small; check whether the 10-Q/A filed 2026-08-05 restated any numbers, earnings, filings and news before confirming.
-- **DLR:** WATCH, confidence 40: buy at or below $154.48 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $176.26 (twice the risk taken (no value target above the entry)), stop $143.59; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **SMP:** WATCH, confidence 60: buy at or below $41.48 (pullback to the 50-day average ($41.27)), sell at $54.21 (sell or trim at estimated value), stop $38.99; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **IRM:** WATCH, confidence 40: buy at or below $97.14 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $111.32 (twice the risk taken (no value target above the entry)), stop $90.05; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **JBL:** WATCH, confidence 70: buy at or below $262.94 (pullback to the 50-day average ($261.64)), sell at $324.60 (twice the risk taken (no value target above the entry)), stop $232.11; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **OGE:** WATCH, confidence 40: buy at or below $47.73 (pullback to the 200-day average ($47.50)), sell at $53.46 (twice the risk taken (no value target above the entry)), stop $44.87; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **BB:** WATCH, confidence 40: buy at or below $11.94 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $14.36 (twice the risk taken (no value target above the entry)), stop $10.73; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **LLY:** WATCH, confidence 65: buy at or below $1,153.11 (pullback to the 200-day average ($1,147.37)), sell at $1,293.09 (twice the risk taken (no value target above the entry)), stop $1,083.12; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **NKE:** WATCH, confidence 65: buy at or below $30.53 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $35.27 (twice the risk taken (no value target above the entry)), stop $28.16; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
+Nothing is being watched right now.
 
 ## Bought (open paper trades)
 
@@ -96,16 +44,40 @@ The bot paper-buys automatically when **every** condition on a line is true.
 
 | Ticker | What | Added | Status | Why it ended |
 |---|---|---|---|---|
+| **JBL** | Buy shares | Dec 18, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **OGE** | Buy shares | Dec 18, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **BB** | Buy shares | Dec 18, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **LLY** | Buy shares | Dec 18, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **NKE** | Buy shares | Dec 18, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **DLR** | Buy shares | Dec 13, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **SMP** | Buy shares | Dec 13, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **IRM** | Buy shares | Dec 13, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
 | **IRM** | buy 100 call, sell 110 call, exp Jan 15, 2027 — target premium $7.16, stock $110.00; stop premium $2.16 (sold spreads only), stock $95.26, by Dec 24, 2026 | Dec 11, 2026 | Expired | Conditions were met, but it wasn't confirmed by 4 PM that day |
+| **BWXT** | Buy shares | Nov 29, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
 | **OLN** | Buy shares | Nov 29, 2026 | Expired | Conditions were met, but it wasn't confirmed by 4 PM that day |
+| **JCI** | Buy shares | Nov 28, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **VECO** | Buy shares | Nov 28, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **EQIX** | Buy shares | Nov 28, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **IBM** | Buy shares | Nov 26, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **ETN** | Buy shares | Nov 25, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
 | **RLX** | Buy shares | Nov 25, 2026 | Cancelled | Thesis broken: Verdict AVOID: 2 serious red flags |
+| **TSM** | Buy shares | Nov 25, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **VRT** | Buy shares | Nov 22, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **FMAO** | Buy shares | Nov 19, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
 | **NVDA** | Buy shares | Nov 14, 2026 | Cancelled | Thesis broken: SEC investigation into disclosures: verdict AVOID |
 | **AMAT** | Buy shares | Nov 13, 2026 | Expired | Conditions were met, but it wasn't confirmed by 4 PM that day |
+| **DHT** | Buy shares | Nov 13, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **AXP** | Buy shares | Nov 13, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
 | **TSLA** | Buy shares | Nov 12, 2026 | Expired | Conditions were met, but it wasn't confirmed by 4 PM that day |
+| **HRMY** | Buy shares | Nov 12, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
 | **BHE** | Buy shares | Nov 12, 2026 | Expired | Conditions were met, but it wasn't confirmed by 4 PM that day |
 | **MPC** | Buy shares | Nov 12, 2026 | Expired | Conditions were met, but it wasn't confirmed by 4 PM that day |
 | **MNST** | Buy shares | Nov 11, 2026 | Cancelled | MNST is already held; a fresh analysis on a held stock now adjusts the position instead (user, 2026-11-11) |
+| **SN** | Buy shares | Nov 8, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **NOK** | Buy shares | Nov 7, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
+| **RPM** | Buy shares | Nov 7, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
 | **MU** | Buy shares | Nov 7, 2026 | Expired | Conditions were met, but it wasn't confirmed by 4 PM that day |
+| **RTX** | Buy shares | Nov 7, 2026 | Cancelled | Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less |
 | **SPCX** | Buy shares | Nov 6, 2026 | Paused | Paused Nov 6 for a re-run: this report was made before the new SEC checks (operating income, share count and foreign annual reports). A fresh report sets a new trigger. |
 | **SN** | Buy shares | Nov 6, 2026 | Paused | Paused Nov 6 at your request: every trigger is being re-run with the current checks. A fresh report sets a new trigger. |
 | **SMP** | Buy shares | Nov 6, 2026 | Paused | Paused Nov 6 at your request: every trigger is being re-run with the current checks. A fresh report sets a new trigger. |
