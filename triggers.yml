@@ -1592,53 +1592,6 @@ triggers:
   seen_low: 2.1050000190734863
   alerted_at: '2026-11-11T10:00:35.753335-05:00'
   frozen: true
-- id: BB-forensic-2026-11-07
-  source: forensic
-  ticker: BB
-  action: BUY
-  conditions:
-  - type: price
-    op: <=
-    value: 7.5
-  exit_plan:
-    stop:
-      price: 6.38
-    target:
-      price: 9.75
-    max_hold_days: 180
-  recommendation: 'WATCH, confidence 40: buy at or below $7.50 (pullback to the 60-day
-    low (support) ($7.46)), sell at $9.75 (twice the risk taken (no value target above
-    the entry)), stop $6.38; chart-based entry, not a value bargain: keep it small;
-    check earnings, filings and news before confirming.'
-  report_date: 2026-11-07
-  expires: 2027-02-05
-  data_through: 2026-08-31
-  status: active
-  backtest:
-    wins: 1
-    losses: 2
-    signals: 3
-  earnings_date: '2027-04-08'
-  earnings_time: null
-  earnings_checked: '2026-12-18'
-  resolved:
-    sma20: 10.239
-    sma50: 9.339400000000005
-    sma200: 7.892200000000002
-    ema20: 10.550204498906982
-    52w_high: 13.62
-    52w_low: 3.12
-    support20: 7.71
-    resistance20: 13.62
-    rsi14: 74.6
-  resolved_stop: 6.38
-  resolved_target: 9.75
-  seen_high: 13.5794
-  seen_low: 7.710100173950195
-  earnings_soon_noted: '2026-12-17'
-  earnings_last: '2026-12-17'
-  earnings_last_time: AMC
-  earnings_reminded: '2026-12-17'
 - id: MU-forensic-2026-11-07
   source: forensic
   ticker: MU
@@ -3920,3 +3873,37 @@ triggers:
   resolved_target: 53.46
   seen_high: 49.39
   seen_low: 49.39
+- id: BB-forensic-2026-12-18
+  source: forensic
+  ticker: BB
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 11.94
+  exit_plan:
+    stop:
+      price: 10.73
+    target:
+      price: 14.36
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 40: buy at or below $11.94 (pullback of 1.5×
+    a normal day''s move (no chart support between one normal day''s move and 20%
+    under the price)), sell at $14.36 (twice the risk taken (no value target above
+    the entry)), stop $10.73; chart-based entry, not a value bargain: keep it small;
+    check earnings, filings and news before confirming.'
+  report_date: 2026-12-18
+  expires: 2027-03-18
+  data_through: 2026-11-30
+  status: active
+  earnings_last: '2026-12-17'
+  earnings_last_time: AMC
+  earnings_reminded: '2026-12-17'
+  backtest:
+    wins: 0
+    losses: 3
+    signals: 3
+  earnings_date: '2027-04-08'
+  earnings_time: null
+  earnings_checked: '2026-12-18'
+  added_at: 2026-12-18 15:18
