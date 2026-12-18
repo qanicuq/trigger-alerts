@@ -34,11 +34,28 @@ jobs:
         env:
           INGEST_ONLY: "true"
       - name: Commit changes
+        env:
+          TRIGGER_YAML: ${{ inputs.trigger_yaml }}
+          INGEST_ONLY: "true"
         run: |
           git config user.name "trigger-bot"
           git config user.email "trigger-bot@users.noreply.github.com"
-          git add -A
-          git diff --cached --quiet || (git commit -m "add trigger from workflow" && (git push || (git pull --rebase && git push)))
+          # If another run saved first, start over from the newest copy and add this trigger again (up to 5 tries).
+          for try in 1 2 3 4 5; do
+            git add -A
+            git diff --cached --quiet && exit 0
+            git commit -q -m "add trigger from workflow"
+            git push && exit 0
+            echo "Save refused (try $try): another run saved first. Adding the trigger again on the newest copy."
+            sleep $((try * 5))
+            git fetch origin main
+            git reset --hard origin/main
+            git clean -fdq inbox
+            mkdir -p inbox
+            printf '%s\n' "$TRIGGER_YAML" > inbox/$(date +%s).yml
+            python check.py
+          done
+          exit 1
 
       - name: Phone alert if this run failed
         if: failure()
