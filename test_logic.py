@@ -1619,7 +1619,7 @@ class TestForensicTargetRecheck(unittest.TestCase):
         self.assertIn("Target: $55.00 (was $50.00). Stop raised to $35.00 (was $30.00).", ntfy.call_args_list[-1][0][1])
 
     def test_fresh_lower_target_used_but_stop_never_lowered(self):
-        pos = self._stock(target=50.0, stop=38.0, recheck={"target": 47, "stop": 36, "target_is_value": False, "franchise": False})
+        pos = self._stock(target=50.0, stop=38.0, recheck={"target": 47, "stop": 36, "target_is_value": True, "franchise": False})
         ledger, ntfy = self._run([pos], high=46.0, low=44.0, price=45.0)
         p = ledger["positions"][0]
         self.assertEqual((p["target"], p["stop"]), (47.0, 38.0))
@@ -1646,6 +1646,21 @@ class TestForensicTargetRecheck(unittest.TestCase):
         self.assertEqual(ledger["closed_trades"], [])
         self.assertIn("target_reached", p)
         self.assertNotIn("recheck", p)
+
+    # a chart target above the price is not value above the price (SKILL.md exit trigger 1, user 2026-12-18)
+    def test_fresh_chart_target_above_price_sells(self):
+        pos = self._stock(target=50.0, recheck={"target": 48, "stop": 35, "target_is_value": False, "franchise": False})
+        ledger, _ = self._run([pos], high=46.0, low=44.0, price=45.0)
+        self.assertEqual(ledger["positions"], [])
+        self.assertEqual(ledger["closed_trades"][0]["exit_reason"], "value reached (fresh analysis)")
+
+    def test_fresh_chart_target_above_price_franchise_trims(self):
+        pos = self._stock(quantity=100, entry_price=40.0, target=50.0,
+                          recheck={"target": 48, "stop": 35, "target_is_value": False, "franchise": True})
+        ledger, _ = self._run([pos], high=44.0, low=42.0, price=43.0)
+        p = ledger["positions"][0]
+        self.assertEqual(p["quantity"], 99.3024)
+        self.assertEqual(ledger["closed_trades"], [])
 
     def test_recheck_reaches_held_position_and_clears_earnings_due(self):
         pos = self._stock(id="XYZ-forensic-2026-11-06")
@@ -1901,14 +1916,14 @@ class TestNoCashDelay(unittest.TestCase):
             "requested_at": "2026-11-20T12:47:00-05:00", "trigger_id": "N",
         }])
 
-    def test_chart_based_trigger_is_bought(self):
-        # 2026-12-11: chart-based triggers are paper-bought again, at half size (sizing in confirm._kelly_size)
-        tr = TestEarnings._tr(self, recommendation="Wait for a chart-based entry near support",
+    def test_chart_based_trigger_is_cancelled(self):
+        # 2026-12-18: SKILL.md buys only at about two-thirds of value or less, so chart-based triggers are cancelled, not bought
+        tr = TestEarnings._tr(self, recommendation="chart-based entry, not a value bargain: keep it small",
                               expires="2099-01-01", earnings_date="2099-02-18")
         ntfy, place = TestEarnings._run_main(self, tr)
-        place.assert_called_once()
-        body = next(c[0][1] for c in ntfy.call_args_list if c[0][0] == "RIG: trigger met")
-        self.assertIn("half the normal size", body)
+        place.assert_not_called()
+        self.assertEqual(tr["status"], "cancelled")
+        self.assertIn("SKILL.md", tr["cancel_reason"])
 
     def test_chart_based_buy_is_half_size(self):
         value = {"action": "BUY", "source": "forensic", "recommendation": "Value is above the price"}

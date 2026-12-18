@@ -1138,6 +1138,12 @@ def main():
                     continue
             except Exception:
                 pass
+        if common.is_chart_based(tr):
+            # SKILL.md section 6: buy only at about two-thirds of estimated value or less; a chart entry is not a value bargain (user 2026-12-18)
+            tr["status"] = "cancelled"
+            tr["cancel_reason"] = "Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less"
+            changed = True
+            continue
         ticker = tr["ticker"]
         soon = _earnings_soon(tr, now.date())
         if soon:
@@ -1196,8 +1202,6 @@ def main():
                 f"Rec: {tr.get('recommendation', '')}\n"
                 f"Conditions met. Trying to paper-trade now."
             )
-            if common.is_chart_based(tr):
-                body += "\nChart-based entry, not a value bargain: half the normal size."
             if tr.get("contract"):
                 body += f"\nContract: {_contract_words(tr['contract'])}"
             if price_note:
@@ -1477,7 +1481,8 @@ def main():
                         pos.pop("recheck", None)
                         common.ntfy(f"{ticker}: fresh analysis, no change",
                                     "The fresh Forensic Analysis has no target, so the target and stop stay as they were.")
-                    elif float(rc["target"]) > cur:
+                    elif rc.get("target_is_value") and float(rc["target"]) > cur:
+                        # hold only while estimated value is above the price; a chart target doesn't count (SKILL.md exit trigger 1, user 2026-12-18)
                         old_t = pos.get("target")
                         pos["target"] = float(rc["target"])
                         old_s = float(pos["stop"]) if pos.get("stop") is not None else None
