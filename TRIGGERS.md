@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 18, 2026 at 3:20 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 18, 2026 at 3:21 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **24 watching** · **11 bought (open)** · **40 ended**
 
@@ -18,7 +18,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **DHT** | Buy shares | Price at or below $18.34 | $22.78 | $16.12 | Feb 3, 2027 (after close) | Feb 11, 2027 | Forensic Analysis, Nov 13, 2026 |
 | **AXP** | Buy shares | Price at or below $297.77 | $333.50 | $279.90 | Jan 29, 2027 (before open) | Feb 11, 2027 | Forensic Analysis, Nov 13, 2026 |
 | **FMAO** | Buy shares — no cash, on hold until Dec 28, 2026 | Price at or below $32.96 | $37.08 | $30.90 | Feb 11, 2027 (after close) | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
-| **NKE** | Buy shares | Price at or below $32.13 | $38.35 | $29.02 | Mar 30, 2027 | Feb 17, 2027 | Forensic Analysis, Nov 19, 2026 |
 | **VRT** | Buy shares | Price at or below $141.08 | $183.40 | $119.92 | Feb 10, 2027 (before open) | Feb 20, 2027 | Forensic Analysis, Nov 22, 2026 |
 | **ETN** | Buy shares | Price at or below $285.53 | $360.90 | $247.84 | Feb 2, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **TSM** | Buy shares | Price at or below $320.07 | $459.67 | $274.75 | Jan 21, 2027 | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
@@ -34,6 +33,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **OGE** | Buy shares | Price at or below $47.73 | $53.46 | $44.87 | Feb 17, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
 | **BB** | Buy shares | Price at or below $11.94 | $14.36 | $10.73 | Apr 8, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
 | **LLY** | Buy shares | Price at or below $1,153.11 | $1,293.09 | $1,083.12 | Feb 3, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
+| **NKE** | Buy shares | Price at or below $30.53 | $35.27 | $28.16 | Mar 30, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
 
 **Notes from each report**
 
@@ -45,7 +45,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **DHT:** WATCH, confidence 65: buy at or below $18.34 (pullback to the 60-day low (support) ($18.25)), sell at $22.78 (twice the risk taken (no value target above the entry)), stop $16.12; chart-based entry, not a value bargain: keep it small; check that VLCC spot rates are holding up, earnings, filings and news before confirming.
 - **AXP:** WATCH, confidence 75: buy at or below $297.77 (pullback to the 60-day low (support) ($296.28)), sell at $333.50 (twice the risk taken (no value target above the entry)), stop $279.90; chart-based entry, not a value bargain: keep it small; check the AML consent orders and any credit-card rate-cap news, earnings, filings and news before confirming.
 - **FMAO:** WATCH, confidence 55: buy at or below $32.96 (pullback to the 60-day low (support) ($32.80)), sell at $37.08 (twice the risk taken (no value target above the entry)), stop $30.90; chart-based entry, not a value bargain: keep it small; check the July 2026 executive-change 8-K, earnings, filings and news before confirming.
-- **NKE:** WATCH, confidence 65: buy at or below $32.13 (pullback to the 60-day low (support) ($31.97)), sell at $38.35 (twice the risk taken (no value target above the entry)), stop $29.02; chart-based entry, not a value bargain: keep it small; check Nike's Investor Day guidance that sales keep falling through fiscal 2028, earnings, filings and news before confirming.
 - **VRT:** WATCH, confidence 35: buy at or below $141.08 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $183.40 (twice the risk taken (no value target above the entry)), stop $119.92; chart-based entry, not a value bargain: keep it small; check whether the AI data-center spending worries behind November's sector selloff have eased, earnings, filings and news before confirming.
 - **ETN:** WATCH, confidence 65: buy at or below $285.53 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $360.90 (twice the risk taken (no value target above the entry)), stop $247.84; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **TSM:** WATCH, confidence 75: buy at or below $320.07 (pullback to the 60-day low (support) ($318.48)), sell at $459.67 (sell or trim at estimated value), stop $274.75; chart-based entry, not a value bargain: keep it small; check whether the new US export rules cut TSMC's China revenue, earnings, filings and news before confirming.
@@ -61,6 +60,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **OGE:** WATCH, confidence 40: buy at or below $47.73 (pullback to the 200-day average ($47.50)), sell at $53.46 (twice the risk taken (no value target above the entry)), stop $44.87; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **BB:** WATCH, confidence 40: buy at or below $11.94 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $14.36 (twice the risk taken (no value target above the entry)), stop $10.73; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **LLY:** WATCH, confidence 65: buy at or below $1,153.11 (pullback to the 200-day average ($1,147.37)), sell at $1,293.09 (twice the risk taken (no value target above the entry)), stop $1,083.12; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
+- **NKE:** WATCH, confidence 65: buy at or below $30.53 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $35.27 (twice the risk taken (no value target above the entry)), stop $28.16; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 
 ## Bought (open paper trades)
 
