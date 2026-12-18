@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 18, 2026 at 3:11 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 18, 2026 at 3:12 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **24 watching** · **11 bought (open)** · **40 ended**
 
@@ -26,7 +26,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **ETN** | Buy shares | Price at or below $285.53 | $360.90 | $247.84 | Feb 2, 2027 (before open) | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **TSM** | Buy shares | Price at or below $320.07 | $459.67 | $274.75 | Jan 21, 2027 | Feb 23, 2027 | Forensic Analysis, Nov 25, 2026 |
 | **IBM** | Buy shares | Price at or below $236.83 | $267.21 | $221.64 | Jan 27, 2027 (after close) | Feb 24, 2027 | Forensic Analysis, Nov 26, 2026 |
-| **JBL** | Buy shares | Price at or below $214.29 | $273.05 | $184.91 | Mar 17, 2027 | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **JCI** | Buy shares | Price at or below $129.31 | $151.30 | $118.32 | Feb 3, 2027 (before open) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **VECO** | Buy shares | Price at or below $31.79 | $41.33 | $27.02 | Feb 24, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
@@ -34,6 +33,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **DLR** | Buy shares | Price at or below $154.48 | $176.26 | $143.59 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **SMP** | Buy shares — no cash, on hold until Jan 1, 2027 | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **IRM** | Buy shares | Price at or below $97.14 | $111.32 | $90.05 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
+| **JBL** | Buy shares | Price at or below $262.94 | $324.60 | $232.11 | Mar 17, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
 
 **Notes from each report**
 
@@ -53,7 +53,6 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **ETN:** WATCH, confidence 65: buy at or below $285.53 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $360.90 (twice the risk taken (no value target above the entry)), stop $247.84; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **TSM:** WATCH, confidence 75: buy at or below $320.07 (pullback to the 60-day low (support) ($318.48)), sell at $459.67 (sell or trim at estimated value), stop $274.75; chart-based entry, not a value bargain: keep it small; check whether the new US export rules cut TSMC's China revenue, earnings, filings and news before confirming.
 - **IBM:** WATCH, confidence 60: buy at or below $236.83 (pullback to the 50-day average ($235.65)), sell at $267.21 (twice the risk taken (no value target above the entry)), stop $221.64; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
-- **JBL:** WATCH, confidence 80: buy at or below $214.29 (pullback to the 60-day low (support) ($213.22)), sell at $273.05 (twice the risk taken (no value target above the entry)), stop $184.91; chart-based entry, not a value bargain: keep it small; check whether the Dec 15 earnings date is confirmed, earnings, filings and news before confirming.
 - **JCI:** WATCH, confidence 75: buy at or below $129.31 (pullback to the 60-day low (support) ($128.67)), sell at $151.30 (twice the risk taken (no value target above the entry)), stop $118.32; chart-based entry, not a value bargain: keep it small; check that the early-November drops were not caused by business news, earnings, filings and news before confirming.
 - **VECO:** WATCH, confidence 75: buy at or below $31.79 (pullback to the 60-day low (support) ($31.63)), sell at $41.33 (twice the risk taken (no value target above the entry)), stop $27.02; chart-based entry, not a value bargain: keep it small; check the Axcelis merger status (closing pushed to Q1, needs China approval), earnings, filings and news before confirming.
 - **EQIX:** WATCH, confidence 40: buy at or below $931.19 (pullback to the 60-day low (support) ($926.56)), sell at $1,071.27 (twice the risk taken (no value target above the entry)), stop $861.15; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
@@ -61,6 +60,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 - **DLR:** WATCH, confidence 40: buy at or below $154.48 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $176.26 (twice the risk taken (no value target above the entry)), stop $143.59; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **SMP:** WATCH, confidence 60: buy at or below $41.48 (pullback to the 50-day average ($41.27)), sell at $54.21 (sell or trim at estimated value), stop $38.99; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 - **IRM:** WATCH, confidence 40: buy at or below $97.14 (pullback of 1.5× a normal day's move (no chart support between one normal day's move and 20% under the price)), sell at $111.32 (twice the risk taken (no value target above the entry)), stop $90.05; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
+- **JBL:** WATCH, confidence 70: buy at or below $262.94 (pullback to the 50-day average ($261.64)), sell at $324.60 (twice the risk taken (no value target above the entry)), stop $232.11; chart-based entry, not a value bargain: keep it small; check earnings, filings and news before confirming.
 
 ## Bought (open paper trades)
 

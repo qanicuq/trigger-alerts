@@ -3294,55 +3294,6 @@ triggers:
   frozen: true
   seen_high: 13.149999618530273
   seen_low: 13.149999618530273
-- id: JBL-forensic-2026-11-28
-  source: forensic
-  ticker: JBL
-  action: BUY
-  conditions:
-  - type: price
-    op: <=
-    value: 214.29
-  exit_plan:
-    stop:
-      price: 184.91
-    target:
-      price: 273.05
-    max_hold_days: 180
-  recommendation: 'WATCH, confidence 80: buy at or below $214.29 (pullback to the
-    60-day low (support) ($213.22)), sell at $273.05 (twice the risk taken (no value
-    target above the entry)), stop $184.91; chart-based entry, not a value bargain:
-    keep it small; check whether the Dec 15 earnings date is confirmed, earnings,
-    filings and news before confirming.'
-  report_date: 2026-11-28
-  expires: 2027-02-26
-  data_through: 2026-08-31
-  status: active
-  backtest:
-    wins: 2
-    losses: 1
-    signals: 3
-  earnings_date: '2027-03-17'
-  earnings_time: null
-  earnings_checked: '2026-12-18'
-  added_at: 2026-11-28 16:03
-  resolved:
-    sma20: 248.99199999999996
-    sma50: 261.93559999999997
-    sma200: 307.01479999999987
-    ema20: 258.6497230178519
-    52w_high: 428.7
-    52w_low: 206.54
-    support20: 213.22
-    resistance20: 316.87
-    rsi14: 71.5
-  resolved_stop: 184.91
-  resolved_target: 273.05
-  seen_high: 316.85
-  seen_low: 240.7050018310547
-  earnings_soon_noted: '2026-12-16'
-  earnings_last: '2026-12-16'
-  earnings_last_time: BMO
-  earnings_reminded: '2026-12-16'
 - id: JCI-forensic-2026-11-28
   source: forensic
   ticker: JCI
@@ -3923,3 +3874,36 @@ triggers:
   resolved_target: 111.32
   seen_high: 113.6
   seen_low: 102.07
+- id: JBL-forensic-2026-12-18
+  source: forensic
+  ticker: JBL
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 262.94
+  exit_plan:
+    stop:
+      price: 232.11
+    target:
+      price: 324.6
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 70: buy at or below $262.94 (pullback to the
+    50-day average ($261.64)), sell at $324.60 (twice the risk taken (no value target
+    above the entry)), stop $232.11; chart-based entry, not a value bargain: keep
+    it small; check earnings, filings and news before confirming.'
+  report_date: 2026-12-18
+  expires: 2027-03-18
+  data_through: 2026-11-30
+  status: active
+  earnings_last: '2026-12-16'
+  earnings_last_time: BMO
+  earnings_reminded: '2026-12-16'
+  backtest:
+    wins: 0
+    losses: 3
+    signals: 3
+  earnings_date: '2027-03-17'
+  earnings_time: null
+  earnings_checked: '2026-12-18'
+  added_at: 2026-12-18 15:12
