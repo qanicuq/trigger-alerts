@@ -3731,7 +3731,7 @@ triggers:
   resolved_stop: 232.11
   resolved_target: 324.6
   seen_high: 314.64
-  seen_low: 313.765
+  seen_low: 312.69
 - id: OGE-forensic-2026-12-18
   source: forensic
   ticker: OGE
@@ -3775,7 +3775,7 @@ triggers:
     rsi14: 40.9
   resolved_stop: 44.87
   resolved_target: 53.46
-  seen_high: 49.46
+  seen_high: 49.54
   seen_low: 49.3
 - id: BB-forensic-2026-12-18
   source: forensic
@@ -3868,7 +3868,7 @@ triggers:
     rsi14: 38.0
   resolved_stop: 1083.12
   resolved_target: 1293.09
-  seen_high: 1315.3827
+  seen_high: 1315.62
   seen_low: 1312.695
 - id: NKE-forensic-2026-12-18
   source: forensic
