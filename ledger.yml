@@ -120,7 +120,13 @@ positions:
   reserved: 0
   opened: '2026-12-11T10:20:34.961214-05:00'
   source: forensic
-  recheck_received: '2026-12-13'
+  recheck_received: '2026-12-18'
+  recheck:
+    target: 253.46
+    target_is_value: false
+    franchise: true
+    stop_pct: 0.25
+    stop: 212.72
 - id: IBIT-option-2026-12-11
   ticker: IBIT
   action: SPREAD
