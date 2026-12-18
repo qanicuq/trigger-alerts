@@ -1690,52 +1690,6 @@ triggers:
   seen_high: 827.5800170898438
   seen_low: 666.8800048828125
   alerted_at: '2026-11-17T11:00:38.456282-05:00'
-- id: OGE-forensic-2026-11-07
-  source: forensic
-  ticker: OGE
-  action: BUY
-  conditions:
-  - type: price
-    op: <=
-    value: 48.85
-  exit_plan:
-    stop:
-      price: 45.92
-    target:
-      price: 54.71
-    max_hold_days: 180
-  recommendation: 'WATCH, confidence 35: buy at or below $48.85 (pullback to the 20-day
-    average ($48.61)), sell at $54.71 (twice the risk taken (no value target above
-    the entry)), stop $45.92; chart-based entry, not a value bargain: keep it small;
-    check the officer change in the 2026-10-08 8-K, earnings, filings and news before
-    confirming.'
-  report_date: 2026-11-07
-  expires: 2027-02-05
-  data_through: 2026-09-30
-  status: active
-  backtest:
-    wins: 0
-    losses: 3
-    signals: 3
-  earnings_date: '2027-02-17'
-  earnings_time: BMO
-  earnings_checked: '2026-12-18'
-  resolved:
-    sma20: 50.86800000000001
-    sma50: 49.92460000000001
-    sma200: 47.50724999999998
-    ema20: 50.40343424107628
-    52w_high: 52.6
-    52w_low: 40.59
-    support20: 48.71
-    resistance20: 52.6
-    rsi14: 40.0
-  resolved_stop: 45.92
-  resolved_target: 54.71
-  seen_high: 52.599998474121094
-  seen_low: 48.73
-  alerted_at: '2026-12-16T10:00:48.423215-05:00'
-  fa_requested: '2026-12-16T10:01:03.067458-05:00'
 - id: RES-forensic-2026-11-07
   source: forensic
   ticker: RES
@@ -3907,3 +3861,34 @@ triggers:
   earnings_time: null
   earnings_checked: '2026-12-18'
   added_at: 2026-12-18 15:12
+- id: OGE-forensic-2026-12-18
+  source: forensic
+  ticker: OGE
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 47.73
+  exit_plan:
+    stop:
+      price: 44.87
+    target:
+      price: 53.46
+    max_hold_days: 180
+  recommendation: 'WATCH, confidence 40: buy at or below $47.73 (pullback to the 200-day
+    average ($47.50)), sell at $53.46 (twice the risk taken (no value target above
+    the entry)), stop $44.87; chart-based entry, not a value bargain: keep it small;
+    check earnings, filings and news before confirming.'
+  report_date: 2026-12-18
+  expires: 2027-03-18
+  data_through: 2026-09-30
+  status: active
+  fresh_fa: true
+  backtest:
+    wins: 0
+    losses: 3
+    signals: 3
+  earnings_date: '2027-02-17'
+  earnings_time: null
+  earnings_checked: '2026-12-18'
+  added_at: 2026-12-18 15:14
