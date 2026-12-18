@@ -77,6 +77,7 @@ The owner is not a programmer. Keep explanations plain and solutions simple.
 - **Notifications are ntfy push only.** Never email.
 - **Everything runs in the cloud,** never on the owner's computer.
 - **Save GitHub Actions minutes** (2,000/month limit): no unneeded runs; put `[skip ci]` in docs-only commit messages.
+- **Buy and sell rules follow SKILL.md** (skill/value-investing-library/SKILL.md in ticker-forensics-data). Any change to when the bot or the report buys, holds or sells must name the SKILL.md rule it follows. If the owner asks for something that contradicts SKILL.md, quote the line and say so before building it. The `TestSkillPlaybook` tests in trigger-alerts guard these rules: never edit them just to make code pass.
 - **Keep this file short.** Delete rules that no longer matter.
 
 ## Lessons Learned

@@ -29,7 +29,9 @@ def _trigger():
 
 def _run(fmp, yahoo):
     """fmp/yahoo: (high, low) each source gives. Returns (trigger, place mock, ntfy mock)."""
-    today = common.now_ny().date().isoformat()
+    # a fixed mid-day time: after 4 PM New York the bot expires unconfirmed triggers, which made this test fail late in the day
+    fixed_now = common.now_ny().replace(hour=11, minute=0, second=0, microsecond=0)
+    today = fixed_now.date().isoformat()
     tr = _trigger()
     ledger = {"cash": 10000.0, "positions": [], "closed_trades": [], "realized_pl": 0.0,
               "peak_equity": 10000.0, "day_start_equity": 10000.0, "day_start_date": today,
@@ -41,6 +43,7 @@ def _run(fmp, yahoo):
         return yahoo if yahoo_only else fmp
 
     with patch("common.is_forced", return_value=True), \
+         patch("common.now_ny", return_value=fixed_now), \
          patch("common.load_yaml", side_effect=lambda p: files.get(p, {})), \
          patch("common.save_yaml"), \
          patch("common.get_daily_bars", return_value=None), \
