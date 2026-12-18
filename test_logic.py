@@ -1916,14 +1916,14 @@ class TestNoCashDelay(unittest.TestCase):
             "requested_at": "2026-11-20T12:47:00-05:00", "trigger_id": "N",
         }])
 
-    def test_chart_based_trigger_is_bought(self):
-        # 2026-12-11: chart-based triggers are paper-bought again, at half size (sizing in confirm._kelly_size)
-        tr = TestEarnings._tr(self, recommendation="Wait for a chart-based entry near support",
+    def test_chart_based_trigger_is_cancelled(self):
+        # 2026-12-18: SKILL.md buys only at about two-thirds of value or less, so chart-based triggers are cancelled, not bought
+        tr = TestEarnings._tr(self, recommendation="chart-based entry, not a value bargain: keep it small",
                               expires="2099-01-01", earnings_date="2099-02-18")
         ntfy, place = TestEarnings._run_main(self, tr)
-        place.assert_called_once()
-        body = next(c[0][1] for c in ntfy.call_args_list if c[0][0] == "RIG: trigger met")
-        self.assertIn("half the normal size", body)
+        place.assert_not_called()
+        self.assertEqual(tr["status"], "cancelled")
+        self.assertIn("SKILL.md", tr["cancel_reason"])
 
     def test_chart_based_buy_is_half_size(self):
         value = {"action": "BUY", "source": "forensic", "recommendation": "Value is above the price"}

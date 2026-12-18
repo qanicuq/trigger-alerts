@@ -1138,6 +1138,12 @@ def main():
                     continue
             except Exception:
                 pass
+        if common.is_chart_based(tr):
+            # SKILL.md section 6: buy only at about two-thirds of estimated value or less; a chart entry is not a value bargain (user 2026-12-18)
+            tr["status"] = "cancelled"
+            tr["cancel_reason"] = "Chart-based entry, not a value bargain: SKILL.md buys only at about two-thirds of estimated value or less"
+            changed = True
+            continue
         ticker = tr["ticker"]
         soon = _earnings_soon(tr, now.date())
         if soon:
@@ -1196,8 +1202,6 @@ def main():
                 f"Rec: {tr.get('recommendation', '')}\n"
                 f"Conditions met. Trying to paper-trade now."
             )
-            if common.is_chart_based(tr):
-                body += "\nChart-based entry, not a value bargain: half the normal size."
             if tr.get("contract"):
                 body += f"\nContract: {_contract_words(tr['contract'])}"
             if price_note:
