@@ -1901,17 +1901,6 @@ class TestNoCashDelay(unittest.TestCase):
             "requested_at": "2026-11-20T12:47:00-05:00", "trigger_id": "N",
         }])
 
-    def test_chart_based_buy_is_half_size(self):
-        value = {"action": "BUY", "source": "forensic", "recommendation": "Value is above the price"}
-        chart = {"action": "BUY", "source": "forensic", "recommendation": "chart-based entry, not a value bargain"}
-        ledger = {"cash": 10000.0, "positions": [], "stats": {}}
-        with patch("confirm._compute_equity", return_value=10000.0):
-            q_v, _, _, _, r_v = confirm._kelly_size(value, ledger, 100.0, 90.0, 130.0)
-            q_c, _, _, _, r_c = confirm._kelly_size(chart, ledger, 100.0, 90.0, 130.0)
-        self.assertIsNone(r_v)
-        self.assertIsNone(r_c)
-        self.assertAlmostEqual(q_c, math.floor(q_v * 0.5 * 10000) / 10000, places=4)
-
     def test_value_based_trigger_still_buys(self):
         tr = TestEarnings._tr(self, recommendation="Value is above the price; buy under 20",
                               expires="2099-01-01", earnings_date="2099-02-18")

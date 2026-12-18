@@ -28,7 +28,6 @@ MAX_OPTION_BUYING = 0.15  # bought calls/puts + debit spreads together: at most 
 MAX_OPEN_GAP = 0.15  # widest bid-ask gap (share of the middle price) an option leg may have to open a trade (2026-12-14: SMP put was bid 0 / ask 4.90)
 MAX_OPEN_POSITIONS = None  # None = unlimited (user, 2026-10-30). Original setting was 4.
 DAILY_LOSS_LIMIT = 0.03
-CHART_BUY_FRACTION = 0.5  # chart-based buys are paper-bought at half the normal size (user, 2026-12-11)
 RETRY_DAYS = 14  # no cash and still weaker than every holding after a fresh Forensic Analysis: wait this long, then try again (user, 2026-11-11)
 LOSING_STREAK_HALVE = 3  # after this many losing trades in a row, new trades are half size until a winner (skill §7)
 SKILL_MIN_TRADES = 30  # below this many closed trades the report says the record is too short to judge skill
