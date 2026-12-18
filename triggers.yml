@@ -1400,7 +1400,7 @@ triggers:
   resolved_stop: 1213.76
   resolved_target: 1497.86
   seen_high: 1475.25
-  seen_low: 1298.05
+  seen_low: 1294.3
   alerted_at: '2026-12-18T09:35:55.752868-05:00'
   fa_requested: '2026-12-18T09:36:10.388538-05:00'
 - id: NAT-forensic-2026-11-07
@@ -1633,7 +1633,7 @@ triggers:
     rsi14: 75.3
   resolved_stop: 6.38
   resolved_target: 9.75
-  seen_high: 12.305
+  seen_high: 13.325
   seen_low: 7.710100173950195
   earnings_soon_noted: '2026-12-17'
   earnings_last: '2026-12-17'
@@ -2746,11 +2746,12 @@ triggers:
   resolved_stop: 29.02
   resolved_target: 38.35
   seen_high: 37.404998779296875
-  seen_low: 32.478
+  seen_low: 31.9468
   earnings_soon_noted: '2026-12-17'
   earnings_last: '2026-12-17'
   earnings_last_time: AMC
   earnings_reminded: '2026-12-17'
+  hold_alerted: '2026-12-17'
 - id: HOPE-forensic-2026-11-19
   source: forensic
   ticker: HOPE
@@ -3340,7 +3341,7 @@ triggers:
     rsi14: 71.0
   resolved_stop: 184.91
   resolved_target: 273.05
-  seen_high: 311.99
+  seen_high: 316.59
   seen_low: 240.7050018310547
   earnings_soon_noted: '2026-12-16'
   earnings_last: '2026-12-16'
@@ -3478,7 +3479,7 @@ triggers:
     rsi14: 62.1
   resolved_stop: 861.15
   resolved_target: 1071.27
-  seen_high: 1063.4188
+  seen_high: 1067.78
   seen_low: 978.1099853515625
 - id: BWXT-forensic-2026-11-29
   source: forensic
@@ -3523,7 +3524,7 @@ triggers:
     rsi14: 60.0
   resolved_stop: 96.86
   resolved_target: 132.41
-  seen_high: 134.99000549316406
+  seen_high: 135.3
   seen_low: 117.97000122070312
 - id: OLN-forensic-2026-11-29
   source: forensic
@@ -3833,7 +3834,7 @@ triggers:
     rsi14: 56.0
   resolved_stop: 143.59
   resolved_target: 176.26
-  seen_high: 173.34
+  seen_high: 174.53
   seen_low: 162.875
 - id: SMP-forensic-2026-12-13
   source: forensic
