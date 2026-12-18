@@ -1619,7 +1619,7 @@ class TestForensicTargetRecheck(unittest.TestCase):
         self.assertIn("Target: $55.00 (was $50.00). Stop raised to $35.00 (was $30.00).", ntfy.call_args_list[-1][0][1])
 
     def test_fresh_lower_target_used_but_stop_never_lowered(self):
-        pos = self._stock(target=50.0, stop=38.0, recheck={"target": 47, "stop": 36, "target_is_value": False, "franchise": False})
+        pos = self._stock(target=50.0, stop=38.0, recheck={"target": 47, "stop": 36, "target_is_value": True, "franchise": False})
         ledger, ntfy = self._run([pos], high=46.0, low=44.0, price=45.0)
         p = ledger["positions"][0]
         self.assertEqual((p["target"], p["stop"]), (47.0, 38.0))
@@ -1646,6 +1646,21 @@ class TestForensicTargetRecheck(unittest.TestCase):
         self.assertEqual(ledger["closed_trades"], [])
         self.assertIn("target_reached", p)
         self.assertNotIn("recheck", p)
+
+    # a chart target above the price is not value above the price (SKILL.md exit trigger 1, user 2026-12-18)
+    def test_fresh_chart_target_above_price_sells(self):
+        pos = self._stock(target=50.0, recheck={"target": 48, "stop": 35, "target_is_value": False, "franchise": False})
+        ledger, _ = self._run([pos], high=46.0, low=44.0, price=45.0)
+        self.assertEqual(ledger["positions"], [])
+        self.assertEqual(ledger["closed_trades"][0]["exit_reason"], "value reached (fresh analysis)")
+
+    def test_fresh_chart_target_above_price_franchise_trims(self):
+        pos = self._stock(quantity=100, entry_price=40.0, target=50.0,
+                          recheck={"target": 48, "stop": 35, "target_is_value": False, "franchise": True})
+        ledger, _ = self._run([pos], high=44.0, low=42.0, price=43.0)
+        p = ledger["positions"][0]
+        self.assertEqual(p["quantity"], 99.3024)
+        self.assertEqual(ledger["closed_trades"], [])
 
     def test_recheck_reaches_held_position_and_clears_earnings_due(self):
         pos = self._stock(id="XYZ-forensic-2026-11-06")

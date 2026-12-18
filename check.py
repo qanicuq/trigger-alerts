@@ -1477,7 +1477,8 @@ def main():
                         pos.pop("recheck", None)
                         common.ntfy(f"{ticker}: fresh analysis, no change",
                                     "The fresh Forensic Analysis has no target, so the target and stop stay as they were.")
-                    elif float(rc["target"]) > cur:
+                    elif rc.get("target_is_value") and float(rc["target"]) > cur:
+                        # hold only while estimated value is above the price; a chart target doesn't count (SKILL.md exit trigger 1, user 2026-12-18)
                         old_t = pos.get("target")
                         pos["target"] = float(rc["target"])
                         old_s = float(pos["stop"]) if pos.get("stop") is not None else None

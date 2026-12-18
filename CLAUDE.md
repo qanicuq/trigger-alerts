@@ -84,4 +84,4 @@ The owner is not a programmer. Keep explanations plain and solutions simple.
 After any correction from the owner, add one line here so the mistake isn't repeated.
 Format: `- YYYY-MM-DD: what went wrong → the rule now`
 
-- (none yet)
+- 2026-12-18: a held stock kept on a chart target while its value was below the price (WM) → the bot follows SKILL.md: a held stock stays only while estimated value is above the price.
