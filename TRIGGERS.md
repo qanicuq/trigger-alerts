@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 18, 2026 at 3:05 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 18, 2026 at 3:11 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **24 watching** · **11 bought (open)** · **40 ended**
 
@@ -32,7 +32,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **EQIX** | Buy shares | Price at or below $931.19 | $1,071.27 | $861.15 | Feb 10, 2027 (after close) | Feb 26, 2027 | Forensic Analysis, Nov 28, 2026 |
 | **BWXT** | Buy shares | Price at or below $108.71 | $132.41 | $96.86 | Feb 22, 2027 (after close) | Feb 27, 2027 | Forensic Analysis, Nov 29, 2026 |
 | **DLR** | Buy shares | Price at or below $154.48 | $176.26 | $143.59 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
-| **SMP** | Buy shares | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
+| **SMP** | Buy shares — no cash, on hold until Jan 1, 2027 | Price at or below $41.48 | $54.21 | $38.99 | Feb 25, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 | **IRM** | Buy shares | Price at or below $97.14 | $111.32 | $90.05 | Feb 11, 2027 | Mar 13, 2027 | Forensic Analysis, Dec 13, 2026 |
 
 **Notes from each report**
