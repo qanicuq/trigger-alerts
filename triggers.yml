@@ -3861,6 +3861,20 @@ triggers:
   earnings_time: null
   earnings_checked: '2026-12-18'
   added_at: 2026-12-18 15:12
+  resolved:
+    sma20: 248.99199999999996
+    sma50: 261.93559999999997
+    sma200: 307.01479999999987
+    ema20: 258.6497230178519
+    52w_high: 428.7
+    52w_low: 206.54
+    support20: 213.22
+    resistance20: 316.87
+    rsi14: 71.5
+  resolved_stop: 232.11
+  resolved_target: 324.6
+  seen_high: 314.49
+  seen_low: 313.9993
 - id: OGE-forensic-2026-12-18
   source: forensic
   ticker: OGE
@@ -3892,3 +3906,17 @@ triggers:
   earnings_time: null
   earnings_checked: '2026-12-18'
   added_at: 2026-12-18 15:14
+  resolved:
+    sma20: 50.86800000000001
+    sma50: 49.92460000000001
+    sma200: 47.50724999999998
+    ema20: 50.40343424107628
+    52w_high: 52.6
+    52w_low: 40.59
+    support20: 48.71
+    resistance20: 52.6
+    rsi14: 40.0
+  resolved_stop: 44.87
+  resolved_target: 53.46
+  seen_high: 49.39
+  seen_low: 49.39

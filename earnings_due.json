@@ -10,15 +10,6 @@
    "trigger_id": "BB-forensic-2026-11-07"
   },
   {
-   "ticker": "JBL",
-   "source": "forensic",
-   "kind": "waiting",
-   "bullish": true,
-   "earnings_date": "2026-12-16",
-   "earnings_time": "BMO",
-   "trigger_id": "JBL-forensic-2026-11-28"
-  },
-  {
    "ticker": "LLY",
    "source": "forensic",
    "kind": "no_cash",
@@ -36,16 +27,6 @@
    "earnings_date": "2026-12-17",
    "earnings_time": "AMC",
    "trigger_id": "NKE-forensic-2026-11-19"
-  },
-  {
-   "ticker": "OGE",
-   "source": "forensic",
-   "kind": "no_cash",
-   "bullish": true,
-   "earnings_date": null,
-   "earnings_time": null,
-   "requested_at": "2026-12-16T10:01:03.067458-05:00",
-   "trigger_id": "OGE-forensic-2026-11-07"
   }
  ]
 }
