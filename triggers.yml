@@ -3524,7 +3524,7 @@ triggers:
     rsi14: 60.6
   resolved_stop: 96.86
   resolved_target: 132.41
-  seen_high: 135.86
+  seen_high: 135.94501
   seen_low: 117.97000122070312
 - id: OLN-forensic-2026-11-29
   source: forensic
