@@ -2007,7 +2007,7 @@ triggers:
     rsi14: 70.0
   resolved_stop: 28.1
   resolved_target: 37.87
-  seen_high: 39.54
+  seen_high: 39.61
   seen_low: 32.459999084472656
 - id: LPG-forensic-2026-11-12
   source: forensic
@@ -3282,7 +3282,7 @@ triggers:
     rsi14: 60.6
   resolved_stop: 96.86
   resolved_target: 132.41
-  seen_high: 135.94501
+  seen_high: 136.005
   seen_low: 117.97000122070312
 - id: OLN-forensic-2026-11-29
   source: forensic
@@ -3775,7 +3775,7 @@ triggers:
     rsi14: 40.9
   resolved_stop: 44.87
   resolved_target: 53.46
-  seen_high: 49.54
+  seen_high: 49.55
   seen_low: 49.3
 - id: BB-forensic-2026-12-18
   source: forensic
@@ -3824,7 +3824,7 @@ triggers:
   resolved_stop: 10.73
   resolved_target: 14.36
   seen_high: 13.03
-  seen_low: 12.8091
+  seen_low: 12.78
 - id: LLY-forensic-2026-12-18
   source: forensic
   ticker: LLY
@@ -3917,4 +3917,4 @@ triggers:
   resolved_stop: 28.16
   resolved_target: 35.27
   seen_high: 32.31
-  seen_low: 32.195
+  seen_low: 32.055
