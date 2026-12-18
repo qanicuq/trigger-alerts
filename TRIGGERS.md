@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 18, 2026 at 3:04 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 18, 2026 at 3:05 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **24 watching** · **11 bought (open)** · **40 ended**
 
@@ -74,7 +74,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **LPG** | Stock | $47.75 | 17.34 shares | $116.66 | $32.45 | Nov 13, 2026 | Feb 4, 2027 (before open) |  |
 | **FRO** | Stock | $45.19 | 35.32 shares | $144.15 | $31.25 | Dec 11, 2026 | Feb 26, 2027 (before open) |  |
 | **BE** | Stock | $175.33 | 7.00 shares | $239.66 | $156.70 | Dec 11, 2026 | Feb 4, 2027 (after close) |  |
-| **WM** | Stock | $240.82 | 5.10 shares | $262.01 | $226.45 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
+| **WM** | Stock | $240.82 | 5.10 shares | $253.46 | $226.45 | Dec 11, 2026 | Jan 27, 2027 (after close) |  |
 | **IBIT** | buy 27 put, sell 20 put, exp Feb 19, 2027 — target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | $2.30 | 1 contract(s) | premium $4.67, stock $20.00 | premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | Dec 14, 2026 | — |  |
 | **TNC** | Stock | $69.90 | 17.29 shares | $80.42 | $63.95 | Dec 15, 2026 | Feb 22, 2027 (after close) |  |
 

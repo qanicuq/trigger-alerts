@@ -113,7 +113,7 @@ positions:
   entry_price: 240.8203
   quantity: 5.0965
   stop: 226.45
-  target: 262.01
+  target: 253.46
   max_hold_days: 180
   review_days: null
   is_option: false
@@ -121,12 +121,6 @@ positions:
   opened: '2026-12-11T10:20:34.961214-05:00'
   source: forensic
   recheck_received: '2026-12-18'
-  recheck:
-    target: 253.46
-    target_is_value: false
-    franchise: true
-    stop_pct: 0.25
-    stop: 212.72
 - id: IBIT-option-2026-12-11
   ticker: IBIT
   action: SPREAD
@@ -157,7 +151,7 @@ positions:
     stop_price: 29.68
     exit_by: 2027-01-29
   no_quote_count: 0
-  last_value: 2.36
+  last_value: 2.3200000000000003
 - id: TNC-forensic-2026-11-12
   ticker: TNC
   action: BUY
@@ -424,7 +418,7 @@ closed_trades:
   pl: -45.21
   closed: '2026-12-15T09:35:31.233187-05:00'
 realized_pl: 339.38649102702584
-last_checked: '2026-12-18T14:55:32.451502-05:00'
+last_checked: '2026-12-18T15:05:32.705962-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
