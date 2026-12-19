@@ -249,6 +249,56 @@ def _delay_if_weaker(tr, ledger, fill, target, stop=None, no_cash=False):
     return True
 
 
+def _theme_limit(tr, ledger, ticker, qty, fill, stop, risk_frac):
+    """SKILL.md section 7 (2026-12-19a): stocks whose prices move closely together are one idea, so their
+    combined dollars at risk stay within the one-idea limit, here this buy's own risk budget (risk_frac of the
+    stock account). Dollars at risk = shares x (price - stop). Only new stock buys are limited; nothing is sold.
+    Returns the shares to buy (maybe fewer), or 0 if not bought."""
+    today = common.now_ny().date()
+    new_ret = common.daily_returns(ticker)
+    used = 0.0
+    members = []
+    for p in ledger.get("positions") or []:
+        if p.get("is_option") or p.get("action", "BUY") != "BUY":
+            continue
+        other = p.get("ticker")
+        c = common.correlation(new_ret, common.daily_returns(other))
+        if c is None:
+            tr["status"] = "active"
+            tr["retry_after"] = (today + timedelta(days=1)).isoformat()
+            common.ntfy(f"{ticker} can not verify theme",
+                        f"Not enough shared price history for {ticker} and {other} to tell whether they move together. "
+                        f"Not bought; the bot tries again on the next trading day.\nTrade ID: {tr.get('id')}")
+            return 0
+        if c >= common.THEME_CORRELATION:
+            px = common.last_price(other) or float(p.get("entry_price") or 0)
+            pos_stop = p.get("stop")
+            risk = float(p.get("quantity") or 0) * (px - float(pos_stop) if pos_stop is not None else px)
+            used += max(0.0, risk)
+            members.append(f"{other} ({c:.2f})")
+    if not members:
+        return qty
+    allowed = risk_frac * _compute_equity(ledger, "cash")
+    room = allowed - used
+    shares = math.floor(room / (fill - stop) * 10000) / 10000 if room > 0 else 0
+    if shares >= qty:
+        return qty
+    names = ", ".join(members)
+    if shares < qty / 3:
+        retry = today + timedelta(days=common.RETRY_DAYS)
+        tr["status"] = "active"
+        tr["retry_after"] = retry.isoformat()
+        common.ntfy(f"{ticker}: theme limit, trying again {retry.isoformat()}",
+                    f"{ticker} moves with {names} (correlation of daily moves, past year). SKILL.md counts them as one idea: "
+                    f"they already have ${used:.0f} at risk (price down to the stop) of the ${allowed:.0f} one-idea limit. "
+                    f"Not bought; nothing is sold.\nTrade ID: {tr.get('id')}")
+        return 0
+    common.ntfy(f"{ticker}: smaller buy, theme limit",
+                f"{ticker} moves with {names}. SKILL.md counts them as one idea, so the buy is {shares:g} shares "
+                f"instead of {qty:g} to keep their combined risk within ${allowed:.0f}.\nTrade ID: {tr.get('id')}")
+    return shares
+
+
 def place(tr, ledger, force=False):
     """Paper-buy one triggered trade in memory (caller saves files). Returns True if filled.
     Used by the manual Confirm workflow and automatically by check.py when a trigger is met."""
@@ -392,6 +442,10 @@ def place(tr, ledger, force=False):
                 return False
             common.ntfy(f"Skipped {ticker}: {refuse}", f"Not bought.\nTrade ID: {tr.get('id')}")
             return False
+        if action == "BUY":
+            qty = _theme_limit(tr, ledger, ticker, qty, fill, stop, risk_frac)
+            if not qty:
+                return False
 
     if is_single or (is_spread and fill > 0):
         # Bought options + debit spreads together: at most 15% of the whole paper account (McMillan; user, 2026-12-12).
