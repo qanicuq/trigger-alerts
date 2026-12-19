@@ -3966,3 +3966,39 @@ triggers:
   seen_low: 31.76
   cancel_reason: 'Chart-based entry, not a value bargain: SKILL.md buys only at about
     two-thirds of estimated value or less'
+- id: BCC-forensic-2026-12-18
+  source: forensic
+  ticker: BCC
+  action: BUY
+  conditions:
+  - type: price
+    op: <=
+    value: 55.01
+  - type: price_vs
+    ref: support20
+    op: '>='
+    pct: 2
+  exit_plan:
+    stop:
+      price: 30.1
+    target:
+      price: 105.53
+    max_hold_days: 1260
+    review_days: 540
+  recommendation: 'WATCH, confidence 55: buy at or below $55.01 (price is already
+    below the value buy-below line), sell at $105.53 (sell or trim when price reaches
+    estimated value), stop $30.10; the stop is disaster insurance only, set beyond
+    the stock''s worst past fall; check Q4 results and the 2027 housing outlook (margins
+    at a 5-year low), earnings, filings and news before confirming.'
+  report_date: 2026-12-18
+  expires: 2027-03-18
+  data_through: 2026-09-30
+  status: active
+  backtest:
+    wins: 0
+    losses: 1
+    signals: 1
+  earnings_date: '2027-02-22'
+  earnings_time: null
+  earnings_checked: '2026-12-18'
+  added_at: 2026-12-18 23:01
