@@ -15,11 +15,14 @@ import confirm
 
 _fa_page_patch = patch("fa_needed.write_page", return_value=([], [], []))
 
+
 def setUpModule():
     _fa_page_patch.start()
 
+
 def tearDownModule():
     _fa_page_patch.stop()
+
 
 DAYS = [date(2026, 1, 2) + timedelta(days=i) for i in range(250)]
 _rng = np.random.default_rng(7)
@@ -27,11 +30,13 @@ BASE = pd.Series(_rng.normal(0, 0.02, 250), index=pd.Index(DAYS))
 SAME = BASE * 1.5  # correlation 1.0 with BASE
 OTHER = pd.Series(np.random.default_rng(99).normal(0, 0.02, 250), index=pd.Index(DAYS))  # about 0
 
+
 def _pos(ticker, qty, entry, stop, **kw):
     p = {"id": ticker, "ticker": ticker, "action": "BUY", "entry_price": entry, "quantity": qty,
          "stop": stop, "target": entry * 2, "is_option": False}
     p.update(kw)
     return p
+
 
 class TestSkillPlaybookTheme(unittest.TestCase):
     def _run(self, positions, returns, prices, qty=10.0, fill=50.0, stop=40.0, risk_frac=0.01, equity=10000.0):
@@ -104,6 +109,7 @@ class TestSkillPlaybookTheme(unittest.TestCase):
         out, tr, sent = self._run([], {"NEW": BASE}, {})
         self.assertEqual(out, 10.0)
 
+
 class TestCorrelation(unittest.TestCase):
     def test_same_moves_is_one(self):
         self.assertAlmostEqual(common.correlation(BASE, SAME), 1.0, places=6)
@@ -124,6 +130,7 @@ class TestCorrelation(unittest.TestCase):
             r = common.daily_returns("X")
         self.assertEqual(len(r), 3)  # zero close dropped
         self.assertAlmostEqual(r.iloc[0], np.log(1.1))
+
 
 class TestPlaceUsesThemeLimit(unittest.TestCase):
     """confirm.place runs the theme limit on a real stock buy."""
@@ -157,6 +164,7 @@ class TestPlaceUsesThemeLimit(unittest.TestCase):
         self.assertTrue(ok)
         self.assertEqual(tr["status"], "filled")
         self.assertEqual([p["ticker"] for p in ledger["positions"]], ["A", "NEW"])
+
 
 if __name__ == "__main__":
     unittest.main()
