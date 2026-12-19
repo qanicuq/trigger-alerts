@@ -29,6 +29,8 @@ MAX_OPEN_GAP = 0.15  # widest bid-ask gap (share of the middle price) an option 
 MAX_OPEN_POSITIONS = None  # None = unlimited (user, 2026-10-30). Original setting was 4.
 DAILY_LOSS_LIMIT = 0.03
 RETRY_DAYS = 14  # no cash and still weaker than every holding after a fresh Forensic Analysis: wait this long, then try again (user, 2026-11-11)
+THEME_CORRELATION = 0.6  # two stocks whose daily moves over the past year correlate at least this much are one theme (SKILL.md section 7, 2026-12-19a; the 0.6 is Claude's choice, no book gives a number)
+THEME_MIN_DAYS = 120  # fewer shared trading days than this: the theme can't be verified, so no buy
 LOSING_STREAK_HALVE = 3  # after this many losing trades in a row, new trades are half size until a winner (skill §7)
 SKILL_MIN_TRADES = 30  # below this many closed trades the report says the record is too short to judge skill
 MAX_DRAWDOWN = 0.10
@@ -426,6 +428,33 @@ def get_daily_bars(ticker, period="2y"):
     if hist is None or hist.empty:
         return None
     return hist
+
+
+def daily_returns(ticker):
+    """Past year of daily price moves (log returns of dividend-adjusted closes), indexed by date. None if no bars."""
+    import pandas as pd
+    import numpy as np
+    hist = get_daily_bars(ticker, period="1y")
+    if hist is None or hist.empty:
+        return None
+    closes = hist["Close"].dropna()
+    s = pd.Series(closes.values, index=pd.Index(closes.index.date))
+    s = s[~s.index.duplicated(keep="last")]
+    s = s[s > 0]
+    if len(s) < 2:
+        return None
+    return np.log(s).diff().dropna()
+
+def correlation(a, b):
+    """Correlation of two daily_returns series on their shared days. None if either is missing or too short."""
+    import pandas as pd
+    if a is None or b is None:
+        return None
+    both = pd.concat([a, b], axis=1, join="inner").dropna()
+    if len(both) < THEME_MIN_DAYS:
+        return None
+    c = both.iloc[:, 0].corr(both.iloc[:, 1])
+    return None if pd.isna(c) else float(c)
 
 
 def compute_refs(hist):
