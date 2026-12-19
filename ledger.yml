@@ -107,6 +107,13 @@ positions:
   reserved: 0
   opened: '2026-12-11T09:55:40.596800-05:00'
   source: forensic
+  recheck:
+    target: 246.71
+    target_is_value: false
+    franchise: false
+    stop_pct: 0.6383
+    stop: 161.31
+  recheck_received: '2026-12-19'
 - id: WM-forensic-2026-11-25
   ticker: WM
   action: BUY
