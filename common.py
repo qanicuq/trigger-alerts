@@ -445,6 +445,7 @@ def daily_returns(ticker):
         return None
     return np.log(s).diff().dropna()
 
+
 def correlation(a, b):
     """Correlation of two daily_returns series on their shared days. None if either is missing or too short."""
     import pandas as pd
