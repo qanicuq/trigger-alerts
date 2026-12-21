@@ -1,6 +1,6 @@
-cash: 102.69374902414461
+cash: 1625.8961390241445
 peak_equity: 15792.958456699114
-day_start_equity: 15197.453946634143
+day_start_equity: 15457.761120174144
 positions:
 - id: SHOE-forensic-2026-11-06
   ticker: SHOE
@@ -94,26 +94,6 @@ positions:
   reserved: 0
   opened: '2026-12-11T09:45:38.862511-05:00'
   source: forensic
-- id: BE-forensic-2026-12-04
-  ticker: BE
-  action: BUY
-  entry_price: 175.3298
-  quantity: 7.0038
-  stop: 156.7
-  target: 239.66
-  max_hold_days: 180
-  review_days: null
-  is_option: false
-  reserved: 0
-  opened: '2026-12-11T09:55:40.596800-05:00'
-  source: forensic
-  recheck:
-    target: 246.71
-    target_is_value: false
-    franchise: false
-    stop_pct: 0.6383
-    stop: 161.31
-  recheck_received: '2026-12-19'
 - id: WM-forensic-2026-11-25
   ticker: WM
   action: BUY
@@ -163,7 +143,7 @@ positions:
   ticker: TNC
   action: BUY
   entry_price: 69.9049
-  quantity: 17.2927
+  quantity: 17.2438
   stop: 63.95
   target: 80.42
   max_hold_days: 180
@@ -172,13 +152,9 @@ positions:
   reserved: 0
   opened: '2026-12-15T10:00:58.190237-05:00'
   source: forensic
-  recheck:
-    target: 74.31
-    target_is_value: false
-    franchise: true
-    stop_pct: 0.3384
-    stop: 59.65
   recheck_received: '2026-12-19'
+  target_reached: '2026-12-21'
+  trimmed_pl: 0.1
 closed_trades:
 - id: NBIS-spread-2026-11-16
   ticker: NBIS
@@ -431,8 +407,32 @@ closed_trades:
   exit_reason: stop
   pl: -45.21
   closed: '2026-12-15T09:35:31.233187-05:00'
-realized_pl: 339.38649102702584
-last_checked: '2026-12-18T16:40:34.307171-05:00'
+- id: BE-forensic-2026-12-04
+  ticker: BE
+  action: BUY
+  entry_price: 175.3298
+  quantity: 7.0038
+  stop: 156.7
+  target: 239.66
+  max_hold_days: 180
+  review_days: null
+  is_option: false
+  reserved: 0
+  opened: '2026-12-11T09:55:40.596800-05:00'
+  source: forensic
+  recheck:
+    target: 246.71
+    target_is_value: false
+    franchise: false
+    stop_pct: 0.6383
+    stop: 161.31
+  recheck_received: '2026-12-19'
+  exit_price: 216.98
+  exit_reason: value reached (fresh analysis)
+  pl: 291.71
+  closed: '2026-12-21T09:30:40.703180-05:00'
+realized_pl: 631.1956781770257
+last_checked: '2026-12-21T09:30:40.703180-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
@@ -524,6 +524,7 @@ sent_slots:
   2026-12-18:morning: true
   2026-12-18:midday: true
   2026-12-18:end of day: true
+  2026-12-21:morning: true
 usage_checked_date: null
 usage_alerted_month: null
 paused: false
@@ -532,12 +533,19 @@ stats:
     wins: 2
     losses: 3
   forensic-stock:
-    wins: 1
+    wins: 2
     losses: 3
   option-position:
     wins: 0
     losses: 0
-day_start_date: '2026-12-18'
+day_start_date: '2026-12-21'
 max_drawdown_pct: 7.88
 option_cash: 4753.0
 daily_loss_alerted: '2026-11-16'
+trims:
+- id: TNC-forensic-2026-11-12
+  ticker: TNC
+  quantity: 0.0489
+  price: 71.94
+  pl: 0.1
+  date: '2026-12-21T09:30:40.703180-05:00'
