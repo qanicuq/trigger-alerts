@@ -1,4 +1,4 @@
-cash: 1625.8961390241445
+cash: 1627.9725510241444
 peak_equity: 15792.958456699114
 day_start_equity: 15457.761120174144
 positions:
@@ -138,12 +138,12 @@ positions:
     stop_price: 29.68
     exit_by: 2027-01-29
   no_quote_count: 0
-  last_value: 2.5300000000000002
+  last_value: 2.5
 - id: TNC-forensic-2026-11-12
   ticker: TNC
   action: BUY
   entry_price: 69.9049
-  quantity: 17.2438
+  quantity: 17.2146
   stop: 63.95
   target: 80.42
   max_hold_days: 180
@@ -154,13 +154,7 @@ positions:
   source: forensic
   recheck_received: '2026-12-21'
   target_reached: '2026-12-21'
-  trimmed_pl: 0.1
-  recheck:
-    target: 74.31
-    target_is_value: false
-    franchise: true
-    stop_pct: 0.3384
-    stop: 59.65
+  trimmed_pl: 0.14
 closed_trades:
 - id: NBIS-spread-2026-11-16
   ticker: NBIS
@@ -437,8 +431,8 @@ closed_trades:
   exit_reason: value reached (fresh analysis)
   pl: 291.71
   closed: '2026-12-21T09:30:40.703180-05:00'
-realized_pl: 631.1956781770257
-last_checked: '2026-12-21T15:25:32.761393-05:00'
+realized_pl: 631.2308670970257
+last_checked: '2026-12-21T15:30:39.337114-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
@@ -556,3 +550,9 @@ trims:
   price: 71.94
   pl: 0.1
   date: '2026-12-21T09:30:40.703180-05:00'
+- id: TNC-forensic-2026-11-12
+  ticker: TNC
+  quantity: 0.0292
+  price: 71.11
+  pl: 0.04
+  date: '2026-12-21T15:30:39.337114-05:00'
