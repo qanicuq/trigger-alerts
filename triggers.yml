@@ -4003,16 +4003,16 @@ triggers:
   earnings_checked: '2026-12-21'
   added_at: 2026-12-18 23:01
   resolved:
-    sma20: 61.86625
-    sma50: 68.25569999999999
-    sma200: 73.45842499999998
-    ema20: 60.93013696182526
+    sma20: 61.8725
+    sma50: 68.2582
+    sma200: 73.45904999999998
+    ema20: 60.94204172373002
     52w_high: 90.85
     52w_low: 54.79
     support20: 54.79
     resistance20: 68.17
-    rsi14: 29.0
+    rsi14: 29.5
   resolved_stop: 30.1
   resolved_target: 105.53
-  seen_high: 55.78
+  seen_high: 55.94
   seen_low: 54.8
