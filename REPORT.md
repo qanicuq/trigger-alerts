@@ -1,4 +1,4 @@
-# Report 2026-12-21 16:00 NY
+# Report 2026-12-21 16:05 NY
 
 Equity: $15,413  Peak: $15,793  Drawdown: 2.4%  Paused: no
 Cash: $1,628  Option cash: $4,753
@@ -12,7 +12,7 @@ Track record: 10 closed trades. Too few to judge skill: a short record can't tel
 - RES entry 5.33 now 5.265 P/L -1.3% stop 3.15 target 9.13
 - WIT entry 2.12 now 2.12 P/L 0.2% stop 1.05 target 3.15
 - IMXI entry 6.62 now 4.86 P/L -26.6% stop 2.46 target 16.05
-- KMT entry 23.95 now 24.845 P/L 3.7% stop 11.83 target 61.02
+- KMT entry 23.95 now 24.84 P/L 3.7% stop 11.83 target 61.02
 - LPG entry 47.75 now 48.08 P/L 0.7% stop 32.45 target 116.66
 - FRO entry 45.19 now 48.4 P/L 7.1% stop 31.25 target 144.15
 - WM entry 240.82 now 235.46 P/L -2.2% stop 226.45 target 253.46
