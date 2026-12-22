@@ -138,7 +138,7 @@ positions:
     stop_price: 29.68
     exit_by: 2027-01-29
   no_quote_count: 0
-  last_value: 2.3699999999999997
+  last_value: 2.36
 - id: TNC-forensic-2026-11-12
   ticker: TNC
   action: BUY
@@ -432,7 +432,7 @@ closed_trades:
   pl: 291.71
   closed: '2026-12-21T09:30:40.703180-05:00'
 realized_pl: 631.2308670970257
-last_checked: '2026-12-22T11:05:34.414281-05:00'
+last_checked: '2026-12-22T11:10:28.532570-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
