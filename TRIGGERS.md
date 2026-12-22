@@ -1,6 +1,6 @@
 # Triggers
 
-Updated Dec 22, 2026 at 1:35 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 22, 2026 at 1:40 PM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
 **1 watching** · **10 bought (open)** · **64 ended**
 
@@ -10,7 +10,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 
 | Ticker | What | Buy when (all true) | Sell target | Stop | Next earnings | Watch ends | From |
 |---|---|---|---|---|---|---|---|
-| **BCC** | Buy shares | Price at or below $55.01<br>Price at least 2% above the 20-day low (support) (≈$55.23) | $105.53 | $30.10 | Feb 22, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
+| **BCC** | Buy shares | Price at or below $55.01<br>Price at least 2% above the 20-day low (support) (≈$55.17) | $105.53 | $30.10 | Feb 22, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
 
 **Notes from each report**
 
