@@ -1,20 +1,14 @@
 # Triggers
 
-Updated Dec 23, 2026 at 9:30 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
+Updated Dec 23, 2026 at 9:36 AM New York. This page rewrites itself every time the bot runs, including each time a trigger is added. Paper money only.
 
-**1 watching** · **10 bought (open)** · **64 ended**
+**0 watching** · **11 bought (open)** · **64 ended**
 
 ## Watching now
 
 The bot paper-buys automatically when **every** condition on a line is true.
 
-| Ticker | What | Buy when (all true) | Sell target | Stop | Next earnings | Watch ends | From |
-|---|---|---|---|---|---|---|---|
-| **BCC** | Buy shares | Price at or below $55.01<br>Price at least 2% above the 20-day low (support) (≈$55.17) | $105.53 | $30.10 | Feb 22, 2027 | Mar 18, 2027 | Forensic Analysis, Dec 18, 2026 |
-
-**Notes from each report**
-
-- **BCC:** WATCH, confidence 55: buy at or below $55.01 (price is already below the value buy-below line), sell at $105.53 (sell or trim when price reaches estimated value), stop $30.10; the stop is disaster insurance only, set beyond the stock's worst past fall; check Q4 results and the 2027 housing outlook (margins at a 5-year low), earnings, filings and news before confirming.
+Nothing is being watched right now.
 
 ## Bought (open paper trades)
 
@@ -30,6 +24,7 @@ The bot paper-buys automatically when **every** condition on a line is true.
 | **WM** | Stock | $240.82 | 5.10 shares | $253.46 | $226.45 | Dec 11, 2026 | Feb 3, 2027 |  |
 | **IBIT** | buy 27 put, sell 20 put, exp Feb 19, 2027 — target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | $2.30 | 1 contract(s) | premium $4.67, stock $20.00 | premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027 | Dec 14, 2026 | — |  |
 | **TNC** | Stock | $69.90 | 17.21 shares | $80.42 | $63.95 | Dec 15, 2026 | Feb 22, 2027 (after close) |  |
+| **BCC** | Stock | $54.98 | 19.27 shares | $105.53 | $30.10 | Dec 23, 2026 | Feb 22, 2027 |  |
 
 ## Closed paper trades
 

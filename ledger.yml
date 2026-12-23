@@ -1,4 +1,4 @@
-cash: 1627.9725510241444
+cash: 568.7325356941444
 peak_equity: 15792.958456699114
 day_start_equity: 15477.615931984144
 positions:
@@ -155,6 +155,19 @@ positions:
   recheck_received: '2026-12-21'
   target_reached: '2026-12-21'
   trimmed_pl: 0.14
+- id: BCC-forensic-2026-12-18
+  ticker: BCC
+  action: BUY
+  entry_price: 54.9775
+  quantity: 19.2668
+  stop: 30.1
+  target: 105.53
+  max_hold_days: 1260
+  review_days: 540
+  is_option: false
+  reserved: 0
+  opened: '2026-12-23T09:35:44.841834-05:00'
+  source: forensic
 closed_trades:
 - id: NBIS-spread-2026-11-16
   ticker: NBIS
@@ -432,7 +445,7 @@ closed_trades:
   pl: 291.71
   closed: '2026-12-21T09:30:40.703180-05:00'
 realized_pl: 631.2308670970257
-last_checked: '2026-12-23T09:30:38.460131-05:00'
+last_checked: '2026-12-23T09:35:33.911999-05:00'
 sent_slots:
   2026-11-06:morning: true
   2026-11-06:midday: true
