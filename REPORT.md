@@ -1,9 +1,9 @@
-# Report 2026-12-24 14:10 NY
+# Report 2026-12-24 14:15 NY
 
-Equity: $15,629  Peak: $15,793  Drawdown: 1.0%  Paused: no
+Equity: $15,625  Peak: $15,793  Drawdown: 1.1%  Paused: no
 Cash: $569  Option cash: $4,753
-P/L today: -$2
-P/L overall: $629
+P/L today: -$6
+P/L overall: $625
 Worst drawdown: 7.9%  Expectancy: $63.11 per trade (10 closed)
 Track record: 10 closed trades. Too few to judge skill: a short record can't tell skill from luck.
 
@@ -17,7 +17,7 @@ Track record: 10 closed trades. Too few to judge skill: a short record can't tel
 - FRO entry 45.19 now 51.63 P/L 14.2% stop 31.25 target 144.15
 - WM entry 240.82 now 241.38 P/L 0.2% stop 226.45 target 253.46
 - IBIT buy 27 put, sell 20 put, exp Feb 19, 2027 entry 2.30 exits target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027
-- TNC entry 69.90 now 73.59 P/L 5.3% stop 63.95 target 80.42
+- TNC entry 69.90 now 73.33 P/L 4.9% stop 63.95 target 80.42
 - BCC entry 54.98 now 55.74 P/L 1.4% stop 30.1 target 105.53
 
 ## Exits today
