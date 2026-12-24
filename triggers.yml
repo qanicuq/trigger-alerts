@@ -595,7 +595,7 @@ triggers:
     signals: 1
   earnings_date: '2027-04-01'
   earnings_time: BMO
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   resolved:
     sma20: 14.164500093460083
     sma50: 13.42894453048706
@@ -1533,7 +1533,7 @@ triggers:
     signals: 1
   earnings_date: '2027-01-15'
   earnings_time: BMO
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   resolved:
     sma20: 2.095750021934509
     sma50: 1.861100001335144
@@ -1635,7 +1635,7 @@ triggers:
     signals: 1
   earnings_date: '2027-02-02'
   earnings_time: BMO
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   resolved:
     sma20: 6.068000054359436
     sma50: 6.072200012207031
@@ -1814,7 +1814,7 @@ triggers:
     signals: 1
   earnings_date: '2027-03-01'
   earnings_time: AMC
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   resolved:
     sma20: 8.546250033378602
     sma50: 10.845500001907348
@@ -1859,7 +1859,7 @@ triggers:
     signals: 2
   earnings_date: '2027-02-22'
   earnings_time: AMC
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   resolved:
     sma20: 74.90000000000002
     sma50: 71.0218
@@ -1956,7 +1956,7 @@ triggers:
     signals: 1
   earnings_date: '2027-02-03'
   earnings_time: BMO
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   resolved:
     sma20: 27.58162603378296
     sma50: 29.341644897460938
@@ -2053,7 +2053,7 @@ triggers:
     signals: 1
   earnings_date: '2027-02-04'
   earnings_time: BMO
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   resolved:
     sma20: 49.730957221984866
     sma50: 52.42605476379394
@@ -2662,7 +2662,7 @@ triggers:
     signals: 1
   earnings_date: '2027-02-26'
   earnings_time: BMO
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   added_at: 2026-11-21 07:42
   resolved:
     sma20: 45.49211883544922
@@ -3010,7 +3010,7 @@ triggers:
     signals: 3
   earnings_date: '2027-02-03'
   earnings_time: null
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   added_at: 2026-11-25 18:34
   resolved:
     sma20: 242.4818473815918
@@ -3562,7 +3562,7 @@ triggers:
     wins: 0
     losses: 0
     signals: 0
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   added_at: 2026-12-11 22:28
   resolved:
     sma20: 31.6195
@@ -4000,7 +4000,7 @@ triggers:
     signals: 1
   earnings_date: '2027-02-22'
   earnings_time: null
-  earnings_checked: '2026-12-23'
+  earnings_checked: '2026-12-24'
   added_at: 2026-12-18 23:01
   resolved:
     sma20: 60.7755
