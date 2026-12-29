@@ -1,24 +1,24 @@
-# Report 2026-12-29 13:25 NY
+# Report 2026-12-29 13:30 NY
 
-Equity: $15,728  Peak: $15,793  Drawdown: 0.4%  Paused: no
+Equity: $15,726  Peak: $15,793  Drawdown: 0.4%  Paused: no
 Cash: $569  Option cash: $4,753
-P/L today: $79
-P/L overall: $728
+P/L today: $77
+P/L overall: $726
 Worst drawdown: 7.9%  Expectancy: $63.11 per trade (10 closed)
 Track record: 10 closed trades. Too few to judge skill: a short record can't tell skill from luck.
 
 ## Open trades
-- SHOE entry 15.01 now 12.495 P/L -16.7% stop 6.71 target 28.82
-- RES entry 5.33 now 5.635 P/L 5.7% stop 3.15 target 9.13
+- SHOE entry 15.01 now 12.51 P/L -16.6% stop 6.71 target 28.82
+- RES entry 5.33 now 5.625 P/L 5.5% stop 3.15 target 9.13
 - WIT entry 2.12 now 2.025 P/L -4.3% stop 1.05 target 3.15
-- IMXI entry 6.62 now 4.555 P/L -31.2% stop 2.46 target 16.05
-- KMT entry 23.95 now 25.21 P/L 5.3% stop 11.83 target 61.02
-- LPG entry 47.75 now 51.085 P/L 7.0% stop 32.45 target 116.66
-- FRO entry 45.19 now 54.25 P/L 20.0% stop 31.25 target 144.15
-- WM entry 240.82 now 243.1 P/L 0.9% stop 226.45 target 253.46
+- IMXI entry 6.62 now 4.545 P/L -31.3% stop 2.46 target 16.05
+- KMT entry 23.95 now 25.18 P/L 5.1% stop 11.83 target 61.02
+- LPG entry 47.75 now 51.0458 P/L 6.9% stop 32.45 target 116.66
+- FRO entry 45.19 now 54.3 P/L 20.2% stop 31.25 target 144.15
+- WM entry 240.82 now 243.09 P/L 0.9% stop 226.45 target 253.46
 - IBIT buy 27 put, sell 20 put, exp Feb 19, 2027 entry 2.30 exits target premium $4.67, stock $20.00; stop premium $1.17 (sold spreads only), stock $29.68, by Jan 29, 2027
-- TNC entry 69.90 now 73.1044 P/L 4.6% stop 63.95 target 80.42
-- BCC entry 54.98 now 54.98 P/L 0.0% stop 30.1 target 105.53
+- TNC entry 69.90 now 73.0919 P/L 4.6% stop 63.95 target 80.42
+- BCC entry 54.98 now 54.9457 P/L -0.1% stop 30.1 target 105.53
 
 ## Exits today
 None
