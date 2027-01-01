@@ -1,5 +1,5 @@
 # FA Needed
-Updated 2026-12-31 16:40 New York time
+Updated 2027-01-01 08:30 New York time
 
 ## 🔴 Needs a fresh FA now
 
@@ -7,7 +7,9 @@ Nothing here right now.
 
 ## 🟡 FA needed soon
 
-Nothing here right now.
+| Ticker | Why | Since | Run |
+| --- | --- | --- | --- |
+| WIT | earnings on 2027-01-15 | 2027-01-01 | [Run FA](https://claude.ai/artifact/5EbzJAVRmDf7fvZCbe7eDF) |
 
 ## 🟢 Trigger sent (last 24 hours)
 
